@@ -1,0 +1,10 @@
+Passed 44 independent comparisons, absolute tolerance 1e-9
+Market clearing 1573 control combinations OK
+Spare capacity 5082 control combinations OK
+Stock & shortages 10192 control combinations OK
+Scale & costs 1200 control combinations OK
+Seller’s choice 1863 control combinations OK
+Cost plus markup 11760 control combinations OK
+Adjustment 253 control combinations OK
+Remove a premise 7 control combinations OK
+Causal evidence 4 control combinations OK

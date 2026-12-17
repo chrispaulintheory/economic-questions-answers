@@ -1,0 +1,7 @@
+# Counterexamples
+
+## 001 · Demand and price · 17 December 2026
+
+CEX-001-B through I cover same-price clearing, shortages, scale, optimal pricing, joint shifts, cycles, shape restrictions and observational equivalence. CEX-001-E gives a unique optimum falling from 7 to 6.50 under strictly higher demand at every admitted price.
+
+[Investigation record](../investigations/001-demand-and-price/knowledge-register.md) · [Sources and limits](../investigations/001-demand-and-price/sources.md)

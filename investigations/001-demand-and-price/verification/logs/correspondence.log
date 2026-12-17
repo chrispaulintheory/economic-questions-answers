@@ -1,0 +1,32 @@
+⚠ [2355/2356] Replayed Rubinstein.Lecture05.ConsumerProblem
+warning: book/lean/Rubinstein/Lecture05/ConsumerProblem.lean:558:21: Variable name `hp` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: book/lean/Rubinstein/Lecture05/ConsumerProblem.lean:558:49: Variable name `hw` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: book/lean/Rubinstein/Lecture05/ConsumerProblem.lean:582:21: Variable name `hp` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: book/lean/Rubinstein/Lecture05/ConsumerProblem.lean:582:49: Variable name `hw` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [2356/2356] Built Rubinstein.Lecture05.DemandFunction (3.5s)
+warning: book/lean/Rubinstein/Lecture05/DemandFunction.lean:141:100: This line exceeds the 100 character limit, please shorten it!
+You can use "string gaps" to format long strings: within a string quotation, using a '\' at the end of a line allows you to continue the string on the following line, removing all intervening whitespace.
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: book/lean/Rubinstein/Lecture05/DemandFunction.lean:585:33: Variable name `hwstar` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Build completed successfully (2356 jobs).

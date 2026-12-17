@@ -1,0 +1,407 @@
++ lake env lean --version
+Lean (version 4.31.0, arm64-apple-darwin24.6.0, commit 68218e876d2a38b1985b8590fff244a83c321783, Release)
++ lake build Rubinstein.Lecture06.SupplyProperties Rubinstein.Lecture05.LawOfDemand Exams.MIT14121.MonopolyOutput Exams.MIT14121.IncreasingDifferences Exams.MIT14121.DemandElasticity Rubinstein.Lecture05.DemandFunction Rubinstein.Lecture06.Technology
+⚠ [2357/2470] Replayed Rubinstein.Lecture05.ConsumerProblem
+warning: book/lean/Rubinstein/Lecture05/ConsumerProblem.lean:558:21: Variable name `hp` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: book/lean/Rubinstein/Lecture05/ConsumerProblem.lean:558:49: Variable name `hw` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: book/lean/Rubinstein/Lecture05/ConsumerProblem.lean:582:21: Variable name `hp` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: book/lean/Rubinstein/Lecture05/ConsumerProblem.lean:582:49: Variable name `hw` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [2358/2470] Replayed Rubinstein.Lecture05.LawOfDemand
+warning: book/lean/Rubinstein/Lecture05/LawOfDemand.lean:172:5: Variable name `hdemand` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: book/lean/Rubinstein/Lecture05/LawOfDemand.lean:174:5: Variable name `hhomog` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [2468/2470] Replayed Rubinstein.Lecture05.DemandFunction
+warning: book/lean/Rubinstein/Lecture05/DemandFunction.lean:141:100: This line exceeds the 100 character limit, please shorten it!
+You can use "string gaps" to format long strings: within a string quotation, using a '\' at the end of a line allows you to continue the string on the following line, removing all intervening whitespace.
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: book/lean/Rubinstein/Lecture05/DemandFunction.lean:585:33: Variable name `hwstar` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [2470/2470] Replayed Exams.MIT14121.DemandElasticity
+warning: exams/lean/Exams/MIT14121/DemandElasticity.lean:196:5: Variable name `hP` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/DemandElasticity.lean:198:5: Variable name `hdiff` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/DemandElasticity.lean:257:5: Variable name `hdiff` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/DemandElasticity.lean:350:37: Variable name `hP` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/DemandElasticity.lean:351:7: Variable name `hdown` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/DemandElasticity.lean:352:7: Variable name `hdiff` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/DemandElasticity.lean:353:7: Variable name `hpos` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Build completed successfully (2470 jobs).
++ lake env lean /Users/denisse/Documents/economic-questions-answers/investigations/001-demand-and-price/verification/lean/Upstream.lean
+@Rubinstein.Lecture05.budgetSet : {K : ℕ} → (Fin K → ℝ) → ℝ → Set ↑(Rubinstein.Lecture04.nonnegOrthant K)
+'Rubinstein.Lecture05.budgetSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Rubinstein.Lecture05.budgetSet : {K : ℕ} → (Fin K → ℝ) → ℝ → Set ↑(Rubinstein.Lecture04.nonnegOrthant K) :=
+fun {K} p w => {x | ∑ k, p k * ↑x k ≤ w}
+@Rubinstein.Lecture05.exists_isBestIn_budgetSet_of_isContinuous : ∀ {K : ℕ}
+  (pref : Rubinstein.Lecture01.WeakPreference ↑(Rubinstein.Lecture04.nonnegOrthant K)),
+  pref.IsContinuous →
+    ∀ (p : Fin K → ℝ),
+      (∀ (k : Fin K), 0 < p k) → ∀ (w : ℝ), 0 < w → ∃ x, pref.IsBestIn (Rubinstein.Lecture05.budgetSet p w) x
+'Rubinstein.Lecture05.exists_isBestIn_budgetSet_of_isContinuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@Rubinstein.Lecture05.eq_of_isBestIn_budgetSet_of_isStrictlyConvex : ∀ {K : ℕ}
+  (pref : Rubinstein.Lecture01.WeakPreference ↑(Rubinstein.Lecture04.nonnegOrthant K)),
+  pref.IsStrictlyConvex →
+    ∀ (p : Fin K → ℝ),
+      (∀ (k : Fin K), 0 < p k) →
+        ∀ (w : ℝ),
+          0 < w →
+            ∀ (x y : ↑(Rubinstein.Lecture04.nonnegOrthant K)),
+              pref.IsBestIn (Rubinstein.Lecture05.budgetSet p w) x →
+                pref.IsBestIn (Rubinstein.Lecture05.budgetSet p w) y → x = y
+'Rubinstein.Lecture05.eq_of_isBestIn_budgetSet_of_isStrictlyConvex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@Rubinstein.Lecture05.demandCorrespondence : {K : ℕ} →
+  Rubinstein.Lecture01.WeakPreference ↑(Rubinstein.Lecture04.nonnegOrthant K) →
+    (Fin K → ℝ) → ℝ → Set ↑(Rubinstein.Lecture04.nonnegOrthant K)
+'Rubinstein.Lecture05.demandCorrespondence' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Rubinstein.Lecture05.demandCorrespondence : {K : ℕ} →
+  Rubinstein.Lecture01.WeakPreference ↑(Rubinstein.Lecture04.nonnegOrthant K) →
+    (Fin K → ℝ) → ℝ → Set ↑(Rubinstein.Lecture04.nonnegOrthant K) :=
+fun {K} pref p w => {x | pref.IsBestIn (Rubinstein.Lecture05.budgetSet p w) x}
+@Rubinstein.Lecture05.demandCorrespondence_closedGraph_of_isContinuous : ∀ {K : ℕ}
+  (pref : Rubinstein.Lecture01.WeakPreference ↑(Rubinstein.Lecture04.nonnegOrthant K)),
+  pref.IsContinuous →
+    ∀ (pSeq : ℕ → Fin K → ℝ) (wSeq : ℕ → ℝ),
+      (∀ (n : ℕ) (k : Fin K), 0 < pSeq n k) →
+        (∀ (n : ℕ), 0 < wSeq n) →
+          ∀ (pstar : Fin K → ℝ) (wstar : ℝ),
+            (∀ (k : Fin K), 0 < pstar k) →
+              0 < wstar →
+                ∀ (xSeq : ℕ → ↑(Rubinstein.Lecture04.nonnegOrthant K)) (xstar : Fin K → ℝ),
+                  (∀ (ε : ℝ),
+                      0 < ε → ∃ N, ∀ (n : ℕ), N ≤ n → √(∑ k, (pSeq n k - pstar k) ^ 2 + (wSeq n - wstar) ^ 2) < ε) →
+                    (∀ (n : ℕ), xSeq n ∈ Rubinstein.Lecture05.demandCorrespondence pref (pSeq n) (wSeq n)) →
+                      (∀ (ε : ℝ), 0 < ε → ∃ N, ∀ (n : ℕ), N ≤ n → √(∑ k, (↑(xSeq n) k - xstar k) ^ 2) < ε) →
+                        ∃ (hstar : xstar ∈ Rubinstein.Lecture04.nonnegOrthant K),
+                          ⟨xstar, hstar⟩ ∈ Rubinstein.Lecture05.demandCorrespondence pref pstar wstar
+'Rubinstein.Lecture05.demandCorrespondence_closedGraph_of_isContinuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@Rubinstein.Lecture05.compensated_law_of_demand : ∀ {K : ℕ}
+  (demand : (Fin K → ℝ) → ℝ → ↑(Rubinstein.Lecture04.nonnegOrthant K)),
+  (∀ (p : Fin K → ℝ), (∀ (k : Fin K), 0 < p k) → ∀ (w : ℝ), 0 < w → demand p w ∈ Rubinstein.Lecture05.budgetSet p w) →
+    (∀ (p : Fin K → ℝ),
+        (∀ (k : Fin K), 0 < p k) →
+          ∀ (w : ℝ), 0 < w → ∀ (lam : ℝ), 0 < lam → demand (fun k => lam * p k) (lam * w) = demand p w) →
+      (∀ (p : Fin K → ℝ), (∀ (k : Fin K), 0 < p k) → ∀ (w : ℝ), 0 < w → ∑ k, p k * ↑(demand p w) k = w) →
+        (∀ (p : Fin K → ℝ),
+            (∀ (k : Fin K), 0 < p k) →
+              ∀ (w : ℝ),
+                0 < w →
+                  ∀ (p' : Fin K → ℝ),
+                    (∀ (k : Fin K), 0 < p' k) →
+                      ∀ (w' : ℝ),
+                        0 < w' →
+                          demand p w ≠ demand p' w' →
+                            ∑ k, p k * ↑(demand p' w') k ≤ w → w' < ∑ k, p' k * ↑(demand p w) k) →
+          ∀ (p : Fin K → ℝ),
+            (∀ (k : Fin K), 0 < p k) →
+              ∀ (w : ℝ),
+                0 < w →
+                  ∀ (p' : Fin K → ℝ),
+                    (∀ (k : Fin K), 0 < p' k) →
+                      ∀ (w' : ℝ),
+                        w' = ∑ k, p' k * ↑(demand p w) k →
+                          demand p' w' = demand p w ∨ ∑ k, (p' k - p k) * (↑(demand p' w') k - ↑(demand p w) k) < 0
+'Rubinstein.Lecture05.compensated_law_of_demand' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rubinstein.Lecture06.nonIncreasingReturnsToScale : ∀ {K : ℕ} (Z : Set (Fin K → ℝ)),
+  Convex ℝ Z → 0 ∈ Z → ∀ {z : Fin K → ℝ}, z ∈ Z → ∀ {t : ℝ}, 0 ≤ t → t < 1 → t • z ∈ Z
+'Rubinstein.Lecture06.nonIncreasingReturnsToScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rubinstein.Lecture06.productionFunction : {n : ℕ} →
+  (Z : Set (Fin (n + 1) → ℝ)) →
+    Rubinstein.Lecture06.SingleOutput Z →
+      (∀ v ∈ Rubinstein.Lecture04.nonnegOrthant n, ∃ y, IsGreatest (Rubinstein.Lecture06.producibleOutputs Z v) y) →
+        (v : Fin n → ℝ) → v ∈ Rubinstein.Lecture04.nonnegOrthant n → ℝ
+'Rubinstein.Lecture06.productionFunction' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Rubinstein.Lecture06.productionFunction : {n : ℕ} →
+  (Z : Set (Fin (n + 1) → ℝ)) →
+    Rubinstein.Lecture06.SingleOutput Z →
+      (∀ v ∈ Rubinstein.Lecture04.nonnegOrthant n, ∃ y, IsGreatest (Rubinstein.Lecture06.producibleOutputs Z v) y) →
+        (v : Fin n → ℝ) → v ∈ Rubinstein.Lecture04.nonnegOrthant n → ℝ :=
+fun {n} Z _hsector hwd v hv => ⋯.choose
+@Rubinstein.Lecture06.IsProducerSolution : {K : ℕ} → Set (Fin K → ℝ) → (Fin K → ℝ) → (Fin K → ℝ) → Prop
+'Rubinstein.Lecture06.IsProducerSolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Rubinstein.Lecture06.IsProducerSolution : {K : ℕ} → Set (Fin K → ℝ) → (Fin K → ℝ) → (Fin K → ℝ) → Prop :=
+fun {K} Z p z => z ∈ Z ∧ ∀ z' ∈ Z, ∑ k, p k * z' k ≤ ∑ k, p k * z k
+@Rubinstein.Lecture06.profitFunction : {K : ℕ} →
+  (Z : Set (Fin K → ℝ)) → (p : Fin K → ℝ) → (∃ y, IsGreatest ((fun z => ∑ k, p k * z k) '' Z) y) → ℝ
+'Rubinstein.Lecture06.profitFunction' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Rubinstein.Lecture06.profitFunction : {K : ℕ} →
+  (Z : Set (Fin K → ℝ)) → (p : Fin K → ℝ) → (∃ y, IsGreatest ((fun z => ∑ k, p k * z k) '' Z) y) → ℝ :=
+fun {K} Z p hex => hex.choose
+@Rubinstein.Lecture06.supplyFunction : {K : ℕ} →
+  (Z : Set (Fin K → ℝ)) → (p : Fin K → ℝ) → (∃! z, Rubinstein.Lecture06.IsProducerSolution Z p z) → Fin K → ℝ
+'Rubinstein.Lecture06.supplyFunction' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Rubinstein.Lecture06.supplyFunction : {K : ℕ} →
+  (Z : Set (Fin K → ℝ)) → (p : Fin K → ℝ) → (∃! z, Rubinstein.Lecture06.IsProducerSolution Z p z) → Fin K → ℝ :=
+fun {K} Z p hwd => ⋯.choose
+@Rubinstein.Lecture06.supplyFunction_isProducerSolution : ∀ {K : ℕ} (Z : Set (Fin K → ℝ)) (p : Fin K → ℝ)
+  (hwd : ∃! z, Rubinstein.Lecture06.IsProducerSolution Z p z),
+  Rubinstein.Lecture06.IsProducerSolution Z p (Rubinstein.Lecture06.supplyFunction Z p hwd)
+'Rubinstein.Lecture06.supplyFunction_isProducerSolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rubinstein.Lecture06.costFunction : {L M : ℕ} →
+  (Z : Set (Fin (L + M) → ℝ)) →
+    (p : Fin L → ℝ) →
+      (y : ↑(Rubinstein.Lecture04.nonnegOrthant M)) →
+        (∃ v, IsLeast ((fun a => ∑ i, p i * a i) '' {a | Fin.append (-a) ↑y ∈ Z}) v) → ℝ
+'Rubinstein.Lecture06.costFunction' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Rubinstein.Lecture06.costFunction : {L M : ℕ} →
+  (Z : Set (Fin (L + M) → ℝ)) →
+    (p : Fin L → ℝ) →
+      (y : ↑(Rubinstein.Lecture04.nonnegOrthant M)) →
+        (∃ v, IsLeast ((fun a => ∑ i, p i * a i) '' {a | Fin.append (-a) ↑y ∈ Z}) v) → ℝ :=
+fun {L M} Z p y hex => hex.choose
+@Rubinstein.Lecture06.supplyFunction_scale_invariant : ∀ {K : ℕ} (Z : Set (Fin K → ℝ)) (p : Fin K → ℝ) (lam : ℝ),
+  0 < lam →
+    ∀ (hwd : ∃! z, Rubinstein.Lecture06.IsProducerSolution Z p z)
+      (hwdlam : ∃! z, Rubinstein.Lecture06.IsProducerSolution Z (fun k => lam * p k) z),
+      Rubinstein.Lecture06.supplyFunction Z (fun k => lam * p k) hwdlam = Rubinstein.Lecture06.supplyFunction Z p hwd
+'Rubinstein.Lecture06.supplyFunction_scale_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rubinstein.Lecture06.supplyFunction_continuous : ∀ {K : ℕ} (Z : Set (Fin K → ℝ)),
+  IsClosed Z →
+    Convex ℝ Z →
+      (∃ B, ∀ z ∈ Z, ∀ (k : Fin K), z k ≤ B) →
+        ∀ (p : Fin K → ℝ) (hwd : ∃! z, Rubinstein.Lecture06.IsProducerSolution Z p z) (ε : ℝ),
+          0 < ε →
+            ∃ δ,
+              0 < δ ∧
+                ∀ (p' : Fin K → ℝ) (hwd' : ∃! z, Rubinstein.Lecture06.IsProducerSolution Z p' z),
+                  √(∑ k, (p' k - p k) ^ 2) < δ →
+                    √(∑ k,
+                          (Rubinstein.Lecture06.supplyFunction Z p' hwd' k -
+                              Rubinstein.Lecture06.supplyFunction Z p hwd k) ^
+                            2) <
+                      ε
+'Rubinstein.Lecture06.supplyFunction_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rubinstein.Lecture06.supplyFunction_law_of_supply : ∀ {K : ℕ} (Z : Set (Fin K → ℝ)) (p p' : Fin K → ℝ)
+  (hwd : ∃! z, Rubinstein.Lecture06.IsProducerSolution Z p z)
+  (hwd' : ∃! z, Rubinstein.Lecture06.IsProducerSolution Z p' z),
+  Rubinstein.Lecture06.supplyFunction Z p hwd ≠ Rubinstein.Lecture06.supplyFunction Z p' hwd' →
+    0 <
+      ∑ k,
+        (p k - p' k) * (Rubinstein.Lecture06.supplyFunction Z p hwd k - Rubinstein.Lecture06.supplyFunction Z p' hwd' k)
+'Rubinstein.Lecture06.supplyFunction_law_of_supply' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Rubinstein.Lecture06.supplyFunction_coord_lt_of_price_increase : ∀ {K : ℕ} (Z : Set (Fin K → ℝ)) (p p' : Fin K → ℝ)
+  (k : Fin K),
+  p' k < p k →
+    (∀ (j : Fin K), j ≠ k → p j = p' j) →
+      ∀ (hwd : ∃! z, Rubinstein.Lecture06.IsProducerSolution Z p z)
+        (hwd' : ∃! z, Rubinstein.Lecture06.IsProducerSolution Z p' z),
+        Rubinstein.Lecture06.supplyFunction Z p hwd ≠ Rubinstein.Lecture06.supplyFunction Z p' hwd' →
+          Rubinstein.Lecture06.supplyFunction Z p' hwd' k < Rubinstein.Lecture06.supplyFunction Z p hwd k
+'Rubinstein.Lecture06.supplyFunction_coord_lt_of_price_increase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Exams.MIT14121.PS5.monopolyOutput_antitoneOn_unitCost : ∀ (D : Set (ℝ × ℝ)) (q : ℝ → ℝ),
+  AntitoneOn q {c | ∃ p, (p, q c) ∈ D ∧ IsMaxOn (fun z => z.1 * z.2 - c * z.2) D (p, q c)}
+'Exams.MIT14121.PS5.monopolyOutput_antitoneOn_unitCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exams.MIT14121.PS6.increasingDifferences_comp_fst : ∀ (g : ℝ → ℝ),
+  Monotone g →
+    ∀ (f : ℝ × ℝ → ℝ),
+      (∀ (x x' : ℝ), x ≤ x' → Monotone fun y => f (x', y) - f (x, y)) →
+        ∀ (x x' : ℝ), x ≤ x' → Monotone fun y => f (g x', y) - f (g x, y)
+'Exams.MIT14121.PS6.increasingDifferences_comp_fst' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exams.MIT14121.PS6.increasingDifferences_comp_sub_iff_concaveOn : ∀ (h : ℝ → ℝ),
+  Differentiable ℝ h ∧ Differentiable ℝ (deriv h) →
+    ((∀ (x x' : ℝ), x ≤ x' → Monotone fun θ => h (x' - θ) - h (x - θ)) ↔ ConcaveOn ℝ Set.univ h)
+'Exams.MIT14121.PS6.increasingDifferences_comp_sub_iff_concaveOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Exams.MIT14121.PS6.antitone_abs_elasticity_iff_increasingDifferences_log : ∀ (Q : ℝ → ℝ → ℝ) (P : Set ℝ),
+  IsOpen P ∧ P.OrdConnected →
+    (∀ (θ : ℝ), AntitoneOn (fun x => Q x θ) P) →
+      (∀ (θ p : ℝ), p ∈ P → DifferentiableAt ℝ (fun x => Q x θ) p) →
+        (∀ (θ p : ℝ), p ∈ P → 0 < Q p θ) →
+          ((∀ p ∈ P, Antitone fun θ => |deriv (fun x => Q x θ) p * p / Q p θ|) ↔
+            ∀ p ∈ P, ∀ p' ∈ P, p ≤ p' → Monotone fun θ => Real.log (Q p' θ) - Real.log (Q p θ))
+'Exams.MIT14121.PS6.antitone_abs_elasticity_iff_increasingDifferences_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Exams.MIT14121.PS6.HasIncreasingDifferencesLog : (ℝ → ℝ → ℝ) → Set ℝ → Prop
+'Exams.MIT14121.PS6.HasIncreasingDifferencesLog' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Exams.MIT14121.PS6.HasIncreasingDifferencesLog : (ℝ → ℝ → ℝ) → Set ℝ → Prop :=
+fun Q P => ∀ p ∈ P, ∀ p' ∈ P, p ≤ p' → Monotone fun θ => Real.log (Q p' θ) - Real.log (Q p θ)
+@Exams.MIT14121.PS6.aux_profit_singleCrossing : ∀ {Q : ℝ → ℝ → ℝ} {P : Set ℝ},
+  (∀ (θ : ℝ), AntitoneOn (fun x => Q x θ) P) →
+    (∀ (θ p : ℝ), p ∈ P → 0 < Q p θ) →
+      Exams.MIT14121.PS6.HasIncreasingDifferencesLog Q P →
+        ∀ (c : ℝ) {θ θ' : ℝ},
+          θ ≤ θ' →
+            ∀ {q q' : ℝ},
+              q ∈ P → q' ∈ P → q ≤ q' → (q - c) * Q q θ ≤ (q' - c) * Q q' θ → (q - c) * Q q θ' ≤ (q' - c) * Q q' θ'
+'Exams.MIT14121.PS6.aux_profit_singleCrossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Exams.MIT14121.PS6.aux_le_of_isMaxOn_of_isGreatest_singleCrossing : ∀ {f g : ℝ → ℝ} {s : Set ℝ},
+  (∀ q ∈ s, ∀ q' ∈ s, q ≤ q' → f q ≤ f q' → g q ≤ g q') →
+    ∀ {x x' : ℝ}, x ∈ s → IsMaxOn f s x → IsGreatest {y | y ∈ s ∧ IsMaxOn g s y} x' → x ≤ x'
+'Exams.MIT14121.PS6.aux_le_of_isMaxOn_of_isGreatest_singleCrossing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Exams.MIT14121.PS6.greatest_maximizer_le_of_hasIncreasingDifferencesLog : ∀ (Q : ℝ → ℝ → ℝ) (P : Set ℝ),
+  IsOpen P ∧ P.OrdConnected →
+    (∀ (θ : ℝ), AntitoneOn (fun x => Q x θ) P) →
+      (∀ (θ p : ℝ), p ∈ P → DifferentiableAt ℝ (fun x => Q x θ) p) →
+        (∀ (θ p : ℝ), p ∈ P → 0 < Q p θ) →
+          ∀ (c : ℝ),
+            Exams.MIT14121.PS6.HasIncreasingDifferencesLog Q P →
+              ∀ (θ θ' : ℝ),
+                θ ≤ θ' →
+                  ∀ (p p' : ℝ),
+                    IsGreatest {x | x ∈ P ∧ IsMaxOn (fun x => (x - c) * Q x θ) P x} p →
+                      IsGreatest {x | x ∈ P ∧ IsMaxOn (fun x => (x - c) * Q x θ') P x} p' → p ≤ p'
+'Exams.MIT14121.PS6.greatest_maximizer_le_of_hasIncreasingDifferencesLog' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Exams.MIT14121.PS6.hasIncreasingDifferencesLog_iff_antitone_abs_elasticity : ∀ (Q : ℝ → ℝ → ℝ) (P : Set ℝ),
+  IsOpen P ∧ P.OrdConnected →
+    (∀ (θ : ℝ), AntitoneOn (fun x => Q x θ) P) →
+      (∀ (θ p : ℝ), p ∈ P → DifferentiableAt ℝ (fun x => Q x θ) p) →
+        (∀ (θ p : ℝ), p ∈ P → 0 < Q p θ) →
+          (Exams.MIT14121.PS6.HasIncreasingDifferencesLog Q P ↔
+            ∀ p ∈ P, Antitone fun θ => |deriv (fun x => Q x θ) p * p / Q p θ|)
+'Exams.MIT14121.PS6.hasIncreasingDifferencesLog_iff_antitone_abs_elasticity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Exams.MIT14121.PS6.concaveOn_profit_of_concaveOn_demand : ∀ (Q : ℝ → ℝ → ℝ) (P : Set ℝ),
+  IsOpen P ∧ P.OrdConnected →
+    (∀ (θ : ℝ), AntitoneOn (fun x => Q x θ) P) →
+      (∀ (θ p : ℝ), p ∈ P → DifferentiableAt ℝ (fun x => Q x θ) p) →
+        (∀ (θ p : ℝ), p ∈ P → 0 < Q p θ) →
+          ∀ (c : ℝ),
+            (∀ p ∈ P, c ≤ p) → ∀ (θ : ℝ), (ConcaveOn ℝ P fun x => Q x θ) → ConcaveOn ℝ P fun x => (x - c) * Q x θ
+'Exams.MIT14121.PS6.concaveOn_profit_of_concaveOn_demand' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exams.MIT14121.PS6.not_exists_hasIncreasingDifferencesLog_not_concaveOn_demand_not_greatest_maximizer_le : ¬∃ Q P c,
+    (IsOpen P ∧ P.OrdConnected) ∧
+      (∀ (θ : ℝ), AntitoneOn (fun x => Q x θ) P) ∧
+        (∀ (θ p : ℝ), p ∈ P → DifferentiableAt ℝ (fun x => Q x θ) p) ∧
+          (∀ (θ p : ℝ), p ∈ P → 0 < Q p θ) ∧
+            Exams.MIT14121.PS6.HasIncreasingDifferencesLog Q P ∧
+              (¬∀ (θ : ℝ), ConcaveOn ℝ P fun x => Q x θ) ∧
+                ¬∀ (θ θ' : ℝ),
+                    θ ≤ θ' →
+                      ∀ (p p' : ℝ),
+                        IsGreatest {x | x ∈ P ∧ IsMaxOn (fun x => (x - c) * Q x θ) P x} p →
+                          IsGreatest {x | x ∈ P ∧ IsMaxOn (fun x => (x - c) * Q x θ') P x} p' → p ≤ p'
+'Exams.MIT14121.PS6.not_exists_hasIncreasingDifferencesLog_not_concaveOn_demand_not_greatest_maximizer_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Exams.MIT14121.PS6.not_forall_concaveOn_demand_of_greatest_maximizer_le : ¬∀ (Q : ℝ → ℝ → ℝ) (P : Set ℝ),
+    IsOpen P ∧ P.OrdConnected →
+      (∀ (θ : ℝ), AntitoneOn (fun x => Q x θ) P) →
+        (∀ (θ p : ℝ), p ∈ P → DifferentiableAt ℝ (fun x => Q x θ) p) →
+          (∀ (θ p : ℝ), p ∈ P → 0 < Q p θ) →
+            ∀ (c : ℝ),
+              (∀ (θ θ' : ℝ),
+                  θ ≤ θ' →
+                    ∀ (p p' : ℝ),
+                      IsGreatest {x | x ∈ P ∧ IsMaxOn (fun x => (x - c) * Q x θ) P x} p →
+                        IsGreatest {x | x ∈ P ∧ IsMaxOn (fun x => (x - c) * Q x θ') P x} p' → p ≤ p') →
+                ∀ (θ : ℝ), ConcaveOn ℝ P fun x => Q x θ
+'Exams.MIT14121.PS6.not_forall_concaveOn_demand_of_greatest_maximizer_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
++ lake env lean /Users/denisse/Documents/economic-questions-answers/investigations/001-demand-and-price/verification/lean/Price.lean
+'Price.exactTest' depends on axioms: [propext]
+'Price.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Price.localShift' depends on axioms: [propext]
+'Price.atNew' depends on axioms: [propext]
+'Price.weakPrice' depends on axioms: [propext]
+'Price.quantity' depends on axioms: [propext]
+'Price.relationPrice' depends on axioms: [propext]
+'Price.relationStrict' depends on axioms: [propext]
+'Price.profitOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Price.producer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Price.weakID' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Price.conventional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Price.horizontal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Price.descending' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Price.risingDemand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Price.profitIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Price.linearBest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Price.allSigns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Price.adjustment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Price.movingSupply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Price.cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
++ cd /Users/denisse/Documents/economic-questions-answers/investigations/001-demand-and-price
++ python3 --version
+Python 3.15.3
++ node --version
+v24.24.0
++ python3 verification/python/check.py
+Lattice comparisons, local, dual, weak, gap: [19683, 477, 477, 108, 1107]
+Optimum 12 1 2 price, output, profit 7 5 25
+Optimum 14 1 2 price, output, profit 8 6 36
+Optimum 24 2 2 price, output, profit 7 10 50
+Optimum 22 2 2 price, output, profit 13/2 9 81/2
+Optimum 25 1 3 price, output, profit 9 16 96
+Optimum 22 2 4 price, output, profit 15/2 7 49/2
+Optimum 30 3 2 price, output, profit 6 12 48
+44 website reference cases. All assertions passed.
++ python3 verification/tests/extra.py
+Additional checks passed including 64 relational comparisons.
++ node verification/tests/site.cjs
+Passed 44 independent comparisons, absolute tolerance 1e-9
+Market clearing 1573 control combinations OK
+Spare capacity 5082 control combinations OK
+Stock & shortages 10192 control combinations OK
+Scale & costs 1200 control combinations OK
+Seller’s choice 1863 control combinations OK
+Cost plus markup 11760 control combinations OK
+Adjustment 253 control combinations OK
+Remove a premise 7 control combinations OK
+Causal evidence 4 control combinations OK

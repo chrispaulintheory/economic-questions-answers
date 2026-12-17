@@ -1,0 +1,23 @@
+190 Lean files
+demand : AlgebraicLinearOrdering, BudgetSetPreferences, CESDemand, CESIndirectUtility, CESLimits, Choice, ConsumerProblem, Continuity, Convexity, DeadweightLoss, DeadweightLossSign, Debreu, DemandElasticity, DemandFunction, DeprivationPayment, Differentiability, DifferentiableConsumerProblem, ElasticityLinearLeontiefCobbDouglas, ElasticityOfSubstitution, Exams, ExpectedUtility, ExtendedChoice, FisherDemand, GeometricMeanHicksianDemand, GeometricMeanPriceIndexes, HicksianProperties, Homothetic, IndirectPreferences, Insurance, InvarianceToWealth, LambdaConvexity, LawOfDemand, LinearLeontief, Lotteries, MaxAddMinDemand, MonopolyOutput, Monotonicity, MoreRiskAverse, PrimeDualConsumer, ProfitProperties, PsiConvexity, QuasiLinear, QuasiLinearDemand, QuasiLinearExpenditure, QuasiLinearHicksianDemand, QuasiLinearIndirectUtility, RationalizableDemand, RepresentativeConsumer, RiskAversion, RoysIdentity, Rubinstein, Satisficing, SocialChoice, Substitutes, SubstitutesExistence, SupplyFunction, SupplyProperties, Technology, TechnologySkill, Utility, UtilityRepresentation, WalrasLaw
+supply : ConsumerProblem, Continuity, Debreu, DemandElasticity, Differentiability, HicksianProperties, InvarianceToWealth, Preferences, ProfitProperties, QuasiLinear, RelatedIssues, Rubinstein, Satisficing, SupplyFunction, SupplyProperties, TechnologySkill, Utility
+market[ -]?clearing : no text hit
+(partial|general|competitive) equilibrium : no text hit
+excess demand : no text hit
+comparative statics : FeedingPopulation
+increasing[ _]?differences : DemandElasticity, Exams, IncreasingDifferences, TechnologySkill
+elasticity : DemandElasticity, ElasticityLinearLeontiefCobbDouglas, ElasticityOfSubstitution, Exams, FeedingPopulation, MeterFeeding, TechnologySkill
+profit : DemandElasticity, MonopolyOutput, ProducerBehavior, ProfitProperties, ReturnsMaximizer, Rubinstein, SupplyFunction, SupplyProperties
+utility maxim : FisherDemand, GeometricMeanPriceIndexes
+monopol : Exams, MonopolyOutput
+price.tak : no text hit
+production : DerivedTechnology, ProducerBehavior, ProfitProperties, SupplyFunction, SupplyProperties, Technology
+cost : Continuity, DeadweightLossSign, DemandFunction, DeprivationPayment, Exams, FeedingPopulation, GeometricMeanCostOfLiving, GeometricMeanExpenditure, GeometricMeanHicksianDemand, GeometricMeanPriceIndexes, HicksianProperties, IndifferenceCurve, Insurance, MeterFeeding, MonopolyOutput, PrimeDualConsumer, ProducerBehavior, ProfitProperties, Purchase, QuasiLinear, QuasiLinearExpenditure, QuasiLinearHicksianDemand, RationalizableDemand, RecoveredUtility, RepresentativeConsumer, ReturnsMaximizer, Substitutes, SupplyFunction, SupplyProperties, TechnologySkill, UtilityFromExpenditure
+returns to scale : Technology
+capacity : no text hit
+equilibrium : Alignment, BestAttainable, ConcaveClosure, Constructions, Disclosure, Discreteness, Equilibrium, ExpectedState, InducedBeliefs, InducedDominance, OptimalSignals, OptimalValue, Papers, Posteriors, SenderBenefit, Value
+price adjustment : no text hit
+tâtonnement : no text hit
+auction : no text hit
+rationing : no text hit
+stability : no text hit
