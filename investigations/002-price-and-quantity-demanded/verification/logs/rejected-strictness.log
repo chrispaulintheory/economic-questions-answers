@@ -1,0 +1,36 @@
+formal-economics/002-price-and-quantity-demanded/verification/lean/Demand.lean:53:4: error: linarith failed to find a contradiction
+case refine_1
+X : Type u_1
+S : Set X
+u c : X → ℝ
+p q : ℝ
+a b : X
+up : p < q
+ha : Cheapest S u c p a
+hb : Cheapest S u c q b
+A : p * u a + c a ≤ p * u b + c b
+B : q * u b + c b ≤ q * u a + c a
+weak : u b ≤ u a
+h : u b < u a
+old : Cheapest S u c p b
+C : p * u b + c b ≤ p * u a + c a
+⊢ False
+failed
+'Investigation002.dualVector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Investigation002.dualOwn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Investigation002.strictIff' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Investigation002.flatDual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Investigation002.giffen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Investigation002.flatCash' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Investigation002.twoBuyers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Investigation002.market' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Investigation002.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Investigation002.bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Investigation002.oldBasket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubinstein.Lecture05.compensated_law_of_demand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubinstein.Lecture06.hicksianDemand_coord_le_of_price_increase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Exams.MIT14121.PS4.exists_utilities_fixedShares_not_exists_positiveRepresentativeConsumer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

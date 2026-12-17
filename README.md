@@ -29,3 +29,29 @@ The [empirical review](investigations/001-demand-and-price/audits/empirical-audi
 [Executive summary](investigations/001-demand-and-price/executive-summary.md) · [Full investigation](investigations/001-demand-and-price/001-demand-and-price.md) · [Open questions](investigations/001-demand-and-price/unresolved-questions.md)
 
 To try the **nine interactive experiments**, [download the investigation ZIP](investigations/001-demand-and-price.zip?raw=true), extract it, and open `website/index.html` in a browser. Experiment E lets you reproduce all three pricing outcomes above.
+
+## 002 · Does a higher price necessarily reduce the quantity demanded?
+
+**No.** Suppose you have 18 to spend on two foods. When the price of the first food rises from 2 to 3, the most you can afford falls from nine units to six. If you were buying four, you can still buy five. Why would you want to?
+
+### One price increase, three outcomes
+
+Each buyer has 18 to spend. The second food always costs 1 per unit. The buyers have different priorities, and each keeps the same priorities when the price changes.
+
+| What the buyer values | First food at price 2 | First food at price 3 | Second food before → after |
+|---|---:|---:|---:|
+| A mix that leads to equal spending on both foods | 4.5 | 3 | 9 → 9 |
+| Up to two units of the first food, then more of the second | 2 | 2 | 14 → 12 |
+| Enough of a staple to make up for lost variety | 4 | 5 | 10 → 3 |
+
+The last buyer spends 7 more on the staple and gives up seven units of the other food. This is **Giffen behavior**. [Lean verified](investigations/002-price-and-quantity-demanded/verification/lean/README.md) that for this buyer, every price increase within the range from 2 to 3 raises the uniquely optimal quantity of the staple.
+
+### When can we rule out buying more?
+
+Suppose the buyer wants the cheapest way to maintain the same living standard. If only one price rises, any new least-cost basket contains **no more** of that good than any old least-cost basket. In the staple example, giving the buyer 4 extra restores the original basket. With only 18 to spend, the buyer switches to more staple and less variety.
+
+The [empirical review](investigations/002-price-and-quantity-demanded/audits/empirical-audit.md) found evidence of a positive price response for rice among a subgroup of low-income households in China. Higher peak electricity prices reduced peak use in a Japanese experiment. How common each response is across households and goods remains open.
+
+[Executive summary](investigations/002-price-and-quantity-demanded/executive-summary.md) · [Full investigation](investigations/002-price-and-quantity-demanded/002-price-and-quantity-demanded.md) · [Implications for 001](investigations/002-price-and-quantity-demanded/investigation-001-implications.md) · [Open questions](investigations/002-price-and-quantity-demanded/unresolved-questions.md)
+
+To try the **11 interactive experiments**, [download the investigation ZIP](investigations/002-price-and-quantity-demanded.zip?raw=true), extract it, and open `website/index.html` in a browser. Experiment F lets you reproduce the staple example and see how the result changes with income.
