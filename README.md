@@ -23,9 +23,13 @@ The assumptions are that all obligations are denominated in the currency the iss
 
 ## Result and scope
 
-[Horizon.sequence](SovereignPaymentCapacity.lean) proves the proposition by induction on the number of bills. At each date, the available balance, market funding and newly issued currency together cover the bill. The proof applies to every finite horizon, every opening balance, and arbitrary bill and funding schedules, including zero market funding at every date.
+[SovereignPaymentCapacity.sequence](SovereignPaymentCapacity.lean) proves the proposition by induction on the number of bills. At each date, the available balance, market funding and newly issued currency together cover the bill. The proof applies to every finite horizon, every opening balance, and arbitrary bill and funding schedules, including zero market funding at every date.
 
 Classification: conditional mathematical theorem. Payment capacity follows from the assumed issuance rule. Its applicability to actual government institutions requires separate evidence. The theorem establishes nominal funding capacity within the model. It leaves the probability of Romney's broader crisis forecast, actual legal and operational authority, inflation, exchange rates, real resource availability and other sources of financial crisis unresolved.
+
+## Research provenance
+
+The [Formal Economics repository](https://github.com/formal-economics/formal-economics/tree/0747db1a64949b3b1d744fa76eb46898fca7d518) was inspected as a research reference. Its consumer budget constraints and Walras' law were examined for comparison. No matching sovereign payment or settlement theorem was identified, and the proof here was developed independently. The only Lean import is `Std`.
 
 ## Independent verification
 
@@ -41,7 +45,7 @@ The pinned version is Lean 4.31.0. The proof uses only Lean's bundled standard l
 Verification was run independently against the official Lean 4.31.0 release (commit `68218e876d2a38b1985b8590fff244a83c321783`) with warnings treated as errors. It exited successfully and printed
 
 ```text
-'Horizon.sequence' depends on axioms: [propext, Quot.sound]
+'SovereignPaymentCapacity.sequence' depends on axioms: [propext, Quot.sound]
 ```
 
 These are standard Lean foundational axioms. The theorem is formally verified.

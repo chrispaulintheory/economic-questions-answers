@@ -1,7 +1,7 @@
 import Std
 set_option autoImplicit false
 
-namespace Horizon
+namespace SovereignPaymentCapacity
 
 -- All bills in sequence, even when every attempted market rollover fails.
 def closing (cash bill market : Nat) :=
@@ -20,4 +20,4 @@ theorem sequence (bill bid : Nat → Nat) (n t cash : Nat) :
 
 #print axioms sequence
 
-end Horizon
+end SovereignPaymentCapacity
