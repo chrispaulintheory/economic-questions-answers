@@ -1,0 +1,2 @@
+# Constructive government payment
+At each date observe auction proceeds q and valid bill p with cash c. The monetary authority acquires an advance of max(0,p−c−q), simultaneously crediting Treasury. The payment replaces its balance with reserve claims at the receiving bank and an equal deposit there. Next cash is max(0,c+q−p). Add advance repayment to the next p if due. [Sequence](../../verification/lean/Forecast.lean) and [journal](../balance-sheets/journal.csv).

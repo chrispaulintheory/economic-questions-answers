@@ -1,0 +1,36 @@
++ python3 --version
+Python 3.14.6
++ node --version
+v16.13.0
++ python3 verification/python/accounts.py
+tax 5 snapshots {'cash': 0, 'reserves': 220, 'deposit': 120, 'tax': 0, 'invoice': 0, 'advance': 0, 'bank bond': 0, 'saver bond': 0, 'transit': 0, 'supplier deposit': 100}
+bank 5 snapshots {'cash': 0, 'reserves': 220, 'deposit': 200, 'tax': 80, 'invoice': 0, 'advance': 0, 'bank bond': 80, 'saver bond': 0, 'transit': 0, 'supplier deposit': 100}
+saver 5 snapshots {'cash': 0, 'reserves': 220, 'deposit': 120, 'tax': 80, 'invoice': 0, 'advance': 0, 'bank bond': 0, 'saver bond': 80, 'transit': 0, 'supplier deposit': 100}
+advance 5 snapshots {'cash': 0, 'reserves': 300, 'deposit': 200, 'tax': 80, 'invoice': 0, 'advance': 80, 'bank bond': 0, 'saver bond': 0, 'transit': 0, 'supplier deposit': 100}
+none 3 snapshots {'cash': 20, 'reserves': 200, 'deposit': 200, 'tax': 80, 'invoice': 100, 'advance': 0, 'bank bond': 0, 'saver bond': 0, 'transit': 0, 'supplier deposit': 0}
+late 4 snapshots {'cash': 100, 'reserves': 120, 'deposit': 200, 'tax': 80, 'invoice': 100, 'advance': 0, 'bank bond': 80, 'saver bond': 0, 'transit': 0, 'supplier deposit': 0}
+partial 4 snapshots {'cash': 99, 'reserves': 121, 'deposit': 200, 'tax': 80, 'invoice': 100, 'advance': 0, 'bank bond': 79, 'saver bond': 0, 'transit': 0, 'supplier deposit': 0}
+outage 4 snapshots {'cash': 0, 'reserves': 300, 'deposit': 200, 'tax': 80, 'invoice': 100, 'advance': 80, 'bank bond': 0, 'saver bond': 0, 'transit': 100, 'supplier deposit': 0}
++ python3 verification/python/check.py
+A all 9261 triples 0..20
+invalid requests, duplicate funding, authorization, timing, fees, FX, real and future values OK
+B/C contexts, candidates, admissible, paid 576 36864 6912 352
+site fixtures {'A': 80, 'C': 12, 'D': 132, 'F': 1800}
++ python3 verification/tests/supplement.py
+Pair G 100 0 deposits [60, 0] cash 40 remaining [0, 60]
+Pair G 100 1 deposits [0, 60] cash 40 remaining [60, 0]
+Pair G 120 0 deposits [60, 60] cash 0 remaining [0, 0]
+Pair G 120 1 deposits [60, 60] cash 0 remaining [0, 0]
+All journal changes match Journal.entries. Forecast and debt examples OK
++ node verification/tests/site.cjs
+A 80 exact fixture comparisons
+C 12 exact fixture comparisons
+D 132 exact fixture comparisons
+F 1800 exact fixture comparisons
+B/E all 8 traces, both boundaries, reserve and supplier controls OK
++ '[' -n '' ']'
++ lean --version
+dyld[96499]: Library not loaded: @rpath/libInit_shared.dylib
+  Referenced from: <4C4C440C-5555-3144-A141-BFF106A6FD5E> /private/tmp/eqa011.zqTudY/lean-4.31.0-darwin/bin/lean
+  Reason: tried: '/private/tmp/eqa011.zqTudY/lean-4.31.0-darwin/lib/libInit_shared.dylib' (no such file), '/private/tmp/eqa011.zqTudY/lean-4.31.0-darwin/lib/lean/libInit_shared.dylib' (no such file), '/private/tmp/eqa011.zqTudY/lean-4.31.0-darwin/lib/libInit_shared.dylib' (no such file), '/private/tmp/eqa011.zqTudY/lean-4.31.0-darwin/lib/lean/libInit_shared.dylib' (no such file), '/usr/local/lib/libInit_shared.dylib' (no such file), '/usr/lib/libInit_shared.dylib' (no such file, not in dyld cache)
+verification/run.sh: line 17: 96499 Abort trap: 6           lean --version

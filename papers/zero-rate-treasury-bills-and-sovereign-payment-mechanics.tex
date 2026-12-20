@@ -1,0 +1,391 @@
+\documentclass[11pt,letterpaper]{article}
+
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{hyperref}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=blue!60!black,
+  citecolor=blue!60!black,
+  urlcolor=blue!60!black,
+  pdftitle={Zero Interest Rates, 13-Week Treasury Bills, and Sovereign Payment Mechanics},
+  pdfauthor={Economic Questions and Answers Project}
+}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{corollary}{Corollary}[theorem]
+\newtheorem{proposition}{Proposition}
+\theoremstyle{definition}
+\newtheorem{definition}{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}{Remark}
+
+\title{\textbf{Zero Interest Rates, 13-Week Treasury Bills, and Sovereign Payment Mechanics:}\\[0.4em]
+\large Formally Verified Results on Rollover Feasibility, Bank-Bridge Liquidity, and Direct Fiscal Credit}
+
+\author{Economic Questions and Answers Project\\
+\small Synthesizing Investigation 014 and Follow-up Supplement}
+
+\date{December 19, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+A prominent claim in neo-Chartalist and Modern Monetary Theory (MMT) policy discourse holds that currency-issuing governments ``are not funded by bonds'' and---in Warren Mosler's specific institutional proposal---that the United States could execute all scheduled nominal dollar obligations under a permanent zero-interest-rate policy while restricting new marketable Treasury issuance to three-month bills, supported by unlimited zero-interest central-bank credit for member banks. Drawing on thirty-two machine-checked Lean~4 theorems from Investigation~014 and its follow-up supplement in the \emph{Economic Questions and Answers} project (28~theorems in \texttt{Bills.lean} and 4~theorems in \texttt{FedPurchases.lean}, compiled in Lean~4.31.0 using only \texttt{Std} with warnings fatal and audited for foundational axioms) alongside 119,085 exact computational test cases, this paper isolates what is deductively provable from what remains institutionally or behaviorally open.
+
+We establish six main results within explicitly specified discrete-time accounting models: (1)~under par 13-week bill issuance without direct central-bank advances to Treasury, a feasible payment plan exists if and only if at every weekly cutoff cumulative obligations are covered by opening cash, cumulative receipts, and the rolling 13-week window of jointly executable gross issue caps (\texttt{Bills.auctionTest}); (2)~for \emph{any} schedule of authorized nominal payments, Treasury can pay indefinitely using exclusively 13-week bills at par from zero opening cash, zero receipts, and zero pre-existing bank reserves by pairing weekly issuance $s_t = p_t + m_t$ with an intraday zero-cost central-bank loan to the banking sector that is repaid the same day out of government disbursements (\texttt{Bills.billsOnly}, \texttt{Bills.bankBridge}, \texttt{Bills.permanent}); (3)~nevertheless, zero interest and par pricing do \emph{not} by themselves guarantee refinancing---a single 13-week issue fails at maturity without renewal or replacement (\texttt{Bills.failedRollover}), any fixed positive weekly auction cap fails under persistent unit deficits (\texttt{Bills.boundedFailure}), and zero financing cost fails to guarantee par demand whenever holding costs exceed noncash benefits (\texttt{Bills.zeroFunding}); (4)~dispensing with security buyers altogether requires a logically distinct institutional rule---timely, uncapped, interest-free direct credit to Treasury (\texttt{Bills.buyerIndependent}, \texttt{Bills.noSecurities}); (5)~in a single-cutoff model incorporating Federal Reserve bill holdings and secondary-market bids, full par exchange of Fed-held maturities eliminates private retention requirements if and only if \emph{both} primary settlement capacity and Fed resale capacity cover the new cash shortfall, whereas zero primary placement raises zero new cash regardless of the size of the Fed's secondary-market bid (\texttt{FedPurchases.cutoff}, \texttt{zeroRetention}, \texttt{noPlacement}); and (6)~double-entry postings across Treasury, the central bank, a pooled banking sector, and recipients show that under fixed nominal payments, short bills versus reserves alter the composition of public liabilities without changing consolidated net financial claims---an accounting equivalence that establishes neither legal feasibility under current U.S.\ statutes nor macroeconomic equivalence regarding inflation, collateral markets, or exchange rates.
+
+\medskip
+\noindent\textbf{Keywords:} Treasury bills, zero interest rate policy, Warren Mosler, sovereign payment mechanics, debt rollover, central bank liquidity, formal verification, Lean~4, double-entry accounting.\\
+\noindent\textbf{JEL Classification:} E42, E58, E62, H63, C60.
+\end{abstract}
+
+\section{Introduction}
+
+Public and academic debates over sovereign debt management frequently collapse two distinct questions: (i)~whether a sovereign currency issuer \emph{must} sell long-term bonds or rely on pre-existing private savings to execute domestic-currency payments, and (ii)~whether a specific operating regime---such as permanent zero interest rates paired with short-term Treasury bills---can sustain uninterrupted nominal settlement without direct central-bank lending to the Treasury.
+
+In a January~2021 interview (Mosler, 2021, \texttt{M1}) and a July~2024 presentation at the University of Leeds (Mosler, 2024, \texttt{M2}), Warren Mosler outlined a concrete institutional package: maintaining a permanent 0\% overnight policy rate, providing unlimited zero-interest central-bank overdrafts to member banks, restricting new marketable Treasury issuance to a maximum maturity of three months (as an operational substitute for permitting a negative Treasury balance at the Federal Reserve), and having the Federal Reserve bid for longer-dated securities.
+
+At first glance, the proposition ``currency-issuing governments aren't funded by bonds'' and the operational proposal ``pay all U.S.\ obligations using permanent 0\% rates and 13-week Treasury bills'' appear mutually reinforcing. Formal analysis demonstrates, however, that they are \textbf{logically distinct propositions} governed by different institutional rules, different balance-sheet counterparties, and different failure modes. Under ordinary U.S.\ statutory and accounting separation between the Treasury General Account (TGA) and commercial-bank reserve accounts, selling a 13-week Treasury bill \emph{does} credit Treasury's spendable cash balance---even when the settlement reserves used to buy that bill were created moments earlier by the Federal Reserve through a loan to the banking sector.
+
+This working paper synthesizes Investigation~014 and its follow-up supplement (\texttt{014-zero-rate-treasury-bills}), extending the formal payment-capacity framework of Investigations~011 and~012 (Economic Questions and Answers Project, 2026) from exogenous single-horizon obligations to \textbf{endogenous rolling debt maturities} and \textbf{primary/secondary central-bank intermediation}. Specifically, we deliver five contributions:
+\begin{enumerate}[leftmargin=1.5em]
+  \item A necessary and sufficient rolling-window cutoff criterion (\texttt{Bills.auctionTest}) characterizing exactly when par 13-week bill auctions without direct Treasury advances can meet an infinite nominal payment schedule.
+  \item A constructive machine-checked proof (\texttt{Bills.billsOnly}, \texttt{Bills.bankBridge}, \texttt{Bills.permanent}) that for any nominal payment stream, a bills-only zero-interest system can operate indefinitely from zero Treasury cash and zero pre-existing bank reserves via an intraday bank bridge---refuting the necessity of long-term bonds and pre-existing private reserves.
+  \item Four formal counterexamples (\texttt{Bills.failedRollover}, \texttt{boundedFailure}, \texttt{firstDeadline}, \texttt{zeroFunding}) proving that zero interest rates, zero-cost bank funding, and fixed positive auction caps do not by themselves guarantee continuous refinancing or par demand.
+  \item A formal separation between bills-only continuation and buyer-independent direct Treasury credit (\texttt{Bills.buyerIndependent}, \texttt{noSecurities}), augmented by a single-cutoff analysis of Federal Reserve rollovers and secondary-market purchases (\texttt{FedPurchases.cutoff}, \texttt{zeroRetention}, \texttt{noPlacement}).
+  \item An explicit mapping of all nine formal assumptions (\texttt{ASM-014-1}--\texttt{9}) against U.S.\ statutes, Treasury auction regulations, Federal Reserve rules (\texttt{U1--U7}), the 1942--1947 FOMC bill-buying record, and two verified October~2015 91-day Treasury bill auctions (\texttt{E1--E2}).
+\end{enumerate}
+
+\section{Semantic Audit and Primary-Source Scope}
+
+\subsection{Mosler's Proposal and Attribution Discipline}
+
+Direct inspection of primary sources confirms Mosler's core institutional elements while separating his remarks from our independent mathematical formalization (\texttt{EMP-014-1}):
+\begin{itemize}[leftmargin=1.5em]
+  \item \textbf{Mosler (2021, \texttt{M1}):} In \emph{Macro N Cheese} Episode~157 (page dated January~29, 2021; published transcript around 00:35:09--00:35:39), Mosler discusses permitting a negative Treasury balance at the Federal Reserve and suggests a three-month issuance restriction as a practical substitute. One nearby transcript sentence mentions eliminating three-month bills, inconsistent with the repeated restriction and following answer; we adopt the repeated reading corroborated by \texttt{M2} (original audio not independently authenticated).
+  \item \textbf{Mosler (2024, \texttt{M2}):} Draft slides for the University of Leeds (July~15--17, 2024, pp.~1--2 and~7) propose a permanent 0\% policy rate, unlimited free central-bank overdrafts for \textbf{member banks}, a maximum new Treasury maturity of three months, and Fed bids for longer securities (while noting private loan rates can still reflect credit risk).
+\end{itemize}
+Importantly, \texttt{M2} provides unlimited free credit to member banks rather than directly to Treasury, and caps new maturity at \emph{up to} three months. Our model tests the stricter 13-week-only benchmark, leaves legacy contracts payable inside $p_t$ rather than modeling a buyout, and supplies explicit weekly settlement rules whose proofs are our own.
+
+\subsection{Disaggregating ``Funded by Bonds''}
+
+Table~\ref{tab:semantics} disaggregates five distinct interpretations of the natural-language claim that ``currency-issuing governments aren't funded by bonds'' (\texttt{DEF-014-1}).
+
+\begin{table}[htbp]
+\centering
+\caption{Semantic Disaggregation of ``Currency-Issuing Governments Aren't Funded by Bonds''}
+\label{tab:semantics}
+\small
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{4.8cm} >{\raggedright\arraybackslash}p{2.6cm} X}
+\toprule
+Natural-Language Interpretation & Formal Verdict & Epistemic Classification \& Lean Witness \\
+\midrule
+1.\ Must Treasury sell new \emph{long-term} bonds or notes? & \textbf{No (in model).} & Conditionally refuted via 13-week bills-only witness (\texttt{Bills.billsOnly}, \texttt{permanent}); legacy obligations remain payable in $p_t$. \\
+\addlinespace
+2.\ Do primary sales provide Treasury with spendable cash? & \textbf{Yes.} & Accounting inflow in model (\texttt{Bills.Pays}, \texttt{postings}) and documented U.S.\ rule (31~U.S.C.\ \S3104, \texttt{U1--U2}). Secondary resales do not credit Treasury. \\
+\addlinespace
+3.\ Must private agents already possess settlement reserves? & \textbf{No (in model).} & Conditionally refuted via intraday Fed bank bridge (\texttt{Bills.bankBridge}). Bank participation as buyer remains required. \\
+\addlinespace
+4.\ Can the public sector dispense with \emph{all} new security sales even under a total buyer strike? & \textbf{Conditionally yes} with direct credit; \textbf{refuted} without. & Verified under direct Treasury advances (\texttt{Bills.buyerIndependent}, \texttt{noSecurities}); refuted under binding cash rules (\texttt{failedRollover}, \texttt{boundedFailure}). \\
+\addlinespace
+5.\ Are bills-only and direct-credit regimes macroeconomically identical or immediately lawful in the U.S.? & \textbf{Unresolved.} & Open institutional and empirical questions (\texttt{Q-014-1}--\texttt{Q-014-3}); accounting identities do not imply legal authority or real equivalence. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\section{Double-Entry Anatomy: Following \$100 Through the Accounts}
+
+Consider a single authorized \$100 government transfer starting from zero Treasury cash, zero bank reserves, zero tax receipts, zero legacy service, a willing pooled banking sector, and zero-cost intraday central-bank liquidity. Table~\ref{tab:hundred} traces the ordered double-entry postings at Week~0.
+
+\begin{table}[htbp]
+\centering
+\caption{Ordered Double-Entry Postings for a \$100 Payment From Zero Opening Balances (Week~0)}
+\label{tab:hundred}
+\small
+\begin{tabular}{lrrrrr}
+\toprule
+Ordered Operation & Treasury Cash & Bank Reserves & Bank Debt to Fed & Bank-Held Bills & Recipient Deposit \\
+\midrule
+0.\ Opening balances & 0 & 0 & 0 & 0 & 0 \\
+1.\ Fed lends 100 to bank (intraday, 0\%) & 0 & 100 & 100 & 0 & 0 \\
+2.\ Bank buys new 13-week bill at par & 100 & 0 & 100 & 100 & 0 \\
+3.\ Treasury pays 100; bank credits recipient & 0 & 100 & 100 & 100 & 100 \\
+4.\ Bank repays Fed 100 & 0 & 0 & 0 & 100 & 100 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Every reserve dollar used to purchase the bill was originated by the Federal Reserve in Step~1---requiring no pre-existing reserves or household saving---while Treasury's spendable balance in Step~2 came strictly from selling the bill. At Step~4, the Fed loan is extinguished, the recipient holds a \$100 deposit, and the bank holds a \$100 Treasury bill against its deposit liability.
+
+\textbf{Week~13 is the decisive test.} When the bill matures, Treasury holds \$0 cash against \$100 due. Three distinct outcomes follow: (A)~if a bank repeats Steps~1--4 at par, the system rolls into a new \$100 bill due at Week~26 and can continue indefinitely; (B)~if no buyer appears and no replacement cash exists, payment fails despite zero interest; (C)~if an institutional rule authorizes a timely \$100 zero-interest advance directly from the Fed to Treasury, redemption succeeds, the bank holds \$100 reserves instead of a bill, and Treasury owes \$100 to the Fed. Under rule~(C), Treasury could also have paid at Week~0 without issuing any security.
+
+\section{Formal Model and Machine-Verified Theorems (\texttt{Bills.lean})}
+
+All twenty-eight theorems in \texttt{Bills.lean} were verified in official \textbf{Lean~4.31.0} (commit \texttt{68218e876d2a38b1985b8590fff244a83c321783}) with \texttt{lean -DwarningAsError=true} and \texttt{set\_option autoImplicit false}, importing only \texttt{Std} (no Mathlib dependency). Read-only inspection of the upstream \emph{Formal Economics} repository (commit \texttt{0747db1a64949b3b1d744fa76eb46898fca7d518}) found no existing sovereign bill-rollover or bank-bridge theorem; all declarations were constructed independently. Every declaration passed \texttt{\#print axioms} auditing (\texttt{lean.log}) with only subsets of \{\texttt{propext}, \texttt{Quot.sound}, \texttt{Classical.choice}\} and zero unproved placeholders.
+
+\subsection{Discrete-Time Accounting Primitives and Stock-Flow Conservation}
+
+Let $\mathrm{Flow} := \mathbb{N} \to \mathbb{N}$ denote weekly flows of nonnegative whole monetary units from inception $t = 0$, and let $\mathrm{noneSold}(t) := 0$. Define cumulative sums $\mathrm{total}(f, n) := \sum_{t=0}^{n-1} f(t)$, 13-week maturity $\mathrm{mature}(s, t) := \mathrm{dueAfter}(s, 13, t)$ (equal to $s(t-13)$ if $13 \le t$ and $0$ otherwise), and rolling outstanding stock $\mathrm{stock}(s, t) := \mathrm{window}(s, 13, t)$ summing at most the 13 issues preceding week $t$ back to inception (\texttt{Bills.lean}, lines~9--24).
+
+\begin{lemma}[Redemption, Stock Turnover, and Rolling Window Bounds --- \texttt{redemption}, \texttt{extendWindow}, \texttt{turnover}, \texttt{windowMono}, \texttt{windowBound}, \texttt{beforeFirstMaturity}]
+For all $s, \mathrm{cap} \in \mathrm{Flow}$ and $b, k, t, n \in \mathbb{N}$:
+\begin{enumerate}[leftmargin=1.5em]
+  \item $\mathrm{mature}(s, t+13) = s(t)$ (\texttt{L26--27});
+  \item $\mathrm{stock}(s, t+1) + \mathrm{mature}(s, t) = \mathrm{stock}(s, t) + s(t)$ (\texttt{L43--46});
+  \item $(\forall u,\; s(u) \le \mathrm{cap}(u)) \implies \mathrm{window}(s, k, t) \le \mathrm{window}(\mathrm{cap}, k, t)$ (\texttt{L48--55});
+  \item $\mathrm{window}(u \mapsto b, k, t) \le k \cdot b$ (\texttt{L57--66});
+  \item $n \le 13 \implies \mathrm{stock}(s, n) = \mathrm{total}(s, n)$ (\texttt{L179--187}).
+\end{enumerate}
+\end{lemma}
+
+For opening cash $o \in \mathbb{N}$, receipts $r$, non-model-bill payments $p$ (including legacy debt service), par 13-week sales $s$, direct Treasury advances $a$, and opening cash path $c$, define the paid-path predicate (\texttt{L71--73}):
+\[
+\mathrm{Pays}(o, r, p, s, a, c) :\iff c(0) = o \;\land\; \forall t \in \mathbb{N},\; c(t+1) + p(t) + \mathrm{mature}(s, t) = c(t) + r(t) + s(t) + a(t).
+\]
+Because $c(t+1) \in \mathbb{N}$ appears in an exact equality, hidden overdrafts are forbidden and $\mathrm{funded}$ (\texttt{L75--78}) gives $p(t) + \mathrm{mature}(s, t) \le c(t) + r(t) + s(t) + a(t)$ at every week.
+
+\begin{theorem}[Cumulative Ledger Identity, Exact Cash Test, and Four-Sector Postings --- \texttt{ledger}, \texttt{cashTest}, \texttt{postings}]
+\label{thm:ledger}
+\begin{enumerate}[leftmargin=1.5em]
+  \item (\texttt{ID-014-1}, \texttt{L82--90}) If $\mathrm{Pays}(o, r, p, s, a, c)$, then for every $n \in \mathbb{N}$:
+  \[
+  c(n) + \mathrm{total}(p, n) = o + \mathrm{total}(r, n) + \mathrm{stock}(s, n) + \mathrm{total}(a, n).
+  \]
+  \item (\texttt{cashTest}, \texttt{L93--108})
+  \[
+  (\exists c,\; \mathrm{Pays}(o, r, p, s, a, c)) \iff \forall n \in \mathbb{N},\; \mathrm{total}(p, n) \le o + \mathrm{total}(r, n) + \mathrm{stock}(s, n) + \mathrm{total}(a, n).
+  \]
+  \item (\texttt{postings}, \texttt{L303--314}) For all $r, p, s, m, a, l \in \mathbb{Z}$, setting $\Delta\mathrm{cash} = r+s+a-p-m$, $\Delta\mathrm{reserves} = l+p+m-r-s$, $\Delta\mathrm{bills} = s-m$, and $\Delta\mathrm{deposits} = p-r$ satisfies simultaneously $\Delta\mathrm{cash} = \Delta\mathrm{bills} + a + (r-p)$, $a+l = \Delta\mathrm{cash} + \Delta\mathrm{reserves}$, $\Delta\mathrm{reserves} + \Delta\mathrm{bills} = \Delta\mathrm{deposits} + l$, $\Delta\mathrm{deposits} = p-r$, and $\Delta\mathrm{reserves} + \Delta\mathrm{bills} - l = p-r$.
+\end{enumerate}
+\end{theorem}
+
+\subsection{Necessary and Sufficient Auction Condition (\texttt{THM-014-A})}
+
+Define $\mathrm{AuctionPlan}(o, r, p, \mathrm{cap}) :\iff \exists s\, c,\; (\forall t,\, s(t) \le \mathrm{cap}(t)) \land \mathrm{Pays}(o, r, p, s, \mathrm{noneSold}, c)$ (\texttt{L112--113}), where $\mathrm{cap}$ is a jointly executable weekly par-sale ceiling with costless cash carry (\texttt{ASM-014-4}).
+
+\begin{theorem}[Exact Auction-Cap Cutoff Criterion --- \texttt{Bills.auctionTest}, \texttt{Bills.noNewFunding}]
+\label{thm:auction}
+For all $o \in \mathbb{N}$ and $r, p, \mathrm{cap} \in \mathrm{Flow}$:
+\begin{enumerate}[leftmargin=1.5em]
+  \item (\texttt{L118--131}) $\mathrm{AuctionPlan}(o, r, p, \mathrm{cap}) \iff \forall n \in \mathbb{N},\; \mathrm{total}(p, n) \le o + \mathrm{total}(r, n) + \mathrm{stock}(\mathrm{cap}, n)$.
+  \item (\texttt{L134--142}) $(\exists c,\; \mathrm{Pays}(o, r, p, \mathrm{noneSold}, \mathrm{noneSold}, c)) \iff \forall n \in \mathbb{N},\; \mathrm{total}(p, n) \le o + \mathrm{total}(r, n)$.
+\end{enumerate}
+\end{theorem}
+
+Repeated refinancing therefore cannot accumulate net bill funding above the rolling 13-week cap window $\mathrm{stock}(\mathrm{cap}, n)$. Sufficiency holds by selling at the cap ($s := \mathrm{cap}$) and carrying nonnegative residual cash; necessity follows from \texttt{ledger}, \texttt{zeroTotal}, and \texttt{windowMono}.
+
+\subsection{Indefinite 13-Week Continuation and the Bank Bridge (\texttt{THM-014-B})}
+
+Define the causal rolling issuance policy $\mathrm{roll}(p, t) := p(t) + (\mathrm{if}\; 13 \le t\;\mathrm{then}\;\mathrm{roll}(p, t-13)\;\mathrm{else}\;0)$ (\texttt{L157--159}), satisfying $\mathrm{roll}(p, t) = p(t) + \mathrm{mature}(\mathrm{roll}(p), t)$ (\texttt{rollRule}, \texttt{L161--164}). Define the single-week bank-bridge predicate (\texttt{L232--234}) and riskless zero-cost overnight quote predicate (\texttt{L256--257}):
+\begin{align*}
+\mathrm{Bridge}(\mathrm{issue}, \mathrm{transfer}, \mathrm{redemption}, \mathrm{loan}) &:\iff \mathrm{issue} \le \mathrm{loan} \land \mathrm{transfer} + \mathrm{redemption} \le \mathrm{issue} \\
+&\qquad \land (\mathrm{loan} - \mathrm{issue}) + \mathrm{transfer} + \mathrm{redemption} = \mathrm{loan}, \\
+\mathrm{overnight}(\mathrm{principal}, \mathrm{repayment}) &:\iff \mathrm{principal} \le \mathrm{repayment} \land \mathrm{repayment} \le \mathrm{principal}.
+\end{align*}
+
+\begin{theorem}[Indefinite Bills-Only Path, Bank Bridge, and Permanent Zero-Rate Witness --- \texttt{billsOnly}, \texttt{debtOutstanding}, \texttt{bankBridge}, \texttt{permanent}]
+\label{thm:bills}
+For every nominal payment schedule $p \in \mathrm{Flow}$:
+\begin{enumerate}[leftmargin=1.5em]
+  \item (\texttt{billsOnly}, \texttt{L166--170}) $\mathrm{Pays}(0, \mathrm{noneSold}, p, \mathrm{roll}(p), \mathrm{noneSold}, \mathrm{noneSold})$.
+  \item (\texttt{debtOutstanding}, \texttt{L172--177}) For every $n \in \mathbb{N}$, $\mathrm{stock}(\mathrm{roll}(p), n) = \mathrm{total}(p, n)$.
+  \item (\texttt{bankBridge}, \texttt{L236--242}) For every $t \in \mathbb{N}$, $\mathrm{Bridge}(\mathrm{roll}(p, t), p(t), \mathrm{mature}(\mathrm{roll}(p), t), \mathrm{roll}(p, t))$ and $\mathrm{stock}(\mathrm{roll}(p), t+1) = \mathrm{stock}(\mathrm{roll}(p), t) + p(t)$.
+  \item (\texttt{permanent}, \texttt{L267--275}) There exist $\mathrm{quote} : \mathbb{N} \to \mathbb{N} \to \mathbb{N}$ and $s \in \mathrm{Flow}$ such that (a)~$\forall \mathrm{day}, q,\; \mathrm{overnight}(q, \mathrm{quote}(\mathrm{day}, q)) \land \mathrm{quote}(\mathrm{day}, q) = q$, (b)~$\mathrm{Pays}(0, \mathrm{noneSold}, p, s, \mathrm{noneSold}, \mathrm{noneSold})$, and (c)~$\forall t,\; \mathrm{mature}(s, t+13) = s(t) \land \mathrm{Bridge}(s(t), p(t), \mathrm{mature}(s, t), s(t))$.
+\end{enumerate}
+\end{theorem}
+
+Theorem~\ref{thm:bills} refutes the claims that long-term bonds or pre-existing bank reserves are mathematically necessary for continuous nominal payment. However, \texttt{permanent} proves \emph{coexistence} of a zero overnight quote and a bills-only path under assumed par acceptance (\texttt{ASM-014-4}, \texttt{6}) and expanding borrowing authority (\texttt{ASM-014-8}); the quote does not compel private bidding.
+
+\subsection{Counterexamples to Unconditional Sufficiency and Par Pricing}
+
+Define $\mathrm{once}(t) := 100$ if $t = 0$ and $0$ otherwise, and define weak break-even willingness to hold one bill to redemption (\texttt{L282--283}):
+\[
+\mathrm{willing}(\mathrm{face}, \mathrm{price}, \mathrm{funding}, \mathrm{cost}, \mathrm{benefit}) :\iff \mathrm{price} + \mathrm{funding} + \mathrm{cost} \le \mathrm{face} + \mathrm{benefit}.
+\]
+
+\begin{theorem}[Rollover, Fixed-Cap, Timing, and Pricing Counterexamples --- \texttt{failedRollover}, \texttt{boundedFailure}, \texttt{firstDeadline}, \texttt{overnightPrice}, \texttt{competitivePar}, \texttt{parChoice}, \texttt{zeroFunding}]
+\label{thm:counterexamples}
+\begin{enumerate}[leftmargin=1.5em]
+  \item (\texttt{CEX-014-A}, \texttt{failedRollover}, \texttt{L192--202}) $\mathrm{once}$ satisfies the cutoff condition for all $n \le 13$, yet fails at Week~13 ($n = 14$): $\neg\mathrm{AuctionPlan}(0, \mathrm{noneSold}, \mathrm{once}, \mathrm{once})$.
+  \item (\texttt{CEX-014-B}, \texttt{boundedFailure}, \texttt{L145--153}) For all $o, b \in \mathbb{N}$, $\neg\mathrm{AuctionPlan}(o, \mathrm{noneSold}, (t \mapsto 1), (t \mapsto b))$, failing by cutoff $n = o + 13b + 1$.
+  \item (\texttt{CEX-014-A}, \texttt{firstDeadline}, \texttt{L245--251}) $\mathrm{AuctionPlan}(0, \mathrm{noneSold}, \mathrm{once}, \mathrm{roll}(\mathrm{once}))$ holds, whereas delaying the identical issue schedule by one week fails at $n = 1$.
+  \item (\texttt{THM-014-D}, \texttt{L259--262}, \texttt{L285--294}) $\mathrm{overnight}(q, r) \iff r = q$; no-arbitrage ($\mathrm{face} \le \mathrm{price}+0$) plus frictionless acceptance ($\mathrm{willing}(\mathrm{face}, \mathrm{price}, 0, 0, 0)$) yields $\mathrm{price} = \mathrm{face}$; and $\mathrm{willing}(\mathrm{face}, \mathrm{face}, 0, \mathrm{cost}, \mathrm{benefit}) \iff \mathrm{cost} \le \mathrm{benefit}$.
+  \item (\texttt{CEX-014-C}, \texttt{zeroFunding}, \texttt{L296--298}) $\neg\mathrm{willing}(100, 100, 0, 1, 0) \land \mathrm{willing}(100, 99, 0, 1, 0) \land \mathrm{willing}(100, 100, 0, 1, 1)$.
+\end{enumerate}
+\end{theorem}
+
+\subsection{Buyer-Independent Direct Treasury Credit (\texttt{THM-014-C})}
+
+For arbitrary realized sales $s \in \mathrm{Flow}$, define $\mathrm{remaining}(o, r, p, s, 0) := o$, $\mathrm{remaining}(o, r, p, s, t+1) := (\mathrm{remaining}(o, r, p, s, t) + r(t) + s(t)) - (p(t) + \mathrm{mature}(s, t))$ (truncated in $\mathbb{N}$), and $\mathrm{needed}(o, r, p, s, t) := (p(t) + \mathrm{mature}(s, t)) - (\mathrm{remaining}(o, r, p, s, t) + r(t) + s(t))$ (\texttt{L206--210}).
+
+\begin{theorem}[Buyer-Independent Payment and Minimal Draw --- \texttt{buyerIndependent}, \texttt{noSecurities}, \texttt{minimumDraw}]
+\label{thm:direct}
+For all $o \in \mathbb{N}$ and $r, p, s \in \mathrm{Flow}$:
+\begin{enumerate}[leftmargin=1.5em]
+  \item (\texttt{L212--216}) $\mathrm{Pays}(o, r, p, s, \mathrm{needed}(o, r, p, s), \mathrm{remaining}(o, r, p, s))$.
+  \item (\texttt{L218--220}) $\exists a\, c,\; \mathrm{Pays}(o, r, p, \mathrm{noneSold}, a, c)$.
+  \item (\texttt{L222--226}) $\forall t, x \in \mathbb{N},\; p(t) + \mathrm{mature}(s, t) \le \mathrm{remaining}(o, r, p, s, t) + r(t) + s(t) + x \iff \mathrm{needed}(o, r, p, s, t) \le x$.
+\end{enumerate}
+\end{theorem}
+
+\section{Follow-Up Analysis: Central Bank Purchases and Rollovers (\texttt{FedPurchases.lean})}
+
+To evaluate the objection that the Federal Reserve can simply buy Treasury bills if private buyers decline to hold them, the follow-up supplement (\texttt{fed-purchases.md}, \texttt{FedPurchases.lean}) distinguishes four par operations (Table~\ref{tab:fedops}) and formalizes a single payment cutoff.
+
+\begin{table}[htbp]
+\centering
+\caption{Balance-Sheet Separation of Four Central-Bank and Primary-Market Operations at Par}
+\label{tab:fedops}
+\small
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{4.3cm} r X}
+\toprule
+Operation at Par & Treasury Cash & Other Balance-Sheet Changes \\
+\midrule
+1.\ Bank buys new \$100 bill & $+\$100$ & Bank swaps \$100 reserves for bill; Fed shifts liabilities from reserves to Treasury; Treasury owes \$100. \\
+\addlinespace
+2.\ Fed buys that bill from bank (secondary market) & $\$0$ & Bank receives \$100 reserves, gives up bill; Fed holds bill and owes \$100 reserves; Treasury owes Fed instead of bank. \\
+\addlinespace
+3.\ Fed exchanges maturing \$100 bill (SOMA rollover) & $\$0$ net & Old principal and new issue offset; no fresh public cash needed for principal, and zero net cash raised for new spending. \\
+\addlinespace
+4.\ Hypothetical direct Fed subscription (\$20) & $+\$20$ & Fed acquires new claim and credits Treasury directly; bill and Treasury deposit cancel inside consolidated public sector. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Let $c$ be available cash plus receipts, $p$ other payments, $m$ maturing face, $r$ Fed-held maturing face exchanged at par, $d$ jointly attainable primary placement, $h$ private retention capacity, and $f$ secondary-market Fed purchase capacity. Define (\texttt{FedPurchases.lean}, lines~11--14):
+\begin{align*}
+\mathrm{CanSettle}(c, p, m, r, d, h, f) :\iff{}& r \le m \land \exists\, x, y, z \in \mathbb{N},\; x \le d \land y \le h \land z \le f \\
+&\land x = y + z \land p + m \le c + r + x.
+\end{align*}
+
+\begin{theorem}[Primary Placement, Private Retention, and Fed Resale --- \texttt{THM-014-E}, \texttt{FedPurchases.cutoff}, \texttt{zeroRetention}, \texttt{noPlacement}, \texttt{exampleCases}]
+\label{thm:fed}
+Verified in Lean~4.31.0 with axioms \{\texttt{propext}, \texttt{Classical.choice}, \texttt{Quot.sound}\}:
+\begin{enumerate}[leftmargin=1.5em]
+  \item (\texttt{L17--25}) $\mathrm{CanSettle}(c, p, m, r, d, h, f) \iff r \le m \land p + m \le c + r + \min(d, h + f)$.
+  \item (\texttt{L29--32}) $\mathrm{CanSettle}(c, p, m, m, d, 0, f) \iff p \le c + d \land p \le c + f$.
+  \item (\texttt{L36--39}) $\mathrm{CanSettle}(c, p, m, m, 0, h, f) \iff p \le c$.
+  \item (\texttt{L42--48}) With $c=0$ and $m=r=100$: $\mathrm{CanSettle}(0, 0, 100, 100, 0, 0, 0)$ holds; $\neg\mathrm{CanSettle}(0, 20, 100, 100, 0, 0, 1000)$; $\mathrm{CanSettle}(0, 20, 100, 100, 20, 0, 20)$ holds; and reducing either $d$ or $f$ to $19$ fails.
+\end{enumerate}
+\end{theorem}
+
+Theorem~\ref{thm:fed} refines \texttt{CEX-014-A}: if the Fed already holds and exchanges all maturing bills ($r=m$) and buys the new issuance in the secondary market, private investors need not \emph{retain} any new bills ($h=0$). Yet because a secondary purchase never enters Treasury's cash account a second time, raising net new cash ($p > c$) still fails completely whenever primary placement $d = 0$, regardless of how large the secondary bid $f$ is. Historically, the FOMC's October~7, 1947 policy record documents the 1942--July~10, 1947 posted $\frac{3}{8}\%$ bill-buying policy (\texttt{EMP-014-4}), illustrating how a standing secondary bid can motivate primary dealer bidding without conferring authority for direct subscriptions today.
+
+\section{Independent Computational Verification}
+
+Independent exact-arithmetic harnesses (\texttt{check.py}, \texttt{fed\_purchases.py}, \texttt{test-model.js}) cross-checked the formal specifications across \textbf{119,085 finite cutoff cases} plus multi-week simulations and historical prices:
+\begin{itemize}[leftmargin=1.5em]
+  \item \textbf{Forward search vs.\ \texttt{Bills.auctionTest} (40,960 cases):} An independent state-space search over explicit 13-week maturity queues matched the rolling-window inequality on all 32,768 sparse 28-week schedules (3,956 feasible) and all 8,192 dense 4-week schedules with receipts.
+  \item \textbf{Multi-regime reconciliation and signed postings:} Four schedules (40, 131, 27, and 1,040 weeks) across three regimes (bank-bridge, direct credit, switch at Week~13) satisfied all five balance-sheet identities every week and produced identical ending deposits (100, 131, 0, and 19,744); 7,168 signed posting tuples verified \texttt{Bills.postings}.
+  \item \textbf{Fed-purchase enumeration (78,125 cases):} Exhaustive enumeration over $(c,p,m,r,d,h,f) \in \{0,\dots,4\}^7$ matched \texttt{FedPurchases.cutoff}, \texttt{zeroRetention}, and \texttt{noPlacement} on all 78,125 combinations (29,371 feasible).
+  \item \textbf{Interactive model and axiom audit:} Node~16.13.0 passed 1,536 simulator configurations and 5 boundary maturity checks; headless Chrome verified 390px and 1230px layouts; Python programmatically confirmed zero forbidden Lean keywords and exact 1-to-1 axiom logs for all 32 theorems.
+\end{itemize}
+
+\section{Institutional Mapping and Empirical Evidence}
+
+Table~\ref{tab:assumptions} maps all nine formal assumptions (\texttt{ASM-014-1}--\texttt{9}) to U.S.\ statutory and operational reality (\texttt{U1--U7}, \texttt{E1--E2}). Under 31~U.S.C.\ \S3104 and \S3101 (\texttt{U1}), Treasury bills are statutory borrowing subject to the debt limit. Federal Reserve accounts (\texttt{U2}) separate bank reserves from the TGA, and GAO-15-476 (p.~8 \& n.~8, \texttt{U3}) documents that Treasury cannot plan on Fed overdrafts given the lack of lending authority. Federal Reserve Act \S14(b)(1) (\texttt{U4}) prescribes open-market purchases; 31~C.F.R.\ \S356.22(b) (\texttt{U5}) caps ordinary competitive single-bidder awards at 35\%; primary dealer guidelines (\texttt{U6}) supply no guarantee of unlimited par bids; and the discount window (\texttt{U6}) requires eligible collateral.
+
+\begin{table}[htbp]
+\centering
+\caption{Mapping of Formal Assumptions (\texttt{ASM-014-1}--\texttt{9}) to U.S.\ Institutional and Empirical Tests}
+\label{tab:assumptions}
+\scriptsize
+\begin{tabularx}{\textwidth}{>{\ttfamily}p{1.8cm} >{\raggedright\arraybackslash}p{5.5cm} X}
+\toprule
+ID & Formal Role & Institutional / Empirical Test (\texttt{U1--U7}, \texttt{E1--E2}) \\
+\midrule
+ASM-014-1 & Whole nonnegative units, usable cash, one weekly deadline. & Reconcile intraday debit/credit timestamps and settlement denominations (\texttt{U5}). \\
+ASM-014-2 & Receipts, sales, and draws settle before due transfers; final settlement. & Delayed sale settlement breaks feasibility (\texttt{firstDeadline}); check settlement windows (\texttt{U2}, \texttt{U5}). \\
+ASM-014-3 & Par 13-week bills paying exact face; legacy payments in $p_t$. & Inspect auction awards, holiday schedules, and legacy redemptions (\texttt{U7}, \texttt{E1}). \\
+ASM-014-4 & Jointly executable cap path with costless cash carry; unbounded for \texttt{roll}. & Test executable bids under balance-sheet, award, and statutory debt limits (\texttt{U1}, \texttt{U5}, \texttt{U6}). \\
+ASM-014-5 & Zero reserve rate; unlimited riskless 0\% intraday bank funding. & Contrast with collateralized discount window, eligibility, and net funding spreads (\texttt{U6}, \texttt{E2}). \\
+ASM-014-6 & Eligible buyers accept weak break-even at par with full capacity. & Measure dealer inventories, regulatory leverage costs, and collateral services (\texttt{parChoice}, \texttt{M2}). \\
+ASM-014-7 & Counterfactual timely, uncapped, 0\% direct Treasury credit (Theorem~\ref{thm:direct}). & Counterfactual under ordinary U.S.\ rules; GAO documents lack of Fed overdraft authority (\texttt{U3--U4}). \\
+ASM-014-8 & Authorized domestic payments, expanding debt headroom, no terminal payoff. & Check 31~U.S.C.\ \S3101 debt-limit headroom and gross issuance timing (\texttt{U1}). \\
+ASM-014-9 & Single pooled banking sector; \texttt{postings} models current transfers/taxes. & Account for heterogeneous interbank reserve flows and legacy principal amortization (\texttt{U2}, \texttt{U5}). \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Table~\ref{tab:auctions} records two October~2015 91-day U.S.\ Treasury bill auctions verified via exact rational arithmetic (\texttt{E1--E2}, \texttt{EMP-014-3}). Both occurred during the same 0--0.25\% FOMC target range (reaffirmed September~17 and October~28, 2015) with zero SOMA awards.
+
+\begin{table}[htbp]
+\centering
+\caption{Two Computationally Verified October~2015 91-Day U.S.\ Treasury Bill Auctions (\texttt{E1--E2})}
+\label{tab:auctions}
+\small
+\begin{tabular}{llllrrrl}
+\toprule
+Auction & CUSIP & Issue $\to$ Maturity & High Rate & Median & Verified Price & Accepted Face (USD) & SOMA \\
+\midrule
+2015-10-13 & \texttt{912796GX1} & 10-15 $\to$ 01-14 (91d) & 0.000\% & 0.000\% & \textbf{100.000000} & \$20,000,513,500 & \$0 \\
+2015-10-19 & \texttt{912796GY9} & 10-22 $\to$ 01-21 (91d) & 0.015\% & 0.000\% & \textbf{99.996208} & \$26,000,105,100 & \$0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+These two records confirm that a 91-day U.S.\ bill has cleared at exact par (\$100) without Fed primary purchases and that sub-par clearing prices occur even inside an unchanged near-zero band (and even when the median rate is 0.000\%). Because 2015 operated under a temporary target band with conventional multi-maturity issuance, these observations neither confirm nor refute par clearing under a permanent 0\% bills-only regime.
+
+\section{Verification Ledger, Guardrails, and Open Questions}
+
+Table~\ref{tab:ledger} summarizes all thirty-two formally verified Lean~4 declarations.
+
+\begin{table}[htbp]
+\centering
+\caption{Master Verification and Epistemic Classification Ledger (Lean~4.31.0, \texttt{Std} Only)}
+\label{tab:ledger}
+\scriptsize
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{2.9cm} >{\raggedright\arraybackslash}p{3.4cm} >{\raggedright\arraybackslash}p{2.0cm} >{\raggedright\arraybackslash}p{2.3cm} X}
+\toprule
+Theme / ID & Lean Declaration(s) & File & Audited Axioms & Epistemic Status \& Boundary \\
+\midrule
+\texttt{ID-014-1} Stock-flow \& 4-sector ledger & \texttt{redemption}, \texttt{extendWindow}, \texttt{turnover}, \texttt{windowMono}, \texttt{windowBound}, \texttt{beforeFirstMaturity}, \texttt{funded}, \texttt{ledger}, \texttt{postings} & \texttt{Bills.lean} & \texttt{propext} to \{\texttt{propext}, \texttt{Classical.choice}, \texttt{Quot.sound}\} & Verified accounting identities; transfer-only journal; no behavioral causality. \\
+\addlinespace
+\texttt{THM-014-A} Exact cash \& auction cutoffs & \texttt{cashTest}, \texttt{zeroTotal}, \texttt{auctionTest}, \texttt{noNewFunding} & \texttt{Bills.lean} & \texttt{propext} to \{\texttt{propext}, \texttt{Quot.sound}\} & Verified conditional truth; requires jointly executable caps (\texttt{ASM-014-1}--\texttt{4}). \\
+\addlinespace
+\texttt{THM-014-B} Bills-only path \& bank bridge & \texttt{rollRule}, \texttt{billsOnly}, \texttt{debtOutstanding}, \texttt{bankBridge}, \texttt{permanent} & \texttt{Bills.lean} & \{\texttt{propext}, \texttt{Quot.sound}\} to full 3-axiom union & Verified conditional truth; refutes necessity of long bonds and prior reserves; assumes par acceptance. \\
+\addlinespace
+\texttt{THM-014-C} Direct Treasury credit & \texttt{buyerIndependent}, \texttt{noSecurities}, \texttt{minimumDraw} & \texttt{Bills.lean} & \{\texttt{propext}, \texttt{Quot.sound}\} to full 3-axiom union & Verified conditional truth; counterfactual direct credit power (\texttt{ASM-014-7}). \\
+\addlinespace
+\texttt{THM-014-D} \& \texttt{CEX-014-C} Rates vs.\ par demand & \texttt{overnightPrice}, \texttt{competitivePar}, \texttt{parChoice}, \texttt{zeroFunding} & \texttt{Bills.lean} & \{\texttt{propext}, \texttt{Quot.sound}\} to full 3-axiom union & Verified conditional truth \& counterexample; zero funding cost fails at par when $\mathrm{cost} > \mathrm{benefit}$. \\
+\addlinespace
+\texttt{CEX-014-A/B} Rollover, timing \& cap failures & \texttt{failedRollover}, \texttt{firstDeadline}, \texttt{boundedFailure} & \texttt{Bills.lean} & \{\texttt{propext}, \texttt{Quot.sound}\} & Verified counterexamples; refute unconditional refinancing under zero rates or fixed caps. \\
+\addlinespace
+\texttt{THM-014-E} Fed rollovers \& secondary bids & \texttt{cutoff}, \texttt{zeroRetention}, \texttt{noPlacement}, \texttt{exampleCases} & \texttt{FedPurchases.lean} & \{\texttt{propext}, \texttt{Classical.choice}, \texttt{Quot.sound}\} & Verified conditional truth (one cutoff); separates retention $h$ from primary placement $d$ and Fed bid $f$. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Six invalid epistemic transitions are strictly barred by these results: (i)~inferring immediate U.S.\ statutory legality from \texttt{Bills.permanent}; (ii)~inferring from \texttt{Bills.bankBridge} that Treasury does not borrow when issuing 13-week bills; (iii)~inferring guaranteed par auction demand from a 0\% overnight rate or costless bank funding (refuted by \texttt{Bills.zeroFunding}); (iv)~inferring from \texttt{FedPurchases.zeroRetention} that secondary Fed bids bypass primary settlement (refuted by \texttt{FedPurchases.noPlacement}); (v)~inferring identical inflation, collateral, or exchange-rate outcomes from the accounting invariance in \texttt{Bills.postings}; and (vi)~extrapolating the October~13, 2015 par auction to an entire permanent zero-rate bills-only regime.
+
+Three empirical and institutional questions remain open: (\texttt{Q-014-1})~estimating executable par demand and dealer balance-sheet capacity under the proposed facilities; (\texttt{Q-014-2})~replaying actual daily U.S.\ payment and legacy debt-service schedules against auction calendars, 35\% award limits, and statutory debt-limit headroom; and (\texttt{Q-014-3})~identifying real and macroeconomic differences between bank-held 13-week bills and zero-rate central-bank reserves under fixed nominal fiscal flows.
+
+\section{Conclusion}
+
+Formal verification separates three propositions habitually conflated in sovereign-finance debates. First, neither long-term bonds nor pre-existing private reserves are mathematically required for uninterrupted nominal dollar payment: paired with zero-cost intraday central-bank liquidity for banks and continuous par acceptance, a 13-week bills-only system can pay any nominal schedule indefinitely from zero opening balances (\texttt{Bills.permanent}). Second, that bills-only path still uses primary security sales and recurring refinancing, bounded by the rolling 13-week cap window (\texttt{Bills.auctionTest}) and vulnerable to rollover failure or uncompensated holding costs (\texttt{Bills.failedRollover}, \texttt{boundedFailure}, \texttt{zeroFunding}); true independence from market buyers requires direct Treasury credit (\texttt{Bills.buyerIndependent}), while secondary-market Fed bids eliminate private retention only when primary placement still clears (\texttt{FedPurchases.cutoff}). Third, closing the nominal double-entry accounting leaves the decisive institutional, auction-demand, and macroeconomic questions open for empirical investigation.
+
+\begin{thebibliography}{99}
+\small
+\bibitem{EQA2026} Economic Questions and Answers Project (2026). \emph{Sovereign Payment Capacity, Institutional Access, and the Semantics of ``Government Borrowing''} (Investigations~011 and~012); and \emph{Investigation~014: Could the US pay every dollar bill at zero interest with only 13-week Treasury bills?} with follow-up \emph{What if the Fed buys the bills?} (\texttt{Bills.lean}, \texttt{FedPurchases.lean}, \texttt{check.py}, \texttt{fed\_purchases.py}).
+\bibitem{FOMC1947} Federal Open Market Committee (1947). \emph{Record of Policy Actions}, October~7, 1947 (1942--July~10, 1947 posted $\frac{3}{8}\%$ Treasury bill policy). Accessed December~19, 2026.
+\bibitem{FOMC2015} Federal Open Market Committee (2015). \emph{Monetary Policy Statements}, September~17 and October~28, 2015 (0--0.25\% target range). Accessed December~19, 2026.
+\bibitem{FRBNY2025} Federal Reserve Bank of New York (2020, 2025). \emph{Primary Dealers}; \emph{FAQs: Treasury Rollovers} (May~6, 2020 and October~29, 2025 directive). Accessed December~19, 2026.
+\bibitem{FedBoard} Federal Reserve Board. \emph{Federal Reserve Act \S14(b)(1)}; \emph{Federal Reserve Liabilities}; \emph{The Discount Window}; \emph{Borrowing Decisions FAQ} (September~14, 2012). Accessed December~19, 2026.
+\bibitem{GAO2015} U.S.\ Government Accountability Office (2015). \emph{Debt Limit: Market Response to Recent Impasses Underscores Need to Consider Alternative Approaches}, GAO-15-476, July~2015, p.~8 \& n.~8. Accessed December~19, 2026.
+\bibitem{Mosler2021} Mosler, W. (2021). \emph{Foundations with Warren Mosler}. Macro N Cheese, Episode~157, Real Progressives, January~29, 2021 (published transcript, 00:35:09--00:35:39). Accessed December~19, 2026.
+\bibitem{Mosler2024} Mosler, W. (2024). \emph{How to Deep Six/Bin Off the Financial Sector} (Draft slides), University of Leeds, July~15--17, 2024, pp.~1--2 and~7. Accessed December~19, 2026.
+\bibitem{Treasury} U.S.\ Congress \& U.S.\ Department of the Treasury. 31~U.S.C.\ \S3104(a)--(b), \S3101(b)--(c); 31~C.F.R.\ \S356.22(b), \S356.25(a)--(c); \emph{Debt Limit}; \emph{TreasuryDirect Bill FAQs} \& \emph{Understanding Pricing}; \emph{Treasury Auction Results} for CUSIPs \texttt{912796GX1} (Oct.~13, 2015) and \texttt{912796GY9} (Oct.~19, 2015). Accessed December~19, 2026.
+\end{thebibliography}
+
+\end{document}

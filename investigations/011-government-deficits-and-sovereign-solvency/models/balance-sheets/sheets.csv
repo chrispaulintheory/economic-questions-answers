@@ -1,0 +1,409 @@
+case,step,entity,assets,liabilities,nfa
+Household,open,Treasury,40,290,-250
+Household,open,Central bank,440,490,-50
+Household,open,Bank,600,560,40
+Household,open,Household,110,0,110
+Household,open,Firm,80,140,-60
+Household,open,Fund,80,0,80
+Household,open,Overseas investor,100,20,80
+Household,open,Foreign authority,70,20,50
+Household,primary,Treasury,70,320,-250
+Household,primary,Central bank,440,490,-50
+Household,primary,Bank,570,530,40
+Household,primary,Household,110,0,110
+Household,primary,Firm,80,140,-60
+Household,primary,Fund,80,0,80
+Household,primary,Overseas investor,100,20,80
+Household,primary,Foreign authority,70,20,50
+Household,purchase,Treasury,20,320,-300
+Household,purchase,Central bank,440,490,-50
+Household,purchase,Bank,620,580,40
+Household,purchase,Household,110,0,110
+Household,purchase,Firm,130,140,-10
+Household,purchase,Fund,80,0,80
+Household,purchase,Overseas investor,100,20,80
+Household,purchase,Foreign authority,70,20,50
+Household,tax,Treasury,30,320,-290
+Household,tax,Central bank,440,490,-50
+Household,tax,Bank,610,570,40
+Household,tax,Household,100,0,100
+Household,tax,Firm,130,140,-10
+Household,tax,Fund,80,0,80
+Household,tax,Overseas investor,100,20,80
+Household,tax,Foreign authority,70,20,50
+Household,coupon,Treasury,28,320,-292
+Household,coupon,Central bank,440,490,-50
+Household,coupon,Bank,612,572,40
+Household,coupon,Household,102,0,102
+Household,coupon,Firm,130,140,-10
+Household,coupon,Fund,80,0,80
+Household,coupon,Overseas investor,100,20,80
+Household,coupon,Foreign authority,70,20,50
+Firm,open,Treasury,40,290,-250
+Firm,open,Central bank,440,490,-50
+Firm,open,Bank,600,560,40
+Firm,open,Household,110,0,110
+Firm,open,Firm,80,140,-60
+Firm,open,Fund,80,0,80
+Firm,open,Overseas investor,100,20,80
+Firm,open,Foreign authority,70,20,50
+Firm,primary,Treasury,70,320,-250
+Firm,primary,Central bank,440,490,-50
+Firm,primary,Bank,570,530,40
+Firm,primary,Household,110,0,110
+Firm,primary,Firm,80,140,-60
+Firm,primary,Fund,80,0,80
+Firm,primary,Overseas investor,100,20,80
+Firm,primary,Foreign authority,70,20,50
+Firm,purchase,Treasury,20,320,-300
+Firm,purchase,Central bank,440,490,-50
+Firm,purchase,Bank,620,580,40
+Firm,purchase,Household,110,0,110
+Firm,purchase,Firm,130,140,-10
+Firm,purchase,Fund,80,0,80
+Firm,purchase,Overseas investor,100,20,80
+Firm,purchase,Foreign authority,70,20,50
+Firm,tax,Treasury,30,320,-290
+Firm,tax,Central bank,440,490,-50
+Firm,tax,Bank,610,570,40
+Firm,tax,Household,100,0,100
+Firm,tax,Firm,130,140,-10
+Firm,tax,Fund,80,0,80
+Firm,tax,Overseas investor,100,20,80
+Firm,tax,Foreign authority,70,20,50
+Firm,coupon,Treasury,28,320,-292
+Firm,coupon,Central bank,440,490,-50
+Firm,coupon,Bank,612,572,40
+Firm,coupon,Household,102,0,102
+Firm,coupon,Firm,130,140,-10
+Firm,coupon,Fund,80,0,80
+Firm,coupon,Overseas investor,100,20,80
+Firm,coupon,Foreign authority,70,20,50
+Fund,open,Treasury,40,290,-250
+Fund,open,Central bank,440,490,-50
+Fund,open,Bank,600,560,40
+Fund,open,Household,110,0,110
+Fund,open,Firm,80,140,-60
+Fund,open,Fund,80,0,80
+Fund,open,Overseas investor,100,20,80
+Fund,open,Foreign authority,70,20,50
+Fund,primary,Treasury,70,320,-250
+Fund,primary,Central bank,440,490,-50
+Fund,primary,Bank,570,530,40
+Fund,primary,Household,110,0,110
+Fund,primary,Firm,80,140,-60
+Fund,primary,Fund,80,0,80
+Fund,primary,Overseas investor,100,20,80
+Fund,primary,Foreign authority,70,20,50
+Fund,purchase,Treasury,20,320,-300
+Fund,purchase,Central bank,440,490,-50
+Fund,purchase,Bank,620,580,40
+Fund,purchase,Household,110,0,110
+Fund,purchase,Firm,130,140,-10
+Fund,purchase,Fund,80,0,80
+Fund,purchase,Overseas investor,100,20,80
+Fund,purchase,Foreign authority,70,20,50
+Fund,tax,Treasury,30,320,-290
+Fund,tax,Central bank,440,490,-50
+Fund,tax,Bank,610,570,40
+Fund,tax,Household,100,0,100
+Fund,tax,Firm,130,140,-10
+Fund,tax,Fund,80,0,80
+Fund,tax,Overseas investor,100,20,80
+Fund,tax,Foreign authority,70,20,50
+Fund,coupon,Treasury,28,320,-292
+Fund,coupon,Central bank,440,490,-50
+Fund,coupon,Bank,612,572,40
+Fund,coupon,Household,102,0,102
+Fund,coupon,Firm,130,140,-10
+Fund,coupon,Fund,80,0,80
+Fund,coupon,Overseas investor,100,20,80
+Fund,coupon,Foreign authority,70,20,50
+Bank,open,Treasury,40,290,-250
+Bank,open,Central bank,440,490,-50
+Bank,open,Bank,600,560,40
+Bank,open,Household,110,0,110
+Bank,open,Firm,80,140,-60
+Bank,open,Fund,80,0,80
+Bank,open,Overseas investor,100,20,80
+Bank,open,Foreign authority,70,20,50
+Bank,primary,Treasury,70,320,-250
+Bank,primary,Central bank,440,490,-50
+Bank,primary,Bank,600,560,40
+Bank,primary,Household,110,0,110
+Bank,primary,Firm,80,140,-60
+Bank,primary,Fund,80,0,80
+Bank,primary,Overseas investor,100,20,80
+Bank,primary,Foreign authority,70,20,50
+Bank,purchase,Treasury,20,320,-300
+Bank,purchase,Central bank,440,490,-50
+Bank,purchase,Bank,650,610,40
+Bank,purchase,Household,110,0,110
+Bank,purchase,Firm,130,140,-10
+Bank,purchase,Fund,80,0,80
+Bank,purchase,Overseas investor,100,20,80
+Bank,purchase,Foreign authority,70,20,50
+Bank,tax,Treasury,30,320,-290
+Bank,tax,Central bank,440,490,-50
+Bank,tax,Bank,640,600,40
+Bank,tax,Household,100,0,100
+Bank,tax,Firm,130,140,-10
+Bank,tax,Fund,80,0,80
+Bank,tax,Overseas investor,100,20,80
+Bank,tax,Foreign authority,70,20,50
+Bank,coupon,Treasury,28,320,-292
+Bank,coupon,Central bank,440,490,-50
+Bank,coupon,Bank,642,602,40
+Bank,coupon,Household,102,0,102
+Bank,coupon,Firm,130,140,-10
+Bank,coupon,Fund,80,0,80
+Bank,coupon,Overseas investor,100,20,80
+Bank,coupon,Foreign authority,70,20,50
+Overseas investor,open,Treasury,40,290,-250
+Overseas investor,open,Central bank,440,490,-50
+Overseas investor,open,Bank,600,560,40
+Overseas investor,open,Household,110,0,110
+Overseas investor,open,Firm,80,140,-60
+Overseas investor,open,Fund,80,0,80
+Overseas investor,open,Overseas investor,100,20,80
+Overseas investor,open,Foreign authority,70,20,50
+Overseas investor,primary,Treasury,70,320,-250
+Overseas investor,primary,Central bank,440,490,-50
+Overseas investor,primary,Bank,570,530,40
+Overseas investor,primary,Household,110,0,110
+Overseas investor,primary,Firm,80,140,-60
+Overseas investor,primary,Fund,80,0,80
+Overseas investor,primary,Overseas investor,100,20,80
+Overseas investor,primary,Foreign authority,70,20,50
+Overseas investor,purchase,Treasury,20,320,-300
+Overseas investor,purchase,Central bank,440,490,-50
+Overseas investor,purchase,Bank,620,580,40
+Overseas investor,purchase,Household,110,0,110
+Overseas investor,purchase,Firm,130,140,-10
+Overseas investor,purchase,Fund,80,0,80
+Overseas investor,purchase,Overseas investor,100,20,80
+Overseas investor,purchase,Foreign authority,70,20,50
+Overseas investor,tax,Treasury,30,320,-290
+Overseas investor,tax,Central bank,440,490,-50
+Overseas investor,tax,Bank,610,570,40
+Overseas investor,tax,Household,100,0,100
+Overseas investor,tax,Firm,130,140,-10
+Overseas investor,tax,Fund,80,0,80
+Overseas investor,tax,Overseas investor,100,20,80
+Overseas investor,tax,Foreign authority,70,20,50
+Overseas investor,coupon,Treasury,28,320,-292
+Overseas investor,coupon,Central bank,440,490,-50
+Overseas investor,coupon,Bank,612,572,40
+Overseas investor,coupon,Household,102,0,102
+Overseas investor,coupon,Firm,130,140,-10
+Overseas investor,coupon,Fund,80,0,80
+Overseas investor,coupon,Overseas investor,100,20,80
+Overseas investor,coupon,Foreign authority,70,20,50
+Foreign authority,open,Treasury,40,290,-250
+Foreign authority,open,Central bank,440,490,-50
+Foreign authority,open,Bank,600,560,40
+Foreign authority,open,Household,110,0,110
+Foreign authority,open,Firm,80,140,-60
+Foreign authority,open,Fund,80,0,80
+Foreign authority,open,Overseas investor,100,20,80
+Foreign authority,open,Foreign authority,70,20,50
+Foreign authority,primary,Treasury,70,320,-250
+Foreign authority,primary,Central bank,440,490,-50
+Foreign authority,primary,Bank,600,560,40
+Foreign authority,primary,Household,110,0,110
+Foreign authority,primary,Firm,80,140,-60
+Foreign authority,primary,Fund,80,0,80
+Foreign authority,primary,Overseas investor,100,20,80
+Foreign authority,primary,Foreign authority,70,20,50
+Foreign authority,purchase,Treasury,20,320,-300
+Foreign authority,purchase,Central bank,440,490,-50
+Foreign authority,purchase,Bank,650,610,40
+Foreign authority,purchase,Household,110,0,110
+Foreign authority,purchase,Firm,130,140,-10
+Foreign authority,purchase,Fund,80,0,80
+Foreign authority,purchase,Overseas investor,100,20,80
+Foreign authority,purchase,Foreign authority,70,20,50
+Foreign authority,tax,Treasury,30,320,-290
+Foreign authority,tax,Central bank,440,490,-50
+Foreign authority,tax,Bank,640,600,40
+Foreign authority,tax,Household,100,0,100
+Foreign authority,tax,Firm,130,140,-10
+Foreign authority,tax,Fund,80,0,80
+Foreign authority,tax,Overseas investor,100,20,80
+Foreign authority,tax,Foreign authority,70,20,50
+Foreign authority,coupon,Treasury,28,320,-292
+Foreign authority,coupon,Central bank,440,490,-50
+Foreign authority,coupon,Bank,642,602,40
+Foreign authority,coupon,Household,102,0,102
+Foreign authority,coupon,Firm,130,140,-10
+Foreign authority,coupon,Fund,80,0,80
+Foreign authority,coupon,Overseas investor,100,20,80
+Foreign authority,coupon,Foreign authority,70,20,50
+Central bank,open,Treasury,40,290,-250
+Central bank,open,Central bank,440,490,-50
+Central bank,open,Bank,600,560,40
+Central bank,open,Household,110,0,110
+Central bank,open,Firm,80,140,-60
+Central bank,open,Fund,80,0,80
+Central bank,open,Overseas investor,100,20,80
+Central bank,open,Foreign authority,70,20,50
+Central bank,primary,Treasury,70,320,-250
+Central bank,primary,Central bank,470,520,-50
+Central bank,primary,Bank,600,560,40
+Central bank,primary,Household,110,0,110
+Central bank,primary,Firm,80,140,-60
+Central bank,primary,Fund,80,0,80
+Central bank,primary,Overseas investor,100,20,80
+Central bank,primary,Foreign authority,70,20,50
+Central bank,purchase,Treasury,20,320,-300
+Central bank,purchase,Central bank,470,520,-50
+Central bank,purchase,Bank,650,610,40
+Central bank,purchase,Household,110,0,110
+Central bank,purchase,Firm,130,140,-10
+Central bank,purchase,Fund,80,0,80
+Central bank,purchase,Overseas investor,100,20,80
+Central bank,purchase,Foreign authority,70,20,50
+Central bank,tax,Treasury,30,320,-290
+Central bank,tax,Central bank,470,520,-50
+Central bank,tax,Bank,640,600,40
+Central bank,tax,Household,100,0,100
+Central bank,tax,Firm,130,140,-10
+Central bank,tax,Fund,80,0,80
+Central bank,tax,Overseas investor,100,20,80
+Central bank,tax,Foreign authority,70,20,50
+Central bank,coupon,Treasury,28,320,-292
+Central bank,coupon,Central bank,470,520,-50
+Central bank,coupon,Bank,642,602,40
+Central bank,coupon,Household,102,0,102
+Central bank,coupon,Firm,130,140,-10
+Central bank,coupon,Fund,80,0,80
+Central bank,coupon,Overseas investor,100,20,80
+Central bank,coupon,Foreign authority,70,20,50
+roll,open,Treasury,40,290,-250
+roll,open,Central bank,440,490,-50
+roll,open,Bank,600,560,40
+roll,open,Household,110,0,110
+roll,open,Firm,80,140,-60
+roll,open,Fund,80,0,80
+roll,open,Overseas investor,100,20,80
+roll,open,Foreign authority,70,20,50
+roll,primary,Treasury,70,320,-250
+roll,primary,Central bank,440,490,-50
+roll,primary,Bank,570,530,40
+roll,primary,Household,110,0,110
+roll,primary,Firm,80,140,-60
+roll,primary,Fund,80,0,80
+roll,primary,Overseas investor,100,20,80
+roll,primary,Foreign authority,70,20,50
+roll,redeem,Treasury,40,290,-250
+roll,redeem,Central bank,440,490,-50
+roll,redeem,Bank,600,560,40
+roll,redeem,Household,110,0,110
+roll,redeem,Firm,80,140,-60
+roll,redeem,Fund,80,0,80
+roll,redeem,Overseas investor,100,20,80
+roll,redeem,Foreign authority,70,20,50
+OMO,open,Treasury,40,290,-250
+OMO,open,Central bank,440,490,-50
+OMO,open,Bank,600,560,40
+OMO,open,Household,110,0,110
+OMO,open,Firm,80,140,-60
+OMO,open,Fund,80,0,80
+OMO,open,Overseas investor,100,20,80
+OMO,open,Foreign authority,70,20,50
+OMO,secondary,Treasury,40,290,-250
+OMO,secondary,Central bank,460,510,-50
+OMO,secondary,Bank,620,580,40
+OMO,secondary,Household,110,0,110
+OMO,secondary,Firm,80,140,-60
+OMO,secondary,Fund,80,0,80
+OMO,secondary,Overseas investor,100,20,80
+OMO,secondary,Foreign authority,70,20,50
+bank funding,open,Treasury,40,290,-250
+bank funding,open,Central bank,440,490,-50
+bank funding,open,Bank,600,560,40
+bank funding,open,Household,110,0,110
+bank funding,open,Firm,80,140,-60
+bank funding,open,Fund,80,0,80
+bank funding,open,Overseas investor,100,20,80
+bank funding,open,Foreign authority,70,20,50
+bank funding,loan,Treasury,40,290,-250
+bank funding,loan,Central bank,480,530,-50
+bank funding,loan,Bank,640,600,40
+bank funding,loan,Household,110,0,110
+bank funding,loan,Firm,80,140,-60
+bank funding,loan,Fund,80,0,80
+bank funding,loan,Overseas investor,100,20,80
+bank funding,loan,Foreign authority,70,20,50
+bank funding,deposit creation,Treasury,40,290,-250
+bank funding,deposit creation,Central bank,480,530,-50
+bank funding,deposit creation,Bank,680,640,40
+bank funding,deposit creation,Household,110,0,110
+bank funding,deposit creation,Firm,120,180,-60
+bank funding,deposit creation,Fund,80,0,80
+bank funding,deposit creation,Overseas investor,100,20,80
+bank funding,deposit creation,Foreign authority,70,20,50
+bank funding,primary,Treasury,80,330,-250
+bank funding,primary,Central bank,480,530,-50
+bank funding,primary,Bank,640,600,40
+bank funding,primary,Household,110,0,110
+bank funding,primary,Firm,120,180,-60
+bank funding,primary,Fund,80,0,80
+bank funding,primary,Overseas investor,100,20,80
+bank funding,primary,Foreign authority,70,20,50
+money,open,Treasury,40,290,-250
+money,open,Central bank,440,490,-50
+money,open,Bank,600,560,40
+money,open,Household,110,0,110
+money,open,Firm,80,140,-60
+money,open,Fund,80,0,80
+money,open,Overseas investor,100,20,80
+money,open,Foreign authority,70,20,50
+money,advance,Treasury,100,350,-250
+money,advance,Central bank,500,550,-50
+money,advance,Bank,600,560,40
+money,advance,Household,110,0,110
+money,advance,Firm,80,140,-60
+money,advance,Fund,80,0,80
+money,advance,Overseas investor,100,20,80
+money,advance,Foreign authority,70,20,50
+money,transfer,Treasury,0,350,-350
+money,transfer,Central bank,500,550,-50
+money,transfer,Bank,700,660,40
+money,transfer,Household,210,0,210
+money,transfer,Firm,80,140,-60
+money,transfer,Fund,80,0,80
+money,transfer,Overseas investor,100,20,80
+money,transfer,Foreign authority,70,20,50
+money,interest on reserves,Treasury,0,350,-350
+money,interest on reserves,Central bank,500,553,-53
+money,interest on reserves,Bank,703,660,43
+money,interest on reserves,Household,210,0,210
+money,interest on reserves,Firm,80,140,-60
+money,interest on reserves,Fund,80,0,80
+money,interest on reserves,Overseas investor,100,20,80
+money,interest on reserves,Foreign authority,70,20,50
+earnings,open,Treasury,40,290,-250
+earnings,open,Central bank,440,490,-50
+earnings,open,Bank,600,560,40
+earnings,open,Household,110,0,110
+earnings,open,Firm,80,140,-60
+earnings,open,Fund,80,0,80
+earnings,open,Overseas investor,100,20,80
+earnings,open,Foreign authority,70,20,50
+earnings,internal coupon,Treasury,35,290,-255
+earnings,internal coupon,Central bank,440,485,-45
+earnings,internal coupon,Bank,600,560,40
+earnings,internal coupon,Household,110,0,110
+earnings,internal coupon,Firm,80,140,-60
+earnings,internal coupon,Fund,80,0,80
+earnings,internal coupon,Overseas investor,100,20,80
+earnings,internal coupon,Foreign authority,70,20,50
+earnings,remit,Treasury,40,290,-250
+earnings,remit,Central bank,440,490,-50
+earnings,remit,Bank,600,560,40
+earnings,remit,Household,110,0,110
+earnings,remit,Firm,80,140,-60
+earnings,remit,Fund,80,0,80
+earnings,remit,Overseas investor,100,20,80
+earnings,remit,Foreign authority,70,20,50

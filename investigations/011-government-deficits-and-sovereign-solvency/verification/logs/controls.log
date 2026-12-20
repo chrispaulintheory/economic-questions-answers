@@ -1,0 +1,21 @@
+(False, False, True, False, True) (0.8, 90, 72.0, 8.0, 0, False)
+(False, False, True, True, True) (1, 90, 90, 0, 0, True)
+(False, True, True, False, True) (0.8, 60, 48.0, 32.0, 0, False)
+(False, True, True, True, True) (1, 60, 60, 20, 0, False)
+(True, False, True, False, True) (1, 90, 90, 0, 0, True)
+(True, False, True, True, True) (1, 90, 90, 0, 0, True)
+(True, True, True, False, True) (1, 60, 60, 20, 20, True)
+(True, True, True, True, True) (1, 60, 60, 20, 20, True)
+household miss 8
+firm miss 7
+local miss 11
+foreign miss 6
+fx debt, conversions, shortfall 0 0 0
+fx debt, conversions, shortfall 0 10 0
+fx debt, conversions, shortfall 12 0 2
+fx debt, conversions, shortfall 12 10 12
+matched month 1 need 455.9452065936435 gap if market supplies 80%, ceiling 90%, both, backstop 91.1890413187287 45.59452065936435 91.1890413187287 0
+matched month 7 need 209.3387943953692 gap if market supplies 80%, ceiling 90%, both, backstop 41.86775887907385 20.933879439536923 41.86775887907385 0
+matched month 12 need 432.1858447360701 gap if market supplies 80%, ceiling 90%, both, backstop 86.43716894721403 43.21858447360702 86.43716894721403 0
+matched month 24 need 263.34407954289117 gap if market supplies 80%, ceiling 90%, both, backstop 52.66881590857824 26.33440795428912 52.66881590857824 0
+matched month 61 need 133.85573132992803 gap if market supplies 80%, ceiling 90%, both, backstop 26.771146265985607 13.385573132992803 26.771146265985607 0

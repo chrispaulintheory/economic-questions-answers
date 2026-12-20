@@ -1,0 +1,18 @@
+912796GX1 91 days, verified price 100.000000
+912796GY9 91 days, verified price 99.996208
+28-week cases with 7 active dates: 32768 feasible: 3956
+4-week cases including receipts: 8192
+40 weeks x 3 regimes, ending deposits: 100
+131 weeks x 3 regimes, ending deposits: 131
+27 weeks x 3 regimes, ending deposits: 0
+1040 weeks x 3 regimes, ending deposits: 19744
+bank week transfer mature issue draw stock reserves deposits
+0 100 0 100 0 100 0 100
+13 0 100 100 0 100 0 100
+26 0 100 100 0 100 0 100
+switch week transfer mature issue draw stock reserves deposits
+0 100 0 100 0 100 0 100
+13 0 100 0 100 0 100 100
+26 0 0 0 0 0 100 100
+signed posting identities: 7168
+28 theorems checked, foundations: ['Classical.choice', 'Quot.sound', 'propext']

@@ -1,0 +1,8 @@
+none week 1 money=280 base=80 private=720 orders=8 spent=8 sold=8 output=8 price=1 inflation=0 week 3 deposits 280
+bank week 1 money=280 base=84 private=720 orders=8 spent=8 sold=8 output=8 price=1 inflation=0 week 3 deposits 280
+seller week 1 money=284 base=84 private=720 orders=12 spent=12 sold=8 output=8 price=3/2 inflation=50 week 3 deposits 284
+transfer week 1 money=284 base=84 private=724 orders=12 spent=12 sold=8 output=8 price=3/2 inflation=50 week 3 deposits 284
+loan week 1 money=284 base=80 private=720 orders=12 spent=12 sold=8 output=8 price=3/2 inflation=50 week 3 deposits 280
+purchase week 1 money=284 base=84 private=724 orders=12 spent=12 sold=8 output=8 price=3/2 inflation=50 week 3 deposits 284
+supply week 1 money=280 base=80 private=720 orders=8 spent=8 sold=6 output=6 price=4/3 inflation=100/3 week 3 deposits 280
+2088 paths with balanced positions at every posting and nonnegative stocks

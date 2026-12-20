@@ -1,0 +1,6 @@
+390 FAIL labels
+Traceback (most recent call last):
+  File "/Users/chris/economic-questions-answers/investigations/011-government-deficits-and-sovereign-solvency/verification/tests/browser.py", line 51, in <module>
+    assert result.startswith('PASS') and result.endswith('width '+str(width))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

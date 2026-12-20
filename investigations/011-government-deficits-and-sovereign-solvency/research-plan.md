@@ -1,0 +1,2 @@
+# Sequence • 19 December 2026 UTC
+Preserve working prompt, inspect 001/002/012 and upstream. Fix forecast language, cut-off and endpoints against contemporary comparators. Gather real-time fiscal, asset, employment and policy evidence. Compare unrestricted mechanisms and policy choices on common fiscal inputs. Save that verdict. Then restore rules and assess historical transfer. Freeze the dated judgment before collecting and scoring subsequent outcomes. Extend to general propositions, teach and audit. No blindness claim given the prompt and 012.

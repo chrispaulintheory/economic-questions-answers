@@ -1,0 +1,5 @@
+# Quantifiers and the missing inference
+
+Suppose each date's total deficit is positive. For pure issue at par with no asset changes nominal paper grows. To infer unboundedness need a divergent sum. To infer rising ratio need growth of face faster than nominal output. To infer rising yields also need uncompensated net demand pressure, to infer missed payments all timely routes must fail. Even an absorbing hazard needs cumulative force. With conditional first-hit hazards hₜ in [0,1), survival through n is Π(1−hₜ) by conditioning. Eventual probability one iff Σ−log(1−hₜ) diverges. A constant small hazard suffices for eventual probability one and can leave five-year risk small. No independence required. No such hazard estimated.
+
+A loop that assumes infinite rates at a chosen debt ratio proves nothing independent about market limits. Similarly a stable money demand assumption cannot establish benign accommodation. [Controls](../forecast/restrictions-comparison.md) separate route, authorization, equilibrium selection and counterfactual conduct. See [formal scope](../verification/lean/README.md) and [register](../knowledge-register.md).

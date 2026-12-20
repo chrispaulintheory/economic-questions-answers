@@ -1,0 +1,327 @@
+\documentclass[11pt,letterpaper]{article}
+
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{hyperref}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=blue!60!black,
+  citecolor=blue!60!black,
+  urlcolor=blue!60!black,
+  pdftitle={Sovereign Payment Capacity, Institutional Access, and the Semantics of "Government Borrowing"},
+  pdfauthor={Economic Questions and Answers Project}
+}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}{Corollary}[theorem]
+\newtheorem{proposition}{Proposition}
+\theoremstyle{definition}
+\newtheorem{definition}{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}{Remark}
+
+\title{\textbf{Sovereign Payment Capacity, Institutional Access, and the Semantics of ``Government Borrowing'':}\\[0.4em]
+\large Formally Verified Results from Double-Entry Accounting and Transition-System Models}
+
+\author{Economic Questions and Answers Project\\
+\small Synthesizing Investigations 011 and 012}
+
+\date{December 19, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Conventional fiscal discourse routinely describes sovereign debt issuance as ``government borrowing'' and infers that a currency-issuing state depends upon domestic or foreign bond purchasers to obtain its own currency. Drawing on machine-checked proofs in Lean~4 from Investigations~011 and~012 of the \emph{Economic Questions and Answers} project, this paper establishes a sharper, explicitly conditional characterization of sovereign payment capacity. Across thirty-one formally verified Lean declarations (checked in Lean~4.31.0 using only \texttt{Std}, with warnings treated as errors and audited for foundational axiom dependencies), we establish six core propositions within explicitly specified mathematical and institutional models: (1) under unrestricted, timely fiscal access to domestic currency issuance, a government can discharge every obligation in any finite sequence of domestic-currency bills even when proceeds from securities sales are identically zero at every date; (2) double-entry balance-sheet identities hold across tax collection, bank and nonbank bond sales, central-bank advances, and final settlement; (3) persistent deficits and unbounded nominal debt growth can mathematically coexist with a constant debt-to-income ratio and uninterrupted nominal settlement; (4) institutional prohibitions, timing lags, and statutory ceilings can prevent payment \emph{even when the public sector possesses unbounded capacity to issue settlement reserves}; (5) balance-sheet consolidation of Treasury and central bank algebraically cancels reciprocal claims while discarding institutional decision rights needed to determine payment feasibility; and (6) nominal payment capacity guarantees neither real purchasing power nor private-sector financial stability. We apply this accounting and semantic framework to a stylized \$100~billion par purchase of U.S.\ Treasury securities by a foreign official holder (illustrated with China), showing that the transaction swaps one dollar-denominated financial asset for another rather than supplying the United States with the capacity to create dollars. We strictly delimit what has \emph{not} yet been formally verified---in particular, a complete six-agent international stock-flow transition model linking exporters, importers, commercial banks, the Federal Reserve, the People's Bank of China, and the U.S.\ Treasury---and propose a precise operational vocabulary to replace the semantically overloaded phrase ``government borrowing.''
+
+\medskip
+\noindent\textbf{Keywords:} sovereign payment capacity, monetary sovereignty, government borrowing, double-entry accounting, formal verification, Lean~4, Treasury securities, institutional constraints.\\
+\noindent\textbf{JEL Classification:} E42, E62, H60, B41, C60.
+\end{abstract}
+
+\section{Introduction}
+
+Public and academic debates over sovereign deficits frequently rest on an unexamined premise: that a national government issuing its own nonconvertible currency must obtain that currency from private or foreign savers before it can spend or redeem maturing debt. In policy commentary, this premise often appears in the warning that if foreign official holders---such as China or Japan---or domestic financial institutions stop buying Treasury securities, the government will run out of money and face an involuntary funding crisis analogous to that of a household, firm, or euro-area member state.
+
+A prominent historical illustration examined in Investigation~011 is the December~19, 2011 warning attributed to Mitt Romney that, upon President Barack Obama's reelection, the United States faced a ``very high risk'' of a financial crisis resembling Greece or Italy before the end of a second term, coupled with his November~4, 2011 remarks linking sustained borrowing to the absence of a sufficiently large external rescuer (Sink, 2011; Romney, 2011; Investigation~011, \texttt{EMP-011-1}, \texttt{EMP-011-6}). Conversely, arguments rooted in neo-Chartalism and Modern Monetary Theory (MMT) emphasize that a sovereign issuer of a floating, nonconvertible currency cannot face a technical shortage of its own unit of account (Tymoigne and Wray, 2013; Nersisyan and Wray, 2020), while critics from both Post-Keynesian and mainstream macroeconomics emphasize operational prefunding rules, statutory debt ceilings, consolidation blind spots, inflation credibility, and financial-market repricing (Lavoie, 2013; Aguiar et al., 2013; Laubach, 2003).
+
+Much of this disagreement persists because natural-language fiscal claims collapse distinct questions into a single ambiguous assertion, conflating: (1) technical currency-creation capacity; (2) institutional fiscal access by a contractual deadline; (3) double-entry mechanics of securities sales; (4) long-horizon stock-flow arithmetic; and (5) macroeconomic and real-resource consequences.
+
+This paper synthesizes the formal, accounting, institutional, and empirical findings of Investigations~011 and~012 into a unified working paper. Its methodological discipline separates machine-checked deductive validity from institutional applicability and empirical prevalence. Specifically, we present five contributions:
+\begin{enumerate}[leftmargin=1.5em]
+  \item A machine-checked proof (\texttt{Horizon.sequence} / \texttt{SovereignPaymentCapacity.sequence}) that under unrestricted, timely access to own-currency issuance, a government can pay every bill in any finite sequence of domestic obligations even when market securities proceeds are zero at every date.
+  \item A double-entry accounting anatomy of a stylized \$100~billion par Treasury purchase by China, showing it is an exchange between dollar-denominated financial assets rather than a transfer of dollar-creation capacity to the United States.
+  \item A unified ledger of thirty-one verified Lean~4 declarations establishing both what currency issuance enables and what it does \emph{not} guarantee (institutional access, consolidation sufficiency, real purchasing power, and private banking stability).
+  \item An explicit boundary report documenting what remains formally unverified---chiefly a six-agent international transition model of U.S.--China trade and reserve settlement.
+  \item An operational terminological standard replacing the ambiguous phrase ``government borrowing'' with seven distinct operational concepts.
+\end{enumerate}
+
+\section{Epistemic Framework and Operational Terminology}
+
+\subsection{Layers of Economic Knowledge}
+Each proposition in this study is classified across separate epistemic layers: natural-language statement, semantic interpretation, mathematical representation, explicit premises, logical deduction, machine verification, institutional validity, empirical scope, and causal interpretation. A formally verified theorem establishes deductive truth from its stated assumptions; it never establishes by itself that those assumptions hold in a given legal system or that macroeconomic side effects are benign.
+
+\subsection{Disaggregating ``Government Borrowing''}
+The conventional term \emph{government borrowing} accurately describes the legal form of a Treasury security as a contractual debt instrument, yet it misleadingly suggests that a currency issuer depends upon another party's ability to supply its own currency. Table~\ref{tab:taxonomy} disaggregates this umbrella term into seven operationally distinct concepts.
+
+\begin{table}[htbp]
+\centering
+\caption{Operational Taxonomy Replacing the Umbrella Phrase ``Government Borrowing''}
+\label{tab:taxonomy}
+\small
+\begin{tabularx}{\textwidth}{>{\bfseries}p{3.6cm} X X}
+\toprule
+Term & Operational and Accounting Definition & Unconsolidated Base-Liability Effect \\
+\midrule
+Currency issuance & Origination of sovereign base monetary liabilities (physical currency or central-bank settlement balances) by an authorized public issuer. & Increases central-bank liabilities against a matching asset or fiscal claim. \\
+\addlinespace
+Reserve balance creation & Crediting of commercial banks' settlement accounts at the central bank via lending, asset purchases, or fiscal disbursements. & Increases commercial-bank reserves at the central bank. \\
+\addlinespace
+Treasury security issuance & Creation and delivery of a contractual sovereign debt instrument (bill, note, or bond) by the Treasury or debt office. & Creates a Treasury liability; when settled against reserves, drains reserves into the Treasury account. \\
+\addlinespace
+Treasury security purchase & Acquisition of a newly issued or existing Treasury security by a bank, nonbank investor, or foreign official holder in exchange for payment balances. & Asset swap for the purchaser (money balance for security); alters maturity, liquidity, and yield. \\
+\addlinespace
+Treasury security redemption & Discharge of maturing principal on a Treasury security via final transfer of settlement funds to the holder's account. & Extinguishes the Treasury security liability and transfers central-bank balances to the banking system. \\
+\addlinespace
+Interest payment & Periodic coupon or discount-equivalent disbursement on a Treasury security (or remuneration on central-bank reserves). & Income flow to the holder; transfers spendable balances to the holder's banking channel. \\
+\addlinespace
+Exchange between financial assets & Balance-sheet swap reducing one financial claim and increasing another of equal transaction value. & Zero change in holder's total financial assets and net worth at transaction date (net of fees/revaluations). \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Pre-Outcome Institutional Definitions}
+To avoid tautological definitions of sovereignty, Investigation~012 defines regime classes prior to observing payment outcomes (\texttt{DEF-012-1}, \texttt{DEF-012-2}):
+\begin{definition}[Issuer, Floating Issuer, Timely Access, and Financial Inability]
+\begin{itemize}[leftmargin=1.5em]
+  \item \textbf{Issuer ($I$):} A national public monetary system controlling origination of its own domestic settlement liabilities (modeled in \texttt{Capacity.lean} by \texttt{Issuer r}: from every state, the central bank can originate any finite reserve quantity $n \in \mathbb{N}$ against bank borrowing).
+  \item \textbf{Floating nonconvertible issuer ($I_{\mathrm{float}}$):} An issuer $I$ whose currency floats with no binding promise to convert domestic balances into gold or a foreign currency at a fixed rate.
+  \item \textbf{Timely fiscal access ($I_{\mathrm{access}}$):} An issuer $I_{\mathrm{float}}$ whose fiscal authority possesses a lawful, timely, quantitatively sufficient route to obtain spendable balances and complete final credit by the contractual deadline.
+  \item \textbf{Counterfactual financial inability ($F$):} For fixed lawful rules, deadline $d$, valid claim $p$, and working rails, (i) no admissible lawful history discharges $p$ by $d$, and (ii) placing adequate ordinary settlement funds in the payer's account at the start restores a successful lawful history while keeping spending authority, contract terms, and payment technology fixed.
+\end{itemize}
+\end{definition}
+
+\section{Formal Models and Machine-Verified Theorems}
+
+All machine-checked proofs were compiled with official \textbf{Lean~4.31.0} (commit \texttt{68218e876d2a38b1985b8590fff244a83c321783}) using \texttt{lean -DwarningAsError=true}, importing only Lean's bundled \texttt{Std} library (no Mathlib dependency). Read-only inspection of the upstream \emph{Formal Economics} repository (commit \texttt{0747db1a64949b3b1d744fa76eb46898fca7d518}) found no matching sovereign payment or settlement theorem; all thirty-one declarations across \texttt{Forecast.lean} (13), \texttt{Capacity.lean} (14), and \texttt{Journal.lean} (4)---plus the standalone extraction \texttt{SovereignPaymentCapacity.lean}---were developed independently. Every declaration passed \texttt{\#print axioms} auditing with only standard foundational axioms (\texttt{propext}, \texttt{Quot.sound}, and \texttt{Classical.choice}, or none).
+
+\subsection{Single-Date Thresholds and Multi-Claim Interference}
+
+For opening spendable cash $b \in \mathbb{N}$, obligation $p \in \mathbb{N}$, and attainable net funding ceiling $l \in \mathbb{N}$, define $\mathrm{Feasible}(b, p, l) :\iff \exists m \in \mathbb{N},\; m \le l \land p \le b + m$.
+
+\begin{theorem}[Exact Funding Cutoff and Minimal Draw --- \texttt{Capacity.cutoff}, \texttt{Capacity.leastFunds}, \texttt{Horizon.threshold}]
+For all $b, p, l, m \in \mathbb{N}$:
+\[
+\mathrm{Feasible}(b, p, l) \iff p \le b + l, \qquad\text{and}\qquad p \le b + m \iff \max(0, p - b) \le m.
+\]
+\end{theorem}
+
+Boundary witnesses (\texttt{Capacity.edges}, \texttt{Horizon.switches}) verify $\mathrm{Feasible}(20, 100, 80)$ and $\neg\mathrm{Feasible}(20, 100, 79)$, as well as restricted auction proceeds $72$ failing against a $100$ bill with $20$ cash ($\neg\mathrm{funds}\,20\,100\,72$) while $90$ proceeds or a $60 + 20$ combined facility succeed.
+
+\begin{proposition}[Multi-Claim Competition and Foresight --- \texttt{Capacity.competing}, \texttt{Capacity.foresight}]
+With $100$ shared resources and two claims of $60$ due simultaneously, each claim is individually payable, yet both cannot be discharged jointly. Under a hidden binary counterparty response $y \in \mathrm{Bool}$, $\forall y\,\exists x\,(x=y)$ holds whereas $\neg\exists x\,\forall y\,(x=y)$.
+\end{proposition}
+
+\subsection{Bond Purchasers Are Unnecessary Under Unrestricted Issuance}
+
+In \texttt{Forecast.lean} (lines~56--69) and \texttt{SovereignPaymentCapacity.lean} (lines~7--19), let $\mathrm{bill}, \mathrm{bid} : \mathbb{N} \to \mathbb{N}$ denote arbitrary schedules of nominal domestic obligations and market securities proceeds. Under unrestricted issuance filling the truncated shortfall $\mathrm{bill}(t) \dot{-} (\mathrm{cash} + \mathrm{bid}(t))$, define:
+\[
+\mathrm{closing}(\mathrm{cash}, \mathrm{bill}, \mathrm{market}) := \mathrm{cash} + \mathrm{market} + \bigl(\mathrm{bill} \dot{-} (\mathrm{cash} + \mathrm{market})\bigr) \dot{-} \mathrm{bill},
+\]
+and recursively define $\mathrm{Executes}(\mathrm{bill}, \mathrm{bid}, n, t, \mathrm{cash})$ by $\mathrm{Executes}(\cdot, \cdot, 0, \cdot, \cdot) :\iff \top$ and
+\[
+\mathrm{Executes}(\mathrm{bill}, \mathrm{bid}, n+1, t, \mathrm{cash}) :\iff
+\mathrm{bill}(t) \le \mathrm{cash} + \mathrm{bid}(t) + \bigl(\mathrm{bill}(t) \dot{-} (\mathrm{cash} + \mathrm{bid}(t))\bigr)
+\;\land\;
+\mathrm{Executes}\bigl(\mathrm{bill}, \mathrm{bid}, n, t+1, \mathrm{closing}(\mathrm{cash}, \mathrm{bill}(t), \mathrm{bid}(t))\bigr).
+\]
+
+\begin{theorem}[Sequential Payment Capacity --- \texttt{Horizon.sequence} / \texttt{SovereignPaymentCapacity.sequence}]
+\label{thm:sequence}
+For all $\mathrm{bill}, \mathrm{bid} : \mathbb{N} \to \mathbb{N}$ and all $n, t, \mathrm{cash} \in \mathbb{N}$,
+\[
+\mathrm{Executes}(\mathrm{bill}, \mathrm{bid}, n, t, \mathrm{cash}).
+\]
+\end{theorem}
+
+\begin{proof}[Proof outline]
+By induction on $n$, generalizing $t$ and $\mathrm{cash}$. The base case $n = 0$ is trivial. For $n + 1$, natural-number arithmetic yields $\mathrm{bill}(t) \le \mathrm{cash} + \mathrm{bid}(t) + (\mathrm{bill}(t) \dot{-} (\mathrm{cash} + \mathrm{bid}(t)))$, and the induction hypothesis closes the remaining $n$ dates from $\mathrm{closing}(\mathrm{cash}, \mathrm{bill}(t), \mathrm{bid}(t))$. Audited axioms: \texttt{[propext, Quot.sound]}.
+\end{proof}
+
+\begin{corollary}[Zero Market Proceeds Throughout the Sequence]
+Setting $\mathrm{bid}(k) := 0$ for all $k \in \mathbb{N}$ yields $\mathrm{Executes}(\mathrm{bill}, 0, n, t, \mathrm{cash})$ for every finite sequence of nominal domestic obligations. Zero bond purchases by China, Japan, domestic banks, pension funds, or any other market participant do not prevent nominal payment under unrestricted issuance.
+\end{corollary}
+
+\begin{remark}[Explicit Premises]
+Theorem~\ref{thm:sequence} is a conditional mathematical theorem. It assumes domestic-currency denomination, unrestricted timely issuance with no statutory cap or lag blocking settlement, and functioning payment rails. It makes no claim about inflation, exchange rates, real resources, or legal authority in a specific country.
+\end{remark}
+
+\subsection{Institutional Access, Timing Lags, and Consolidation Loss}
+
+In \texttt{Capacity.lean}, institutional rules are given by $\mathrm{Rules} := \langle \mathrm{permit} : \mathrm{Bool},\; \mathrm{lag} : \mathbb{N},\; \mathrm{slack} : \mathbb{N} \rangle$ with $\mathrm{access}(r) :\iff r.\mathrm{permit} = \mathrm{true} \land r.\mathrm{lag} \le r.\mathrm{slack}$. A ledger state $\mathrm{Book} := \langle \mathrm{cash}, \mathrm{reserves}, \mathrm{privateLoan}, \mathrm{advance}, \mathrm{deposit}, \mathrm{openClaim} \rangle$ starts at $\mathrm{initial}(b) := \langle b, 0, 0, 0, 0, \mathrm{true} \rangle$ and evolves via \texttt{issue} (central bank creates arbitrary reserves $n$ against a commercial-bank loan, always enabled), \texttt{draw} (Treasury draws $n$ if $\mathrm{access}(r)$, $\mathrm{advance} = 0$, and $\mathrm{openClaim} = \mathrm{true}$), and \texttt{settle} (if $\mathrm{openClaim} = \mathrm{true}$ and $p \le \mathrm{cash}$, debit $\mathrm{cash}$ by $p$, credit $\mathrm{reserves}$ and $\mathrm{deposit}$ by $p$, set $\mathrm{openClaim} := \mathrm{false}$).
+
+\begin{theorem}[Institutional Characterization --- \texttt{Capacity.issues}, \texttt{route}, \texttt{noAccess}, \texttt{institutional}]
+For every rule profile $r$ and all $b, p \in \mathbb{N}$:
+\begin{enumerate}[leftmargin=1.5em]
+  \item $\mathrm{Issuer}(r)$ holds unconditionally (\texttt{Capacity.issues}).
+  \item If $\mathrm{access}(r)$, then $\mathrm{canPay}(r, b, p)$ (\texttt{Capacity.route}).
+  \item If $\neg\mathrm{access}(r)$ and $b < p$, then every reachable state along every admissible path satisfies $s.\mathrm{openClaim} = \mathrm{true} \land s.\mathrm{cash} = b$ (\texttt{Capacity.noAccess}).
+  \item $\mathrm{canPay}(r, b, p) \iff p \le b \lor \mathrm{access}(r)$ (\texttt{Capacity.institutional}).
+\end{enumerate}
+\end{theorem}
+
+\begin{theorem}[Prohibition, Timing Failure, and Consolidation Loss --- \texttt{Capacity.blocked}, \texttt{timing}, \texttt{lostDecision}]
+\label{thm:inst_counter}
+Let $\mathrm{closedRule} := \langle\mathrm{false}, 0, 1\rangle$, $\mathrm{fast} := \langle\mathrm{true}, 1, 1\rangle$, $\mathrm{slow} := \langle\mathrm{true}, 2, 1\rangle$, and $\mathrm{publicView}(s, p) := (s.\mathrm{privateLoan}, s.\mathrm{reserves}, \mathbf{1}_{s.\mathrm{openClaim}}\,p)$. Then:
+\begin{enumerate}[leftmargin=1.5em]
+  \item $\mathrm{Issuer}(\mathrm{closedRule}) \land \neg\mathrm{canPay}(\mathrm{closedRule}, 20, 100)$ (\texttt{blocked});
+  \item $\mathrm{Issuer}(\mathrm{slow}) \land \neg\mathrm{canPay}(\mathrm{slow}, 20, 100) \land \mathrm{canPay}(\mathrm{fast}, 20, 100)$ (\texttt{timing});
+  \item $\mathrm{publicView}(\mathrm{initial}(20), 100) = \mathrm{publicView}(\mathrm{initial}(20), 100)$ across $\mathrm{fast}$ and $\mathrm{closedRule}$ with identical $\mathrm{Issuer}$ property, yet $\mathrm{canPay}(\mathrm{fast}, 20, 100)$ and $\neg\mathrm{canPay}(\mathrm{closedRule}, 20, 100)$ (\texttt{lostDecision}).
+\end{enumerate}
+\end{theorem}
+
+Theorem~\ref{thm:inst_counter} establishes formally that unbounded currency-issuance power is insufficient for timely payment when legal prohibitions or procedural lags intervene, and that balance-sheet consolidation discards institutional decision rights.
+
+\subsection{Double-Entry Accounting Invariants}
+
+\begin{theorem}[Balance-Sheet Conservation --- \texttt{Capacity.books}, \texttt{Capacity.posting}, \texttt{Journal.allEntries}, \texttt{Journal.consolidated}]
+\begin{enumerate}[leftmargin=1.5em]
+  \item Every reachable state $s$ of $\mathrm{Path}(r, p, b, s)$ satisfies the four-sector invariant $\mathrm{Balanced}(s, p, b)$: $\mathrm{cash} + \mathrm{deposit} = b + \mathrm{advance}$, $\mathrm{privateLoan} + \mathrm{advance} + b = \mathrm{cash} + \mathrm{reserves}$, $\mathrm{reserves} = \mathrm{privateLoan} + \mathrm{deposit}$, and $\mathrm{deposit} + \mathbf{1}_{\mathrm{openClaim}}\,p = p$ (\texttt{Capacity.books}).
+  \item For all $a, l, w, \Delta a, \Delta l, \Delta w \in \mathbb{Z}$, $a = l + w \land \Delta a = \Delta l + \Delta w \implies a + \Delta a = (l + \Delta l) + (w + \Delta w)$ (\texttt{Capacity.posting}).
+  \item In the five-sector ledger \texttt{Journal.lean} (Treasury, Central Bank, Commercial Bank, Saver/Taxpayer, Supplier), for arbitrary integer flows of tax ($t$), central-bank advance ($a$), bank bond sale ($b$), saver bond sale ($h$), funds sent in transit ($s$), and final supplier credit ($f$), the induced change vector $\mathrm{entries}(t, a, b, h, s, f)$ preserves all five sectoral zero-net-worth-change equations (\texttt{Journal.allEntries}).
+  \item For any balanced vector $z$ satisfying \texttt{nets z}, consolidating Treasury and Central Bank cancels $\Delta\mathrm{cash}$ and $\Delta\mathrm{advance}$ identically, yielding $\Delta\mathrm{tax} + \Delta\mathrm{transit} = \Delta\mathrm{invoice} + \Delta\mathrm{bankBond} + \Delta\mathrm{saverBond} + \Delta\mathrm{reserve}$ (\texttt{Journal.consolidated}).
+\end{enumerate}
+\end{theorem}
+
+\subsection{Persistent Deficits, Constant Debt-to-GDP Ratios, and Unbounded Debt}
+
+Under par bond-only finance with positive nominal output $Y_t = (1 + g_t)Y_{t-1}$, effective opening interest rate $i_t$, and primary deficit ratio $d_t = P_t / Y_t$, the debt-to-GDP ratio satisfies $b_t = a_t b_{t-1} + d_t$ where $a_t = (1 + i_t)/(1 + g_t)$. For constant $0 \le a < 1$ and $d > 0$, $b_t$ converges monotonically to $b^* = d/(1-a)$ despite perpetual primary deficits (\texttt{THM-011-D}). In \texttt{Forecast.lean}, a division-free doubling witness $\mathrm{debt}(t) := 2^t$, $\mathrm{income}(t) := 2\cdot\mathrm{debt}(t)$ proves:
+
+\begin{theorem}[Persistent Deficits, Constant Ratio, Unbounded Debt, and Quantifier Separation --- \texttt{Horizon.growing}, \texttt{unbounded}, \texttt{terminal}, \texttt{Journal.rollover}, \texttt{noCommonLimit}]
+\begin{enumerate}[leftmargin=1.5em]
+  \item For all $t \in \mathbb{N}$, $\mathrm{debt}(t+1) = \mathrm{debt}(t) + \mathrm{debt}(t)$, $0 < \mathrm{debt}(t) < \mathrm{debt}(t+1)$, $\mathrm{income}(t+1) = 2\cdot\mathrm{debt}(t+1)$, and $\mathrm{closing}(0, \mathrm{debt}(t)+\mathrm{debt}(t), 0) = 0$ (\texttt{Horizon.growing}).
+  \item For all $t \in \mathbb{N}$, $t < \mathrm{debt}(t)$ (\texttt{Horizon.unbounded}).
+  \item For all $b, d, n \in \mathbb{N}$ with $0 < b$, $b + nd > 0$ and $b + (n+1)d = b + nd + d$, showing finite-horizon accounting retains a positive terminal stock without forcing surpluses (\texttt{Horizon.terminal}).
+  \item One-step rollover satisfies $t \le t+1$, $(t+1)-t = 1$, $(t+1)-t-1 = 0$, and $t < t+1$ (\texttt{Journal.rollover}), while $(\forall h\,\exists L,\, h \le L) \land \neg(\exists L\,\forall h,\, h \le L)$ distinguishes horizon-dependent limits from a single fixed lifetime cap (\texttt{Journal.noCommonLimit}).
+\end{enumerate}
+\end{theorem}
+
+\subsection{Limits of Nominal Solvency: Real Purchasing Power and Private Fragility}
+
+\begin{theorem}[Real Value, Private Insolvency Under Public Balance, and Repricing Bounds --- \texttt{Horizon.realGap}, \texttt{balance}, \texttt{capped}, \texttt{grows}, \texttt{horizon}]
+\begin{enumerate}[leftmargin=1.5em]
+  \item $\mathrm{funds}\,0\,100\,100 \land 100 / 2 < 100 / 1$: full nominal payment coexists with halved real purchasing power when prices double (\texttt{Horizon.realGap}).
+  \item For every balanced or surplus budget ($\mathrm{revenue} \ge \mathrm{spending}$), there exist private balance sheets initially solvent ($100 \ge 90$) that become insolvent ($80 < 90$) after an asset loss (\texttt{Horizon.balance}).
+  \item On any repriced fixed-principal book, incremental coupon cost is bounded by $\mathrm{cost}(\mathrm{book}) \le \mathrm{principal}(\mathrm{book})\cdot k$ whenever each coupon increase is at most $k$ (\texttt{Horizon.capped}, sharp in \texttt{sharp}), and strictly growing feedback $\mathrm{loop}\,a\,u\,(t+1) = a\cdot\mathrm{loop}\,a\,u\,t + u$ ($a \ge 1, u > 0$) need not breach a threshold before a shorter deadline (\texttt{grows}, \texttt{horizon}).
+\end{enumerate}
+\end{theorem}
+
+\section{Accounting Anatomy of Foreign Treasury Purchases: The China Illustration}
+
+\subsection{A Simplified \$100~Billion Par Transaction}
+
+Consider a simplified \$100~billion purchase of U.S.\ Treasury securities at par by China (representing its official reserve manager holding pre-existing dollar balances). Abstracting from transaction fees, accrued interest, and subsequent price revaluations, Table~\ref{tab:china} summarizes the effect on China's dollar financial asset positions.
+
+\begin{table}[htbp]
+\centering
+\caption{Stylized \$100~Billion Par Purchase of U.S.\ Treasury Securities by China (Accounting Illustration)}
+\label{tab:china}
+\begin{tabular}{lrrr}
+\toprule
+Financial Asset Position & Before & After & Change \\
+\midrule
+China's dollar balances & \$100 billion & \$0 & $-\$100$ billion \\
+China's U.S.\ Treasury securities & \$0 & \$100 billion & $+\$100$ billion \\
+\midrule
+\textbf{Total financial assets from these positions} & \textbf{\$100 billion} & \textbf{\$100 billion} & \textbf{\$0} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+China exchanges one dollar-denominated financial asset for another with different maturity, liquidity, duration, and interest characteristics. Crucially, the United States does not acquire the technological or monetary capacity to create dollars through this transaction; it already possesses that capacity. The dollars used in the purchase already exist as claims within the U.S.\ settlement system, accumulated via prior cross-border flows governed by the sectoral-balances accounting identity $G + D + W = 0$ (\texttt{ID-011-2}) and Treasury's cash-flow identity $P + J + \Delta A + \Delta K = qF - M + V$ (\texttt{ID-011-1}).
+
+Avoiding the prohibited transition from accounting identity to behavioral irrelevance, this observation does \emph{not} imply that foreign portfolio shifts are macroeconomically trivial. Under statutory restrictions barring direct Treasury--central-bank financing ($V = 0$), reduced foreign bids can alter auction yields, term premia, exchange rates, import costs, and domestic inflation pressures---all distinct economic channels separate from technical dollar creation.
+
+\subsection{What Has Not Yet Been Formally Verified}
+
+We have \textbf{not yet constructed a dedicated Lean~4 model of the complete international transaction chain} involving: (1)~Chinese exporters, (2)~American importers, (3)~domestic and foreign commercial banks, (4)~the Federal Reserve, (5)~the People's Bank of China, and (6)~the U.S.\ Treasury. While \texttt{Journal.lean} establishes algebraic double-entry foundations for five domestic sectors, extending formal verification to two-currency cross-border settlement, Fed custody accounts, PBOC sterilization, and exchange-rate conversion remains an explicit open task.
+
+\section{Competing Economic Traditions and Empirical Context}
+
+Our formal results locate the exact structural premises separating competing economic schools rather than endorsing any school wholesale. Neo-Chartalist arguments (Tymoigne and Wray, 2013; Nersisyan and Wray, 2020) align with Theorem~\ref{thm:sequence} and \texttt{Capacity.route} under timely joint access ($I_{\mathrm{access}}$), whereas Lavoie's (2013) operational critique is formally confirmed by Theorem~\ref{thm:inst_counter} (\texttt{blocked}, \texttt{timing}, \texttt{lostDecision}). Mainstream models of strategic default, euro-area fragility, and fiscal interest-rate effects (Aguiar et al., 2013; De Grauwe, 2011; Laubach, 2003; Engen and Hubbard, 2004) analyze behavioral pricing, credibility, and institutional choices that remain empirically open after nominal payment capacity is established.
+
+Empirical and institutional records inspected in Investigations~011 and~012 reinforce this nuance:
+\begin{itemize}[leftmargin=1.5em]
+  \item \textbf{United States (2011--2017 and 1979/2023):} Across 1,000 business-day observations during Obama's second term, 10-year Treasury par yields ranged from $1.37\%$ to $3.04\%$, all 61 nominal 10-year auctions covered announced amounts, and FY2016 net interest (\$240~bn) was well below the August~2011 CBO projection (\$407~bn) despite higher public debt (\$14.17~tn vs.\ \$12.84~tn). Conversely, the spring~1979 retail check delay ($\approx 4{,}000$ checks, $\approx\$122$~m) and the May--June~2023 debt-limit standoff (Treasury warning of a June~5 shortfall before statutory suspension on June~3; June~1 cash falling from \$48,512~m to \$22,892~m) demonstrate that standing legal restrictions create credible conditional operational risk.
+  \item \textbf{United Kingdom (2008--09 and 2020):} The April~9, 2020 temporary extension of the Ways and Means facility illustrated explicit fiscal-monetary access; all 53 weekly 2020 observations remained at \pounds 370~m (compared with \pounds 19,892~m on December~31, 2008), noting that weekly stocks can omit intraday flows.
+  \item \textbf{Ghana (2023) and Euro Area (2011, 2015):} Ghana's Domestic Debt Exchange Programme involved documented delays on domestic cedi note \texttt{GHGGOG062613} due February~20, 2023 (reported paid by July~10), while whether every statutory emergency option was exhausted remains unresolved. Greece's June~30, 2015 IMF SDR arrears and Italy's November~2011 $7.56\%$ yields occurred inside a monetary union (TFEU Articles~123 and~128) lacking unilateral national euro issuance, outside the $I_{\mathrm{float}}$ domain.
+  \item \textbf{Cross-country screen:} The 2025 BoC--BoE Sovereign Default Database records 44 issuer rows with positive local-currency default stocks over 1960--2024p, a category that includes coercive exchanges and restructurings rather than isolating involuntary funding exhaustion by cooperating $I_{\mathrm{access}}$ issuers.
+\end{itemize}
+
+\section{Verification Ledger and Prohibited Epistemic Transitions}
+
+Table~\ref{tab:ledger} maps the central propositions of Investigations~011 and~012 to their Lean declarations, audited axioms, and epistemic classifications.
+
+\begin{table}[htbp]
+\centering
+\caption{Summary Verification and Epistemic Classification Ledger (Lean~4.31.0, \texttt{Std} Only)}
+\label{tab:ledger}
+\scriptsize
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{3.3cm} >{\raggedright\arraybackslash}p{2.9cm} >{\raggedright\arraybackslash}p{2.3cm} >{\raggedright\arraybackslash}p{2.3cm} X}
+\toprule
+Proposition & Lean Declaration(s) & File & Audited Axioms & Epistemic Status \& Boundary \\
+\midrule
+Securities sales unnecessary for nominal payment under unrestricted issuance & \texttt{Horizon.sequence}, \texttt{SovereignPayment\-Capacity.sequence}, \texttt{Capacity.route} & \texttt{Forecast.lean}, \texttt{Capacity.lean} & \texttt{propext}, \texttt{Quot.sound} & Verified conditional theorem; requires timely unrestricted access and rails. \\
+\addlinespace
+Successive payments met despite zero market proceeds & \texttt{Horizon.sequence}, \texttt{Journal.rollover}, \texttt{Journal.noCommonLimit} & \texttt{Forecast.lean}, \texttt{Journal.lean} & None to \texttt{propext}, \texttt{Classical.choice}, \texttt{Quot.sound} & Verified theorem \& quantifier separation; finite horizons vs.\ renewable rule. \\
+\addlinespace
+Double-entry accounting holds across funding routes & \texttt{Capacity.books}, \texttt{posting}, \texttt{Journal.allEntries}, \texttt{consolidated} & \texttt{Capacity.lean}, \texttt{Journal.lean} & \texttt{propext}, \texttt{Classical.choice}, \texttt{Quot.sound} & Accounting identity \& verified theorem; no behavioral causality implied. \\
+\addlinespace
+Persistent deficits coexist with constant debt-to-GDP ratio & \texttt{Horizon.growing} & \texttt{Forecast.lean} & \texttt{propext}, \texttt{Classical.choice}, \texttt{Quot.sound} & Verified mathematical counterexample (\texttt{CEX-011-A}); specified doubling model. \\
+\addlinespace
+Government debt can grow without bound & \texttt{Horizon.unbounded}, \texttt{Horizon.terminal} & \texttt{Forecast.lean} & \texttt{propext}, \texttt{Classical.choice}, \texttt{Quot.sound} & Verified counterexample; refutes accounting-only debt cap. \\
+\addlinespace
+Institutional limits prevent payment despite issuance capacity & \texttt{Capacity.issues}, \texttt{noAccess}, \texttt{institutional}, \texttt{blocked}, \texttt{timing}, \texttt{lostDecision}, \texttt{Horizon.switches} & \texttt{Capacity.lean}, \texttt{Forecast.lean} & None to \texttt{propext}, \texttt{Classical.choice}, \texttt{Quot.sound} & Verified conditional theorem \& counterexamples (\texttt{CEX-012-A/B/C}). \\
+\addlinespace
+Nominal payment does not guarantee real value or private solvency & \texttt{Horizon.realGap}, \texttt{Horizon.balance}, \texttt{capped}, \texttt{grows} & \texttt{Forecast.lean} & None to \texttt{propext}, \texttt{Quot.sound} & Verified counterexamples (\texttt{CEX-011-C/D}) \& bounds; exogenous prices/losses. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Crucially, these verified results forbid six common over-extensions: (i) inferring that current U.S.\ law permits unrestricted Treasury spending without Congress; (ii) inferring that deficits cannot cause inflation, exchange-rate depreciation, or yield shocks; (iii) inferring from mathematical counterexamples that persistent deficits are universally safe or optimal; (iv) inferring from the China asset-swap accounting identity that foreign portfolio choices have no market impact; (v) inferring from consolidated accounts that Treasury and central bank act as one unconstrained agent; and (vi) treating the nonoccurrence of a 2013--2017 U.S.\ sovereign crisis as proof of zero ex-ante crisis probability.
+
+\section{Conclusion}
+
+Formal verification sharpens fiscal analysis precisely where natural language blurs it. Under unrestricted, timely access to own-currency issuance, a government does not require bond purchasers---domestic or foreign---to meet any finite sequence of nominal domestic obligations (\texttt{Horizon.sequence}). A foreign purchase of U.S.\ Treasury securities at par is an exchange between dollar-denominated financial assets that alters maturity, liquidity, and interest exposure without conferring dollar-creation capacity on the United States. At the same time, the identical Lean verification suite establishes that legal restrictions and timing lags can block payment despite unbounded reserve issuance (\texttt{Capacity.blocked}, \texttt{Capacity.timing}), that consolidation erases institutional decision rights (\texttt{Capacity.lostDecision}), and that nominal solvency guarantees neither real purchasing power nor private financial stability (\texttt{Horizon.realGap}, \texttt{Horizon.balance}). Adopting an operationally precise vocabulary---separating currency issuance, reserve balance creation, Treasury security issuance, purchases, redemptions, interest payments, and financial-asset exchanges---allows future formal and empirical research, including a full six-agent international Lean model, to address substantive macroeconomic trade-offs without conceptual confusion.
+
+\begin{thebibliography}{99}
+\small
+\bibitem{Aguiar2013} Aguiar, M., Amador, M., Farhi, E., \& Gopinath, G. (2013). \emph{Inflation Credibility and the Vulnerability to Sovereign Debt Crises}. Working paper, April~30, 2013.
+\bibitem{Austin2016} Austin, D.~A. (2016). \emph{Has the U.S.\ Government Ever ``Defaulted''?} Congressional Research Service Report R44704, December~8, 2016.
+\bibitem{Beers2025} Beers, D., Ndukwe, O., \& Berry, J. (2025). \emph{BoC--BoE Sovereign Default Database, 2025 Update}. Bank of Canada Staff Analytical Note 2025-24, October 2025.
+\bibitem{BoE2020} Bank of England \& HM Treasury (2020). \emph{HM Treasury and Bank of England Announce Temporary Extension to Ways and Means Facility} (April~9, 2020) and weekly series \texttt{RPWB72A} (2008--2009, 2020).
+\bibitem{CBO2011} Congressional Budget Office (2011). \emph{The Budget and Economic Outlook: An Update}, August 2011, Table~1-7.
+\bibitem{DeGrauwe2011} De Grauwe, P. (2011). \emph{The Governance of a Fragile Eurozone}. CEPS Working Document, May 2011.
+\bibitem{EngenHubbard2004} Engen, E.~M., \& Hubbard, R.~G. (2004). Federal Government Debt and Interest Rates. \emph{NBER Macroeconomics Annual}.
+\bibitem{EU2008} European Union (2008/2012). \emph{Treaty on the Functioning of the European Union}, Articles~123 and~128; Council Regulation (EC) No~3603/93, Article~4.
+\bibitem{Fed2012} Federal Reserve Board (2012/2020). \emph{Federal Reserve Act \S14(b)}; Borrowing FAQ (September~14, 2012); FRBNY \emph{Treasury Rollovers FAQ} (May~6, 2020).
+\bibitem{GAO2015} Government Accountability Office (2015, 2023). \emph{Debt Limit} (GAO-15-476) and \emph{FY2023 and FY2022 Schedules of Federal Debt} (GAO-24-106340).
+\bibitem{Ghana2023} Republic of Ghana, Ministry of Finance \& Bank of Ghana (2002--2023). \emph{Bank of Ghana Act~612}, \emph{Amendment Act~918}, \emph{Second Amended and Restated Exchange Memorandum} (Feb.~3, 2023), and Ministry notices (Feb.--July 2023).
+\bibitem{IMF2011} International Monetary Fund (2011, 2015). \emph{Greece Fifth Review PR~11/440}; \emph{Italy Article~IV Staff Report CR~11/173}; \emph{Press Releases 15/310 and 15/344}.
+\bibitem{Laubach2003} Laubach, T. (2003). \emph{New Evidence on the Interest Rate Effects of Budget Deficits and Debt}. Board of Governors of the Federal Reserve System, FEDS.
+\bibitem{Lavoie2013} Lavoie, M. (2013). The Monetary and Fiscal Nexus of Neo-Chartalism: A Friendly Critique. \emph{Journal of Economic Issues}, 47(1), 1--32.
+\bibitem{NersisyanWray2020} Nersisyan, Y., \& Wray, L.~R. (2020). \emph{What MMT Is, and Why We Should Not Wait for the Next Crisis to Live Up to Our Means}. Levy Economics Institute, April~4, 2020.
+\bibitem{Romney2011} Romney, M. (2011). \emph{Remarks at the Americans for Prosperity Conference} (November~4, 2011); reported December~19, 2011 interview in J.~Sink (December~20, 2011).
+\bibitem{TymoigneWray2013} Tymoigne, \'E., \& Wray, L.~R. (2013). \emph{Modern Money Theory 101: A Reply to Critics}. Levy Economics Institute Working Paper No.~778, November 2013.
+\bibitem{Treasury2023} U.S.\ Department of the Treasury (2011--2023). \emph{Daily Treasury Par Yield Curve Rates} (2011--2017); Secretary Yellen Debt Limit Letter (May~26, 2023); \emph{Daily Treasury Statements} (June~1 and July~11, 2023); 31~U.S.C.\ ch.~31; 31~C.F.R.\ Part~357.
+\end{thebibliography}
+
+\end{document}

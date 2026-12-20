@@ -1,0 +1,224 @@
+WeakPreference | A ranking compares distinct alternatives, ranks each at least as high as itself and is transitive.
+Indiff | Two alternatives each rank at least as high as the other.
+Strict | One ranks at least as high and the reverse fails.
+upperContour | All baskets as good as or better than a reference form the target menu.
+Represents | Numerical comparisons exactly reproduce the ranking.
+IsUtilityFunction | The score is a utility representation of this ranking.
+HasUtilityRepresentation | Some real score represents the ranking.
+represents_comp_strictMono | A strictly increasing relabeling preserves all represented choices.
+ChoiceFunction | The rule returns one available option on each allowed menu.
+IsBestIn | The candidate is available and weakly outranks every available option.
+inducedChoiceFunction | Unique best alternatives determine a choice rule.
+IsRationalizable | One ranking with unique best elements generates the entire rule.
+SatisfiesConditionAlpha | A retained choice survives a reduction in the menu.
+inducedChoiceFunction_satisfiesConditionAlpha | Choice of unique best options satisfies this contraction rule.
+revealedRel | Selecting an option in a two-option comparison reveals the pairwise relation.
+rationalizable_of_conditionAlpha_of_small_subsets | Contraction consistency suffices when all nonempty menus up to size three are available.
+strictRevealedRel | A selected option reveals a strict comparison with a distinct available alternative.
+rationalizable_of_conditionAlpha_of_union_closed | Closure under unions gives another route from contraction consistency to representation.
+nonnegOrthant | Bundles assign a nonnegative real amount to each good.
+IsMonotone | Increasing every component weakly cannot hurt. Increasing all strictly helps.
+IsStronglyMonotone | Even one increase with no losses strictly improves a basket.
+IsNonsatiatedAt | Better baskets are available arbitrarily close to the point.
+IsContinuous | Strict comparisons withstand sufficiently small perturbations.
+isContinuous_of_continuous_utility | A continuous representing score gives a continuous ranking.
+IsConvex1 | Mixing a basket with a weakly better one never makes it worse.
+IsConvex2 | Every interior mixture is at least as good as some endpoint.
+IsConvex3 | The mix of two acceptable baskets is acceptable.
+isConvex_tfae | These three definitions give the same convexity test.
+IsStrictlyConvex | A proper mixture of distinct acceptable baskets beats the benchmark strictly.
+IsQuasiconcaveOnOrthant | The score of a mix never falls below the worse endpoint.
+isConvex1_iff_quasiconcave_of_represents | Convexity of preferences corresponds to quasi-concavity of a representing score.
+exists_continuous_utility_representation | The stated regularity gives a continuous score on bundles.
+IsImprovement | A specified feasible displacement makes the buyer strictly better off.
+IsImprovementDirection | Every sufficiently small positive step that the condition requires is an improvement.
+IsDifferentiableAt | A value vector identifies improving directions at this point.
+IsDifferentiable | Such local valuations are available throughout the domain.
+HasGradientField | A linear valuation gives the directional rates of change of utility.
+IsDifferentiableUtility | A gradient field exists for the score.
+aux_residue_nonorigin_witness | Open step for a nonzero bundle whose stock has zero gradient value.
+isDifferentiable_of_represents_differentiable_stronglyIncreasing_quasiconcave | Proposed transfer from score differentiability to preference differentiability depends on the open step.
+IsHomothetic | Proportional scaling preserves comparisons.
+exists_continuous_homogeneous_utility_representation | Under the stated assumptions a homogeneous continuous score can represent the ranking.
+IsQuasiLinear | Shifting the first amount equally preserves comparisons where shifts are feasible.
+exists_quasiLinear_utility_representation | A score additive in the first good represents these preferences.
+IsQuasiLinearAll | The common-shift restriction applies in every coordinate.
+exists_positiveLinear_utility_representation | The stronger conditions yield a linear representation with positive weights.
+budgetSet | Total cost cannot exceed the money limit.
+isCompact_budgetSet | Positive prices bound the closed affordable set.
+nonempty_budgetSet | Positive wealth permits at least the zero bundle.
+exists_isBestIn_budgetSet_of_isContinuous | Continuous preferences attain a best affordable bundle.
+IsConvexSet | The feasible menu contains mixtures of its points.
+isConvexSet_budgetSet | A linear budget preserves feasibility under mixing.
+isConvexSet_setOf_isBestIn_of_isConvex1 | The best elements of any convex menu form a convex set under convex preferences.
+isConvexSet_setOf_isBestIn_budgetSet_of_isConvex1 | Apply that result to the affordable menu.
+eq_of_isBestIn_budgetSet_of_isStrictlyConvex | Two best affordable baskets must coincide. Existence is separate.
+value_div_price_le_of_isBestIn_budgetSet_of_pos | An actively consumed good has at least the value per dollar of any alternative.
+value_mul_price_eq_of_isBestIn_budgetSet_of_pos_pos | Two actively consumed goods have equal value per dollar.
+isBestIn_budgetSet_of_value_div_price_le | With the stated shape restrictions, budget exhaustion and maximal value per dollar on active goods ensure optimality.
+walras_law | A maximizing buyer under the stated monotonicity spends the whole budget.
+demand_continuous_of_isContinuous | A unique optimal choice varies continuously under the specified assumptions.
+demandCorrespondence | Keep every best affordable basket at each price and wealth.
+demandCorrespondence_closedGraph_of_isContinuous | A converging sequence of optimal choices retains optimality at an admissible limit.
+ConsistentWithMaximizing | Every scheduled basket must maximize the same ordering on its own budget.
+Rationalizes | The ordering must also be monotone.
+rel_of_eq_demand_of_mem_budgetSet | The chosen basket weakly beats every affordable rival.
+strict_of_eq_demand_of_cost_lt_wealth | An alternative costing strictly less than available wealth is strictly worse under these premises.
+compensated_law_of_demand | Rebuying the original basket gives identical choice or a strictly negative dot product. A narrower compensated law.
+indirectPreference | Compare menus through their best choices.
+indirectPreference_isPreferenceRelation | The induced menu comparisons themselves form a preference ranking.
+indirectUtility | Assign each menu the score of its chosen alternative.
+indirectUtility_represents_indirectPreference | The resulting scores reproduce the menu ranking.
+choose_eq_of_strict_indirectPreference_diff_singleton | If deleting one option strictly worsens a menu, that option was chosen.
+budgetIndirectPreference | Rank price and wealth combinations by the baskets they deliver.
+budgetIndirectPreference_scale_indiff | Rescaling all prices and wealth together preserves welfare.
+budgetIndirectPreference_of_price_le | Lowering prices componentwise cannot reduce best attainable welfare.
+strict_budgetIndirectPreference_of_wealth_lt | More money strictly improves attainable welfare under the given monotonicity.
+strict_budgetIndirectPreference_locallyPreserved | A strict budget ranking survives sufficiently small perturbations.
+budgetIndirectPreference_quasiconvex | Mixing two budget specifications gives no higher welfare than the better one.
+roy_hyperplane_supporting | Prices and wealth that exactly fund the old choice permit at least its welfare.
+HasIndirectGradientField | Describes local sensitivity of attained welfare to prices and money.
+roy_identity | A price gradient component divided by the negative wealth derivative recovers the corresponding chosen quantity.
+demand | Select the unique best affordable bundle.
+demand_isBestIn | That selection is a best feasible choice.
+demand_unique | Every other best affordable choice equals the selection.
+IsDualSolution | The candidate reaches the benchmark and no acceptable basket is cheaper.
+hicksianDemand | Select the unique least-cost way of reaching the benchmark.
+hicksianDemand_isDualSolution | The selection is acceptable and minimizes cost.
+hicksianDemand_unique | Every dual solution equals this selection under uniqueness.
+expenditure | Price the selected least-cost basket.
+isBestIn_budgetSet_iff_isDualSolution_self | An optimum minimizes the cost of its own rank and spends the budget, with a converse here.
+hicksianDemand_scale_invariant | Common positive price scaling leaves the protected basket unchanged.
+expenditure_scale_linear | The same scaling multiplies minimum expenditure by that factor.
+expenditure_le_cost_hicksianDemand | Another price system's solution cannot be cheaper at today's prices.
+hicksianDemand_law_of_demand | The price change and compensated bundle change have nonpositive dot product. A narrower vector restriction.
+hicksianDemand_coord_le_of_price_increase | Raising just one price weakly lowers that compensated quantity. Strictness is absent.
+expenditure_le_of_price_le | Higher prices componentwise cannot reduce minimum cost.
+hicksianDemand_indiff | The selected cheapest basket attains the reference rank exactly.
+hicksianDemand_continuous_of_isContinuous | Under regularity, the selected protected basket changes continuously.
+expenditure_continuous_of_isContinuous | Minimum cost changes continuously on the specified domain.
+expenditure_concave | Minimum expenditure is concave in prices at the stated target.
+expenditure_hyperplane_supporting | Pricing one optimal basket at alternative prices bounds minimum expenditure from above.
+walrasianDemand | Every best affordable utility choice belongs to this set.
+cesUtility | Defines a two-good power-mean score.
+cesDemand | Gives proposed choices by parameter region and relative prices.
+mem_walrasianDemand_cesUtility_iff_mem_cesDemand | The proposed set contains exactly the optimal baskets in this family.
+IsUMPValue | A score is the greatest attainable utility on the given budget.
+cesIndirectUtility | Candidate maximum score as a function of prices and wealth.
+isUMPValue_cesUtility_iff_eq_cesIndirectUtility | The proposed welfare formula equals the optimization value.
+mem_walrasianDemand_cesUtility_one_iff_mem_cesDemand_one | Specializes the solution to the linear case, allowing ties.
+isUMPValue_cesUtility_one_iff_eq_cesIndirectUtility_one | Specializes the attainable score to that case.
+leontiefUtility | Only the smaller quantity counts.
+leontiefDemand | Buy equal quantities at the combined unit cost.
+leontiefIndirectUtility | The attainable matched quantity is wealth divided by combined price.
+mem_walrasianDemand_leontiefUtility_iff_mem_leontiefDemand | Proves the matched formula. A strict ordinary fall follows for this case.
+isUMPValue_leontiefUtility_iff_eq_leontiefIndirectUtility | Verifies the matched-pair welfare formula.
+ces_approaches_linear_and_leontief | Describes limits toward linear and matched-pair problems as the power varies.
+IsElasticityOfSubstitution | Scaled sensitivity of the quantity ratio to relative price with a positive local selection.
+isElasticityOfSubstitution_cesUtility | Under the interior condition the elasticity equals one divided by one minus the power.
+isElasticityOfSubstitution_cesUtility_book | The literal unrestricted elasticity claim has an unfinished proof.
+fisherDemand1 | The negative own coefficient is built into the normalized equation.
+fisherDemand2 | A second normalized equation leaves the own coefficient as a parameter.
+IsLocallyNonsatiated | An arbitrarily nearby alternative improves utility.
+walrasResidual | Residual wealth buys the third good after paying for the first two.
+mem_image_walrasianDemand_iff_eq_walrasResidual | Identifies that coordinate using optimal spending and the two specified components.
+fisherDemand_homogeneous_degree_zero | Simultaneous positive scaling preserves these specified equations.
+FisherRestrictions | Fixes three parameters to 100, −5 and −5.
+exists_utility_fisherDemand_iff_fisherRestrictions | Local rationalizability of the proposed equations is equivalent to those restrictions under the stated nonzero parameters.
+consumptionSet | The first good may be negative. All others must be nonnegative.
+IsStrictlyConvex | A strict preference for mixtures condition on this extended domain.
+IsQuasiLinearInFirstGood | Common shifts in the first good preserve ranking.
+budgetSet | The budget inequality applies on that extended domain.
+IsMarshallianDemand | The basket is best among affordable options for the relation.
+eq_of_isMarshallianDemand | Strict convexity in this setup rules out two different optimal choices.
+isMarshallianDemand_shiftFirst | A wealth change can be absorbed by shifting only the first good.
+marshallianDemand_otherGoods_independent_of_wealth | Other optimal quantities therefore agree across wealth levels.
+IsHicksianDemand | Least-cost utility attainment with an unrestricted first good.
+isMarshallianDemand_of_isHicksianDemand | Under the given conditions the protected basket is optimal on a corresponding budget.
+hicksianDemand_otherGoods_independent_of_targetUtility | Changing the utility target can leave the other goods unchanged as a theorem here.
+maxAddMinUtility | Adds the weighted larger amount to the smaller one.
+maxAddMinIndifferenceCurve | Proposed set of equal-score baskets.
+indifferent_iff_mem_maxAddMinIndifferenceCurve | Checks the indifference-set formula.
+hicksianDemandCorrespondence | Keeps all least-cost bundles reaching the specified score.
+maxAddMinMarshallianDemand | Proposed affordable optima by price and parameter region.
+maxAddMinHicksianDemand | Proposed cost minimizers by price, target and parameter region.
+mem_walrasianDemand_maxAddMinUtility_iff_mem_maxAddMinMarshallianDemand | Verifies the complete ordinary solution set.
+mem_hicksianDemandCorrespondence_maxAddMinUtility_iff_mem_maxAddMinHicksianDemand | Verifies the complete compensated solution set.
+IsIdentityOnAxes | On each axis the score equals the quantity of the only good present.
+isIdentityOnAxes_of_expenditure_eq | The assumed expenditure formula forces this boundary normalization.
+firstGoodRange | Candidate first amounts run between zero and the given utility level.
+exists_utility_eq_iff_mem_firstGoodRange_of_expenditure_eq | Identifies the attainable first coordinates at the specified level.
+sqrtSumSquared | Squares the sum of the two square roots.
+continuous_strictMono_quasiconcave_expenditure_eq_iff_eq_sqrtSumSquared | Characterizes this score through regularity and its specified expenditure formula.
+aggregateDemand | Sums individual bundles at fixed shares of total wealth.
+exists_utilities_fixedShares_not_exists_positiveRepresentativeConsumer | Even unique individual optima may fail strict aggregate rationalization.
+IsHicksianDemand | A utility threshold and cost minimization define the compensated choice.
+deadweightLoss | Integrates the compensated quantity gap across the price interval.
+IsDeadweightLossDerivative | Specifies a derivative test for the integral measure.
+hasDerivAt_deadweightLoss_iff | Characterizes derivatives of that loss measure.
+IsTaxDeadweightLossDerivative | Specifies a derivative test using demand and expenditure for the tax measure.
+hasDerivAt_taxDeadweightLoss_iff | Characterizes derivatives of the alternative measure.
+deadweightLoss_deriv_zero_and_pos | Identifies the zero-tax derivative and conditional positivity with additional strict decline and slope assumptions.
+taxDeadweightLoss_deriv_zero | Gives the corresponding zero-tax result for the alternative measure.
+deadweightLoss_measures_deriv_book | Printed positive-tax comparison with imposed strict decline remains unproved.
+AreSubstitutes | Tests a local cross-price derivative under a singleton-demand requirement.
+not_forall_areSubstitutes_symm | The given derivative-based test need not hold in both directions.
+exists_areSubstitutes_and_not_areSubstitutes | The same goods can switch classification at different price vectors.
+exists_ne_areSubstitutes | With enough goods and local regularity, some other good satisfies the substitute test.
+exists_ne_areSubstitutes_book | The literal unrestricted existence claim is unproved.
+IsDeprivationPaymentAtLevel | Measures compensation for losing access at a fixed welfare level.
+IsDeprivationPaymentAtWealth | Defines the corresponding payment using starting wealth.
+not_forall_deprivationPaymentAtLevel_le_of_areSubstitutes | Refutes the proposed upper ordering of fixed-level payments.
+not_forall_deprivationPaymentAtWealth_le_of_areSubstitutes | Refutes the corresponding upper ordering at fixed wealth.
+not_forall_deprivationPaymentAtLevel_ge_of_areSubstitutes | Refutes the reverse fixed-level comparison too.
+not_forall_deprivationPaymentAtWealth_ge_of_areSubstitutes | Refutes the reverse fixed-wealth comparison too.
+IsGeometricMeanExpenditure | Candidate minimum bill for the geometric mean target.
+isLeast_expenditure_iff_isGeometricMeanExpenditure | Verifies that minimum bill.
+IsGeometricMeanHicksianDemand | Candidate protected basket at the two prices.
+isHicksianDemand_iff_isGeometricMeanHicksianDemand | Verifies that compensated basket.
+IsNegFourHundred | States the proposed signed payment amount.
+compensatingVariation_iff_isNegFourHundred | Computes −400 under the given payment convention.
+IsLaspeyresPriceIndex | Prices the base basket under both price systems.
+IsPaaschePriceIndex | Uses the later basket for the price comparison.
+IsFiveHalvesAndEightFifths | States two proposed index values.
+priceIndexes_iff_isFiveHalvesAndEightFifths | Verifies the two numerical indices in this example.
+IsCostOfLivingAdjustment | Compares costs of reaching a fixed standard.
+IsAbovePaascheAndBelowLaspeyres | Defines a strict interval between basket indices.
+paasche_lt_costOfLivingAdjustment_lt_laspeyres | Places the specified adjustment strictly between those indices in this instance.
+increasingDifferences_comp_fst | An increasing reparameterization of the first argument preserves increasing differences.
+increasingDifferences_comp_sub_iff_concaveOn | For the specified smooth difference form, increasing differences correspond to concavity.
+antitone_abs_elasticity_iff_increasingDifferences_log | With downward demand given, relates lower absolute elasticity to increasing differences of log demand.
+HasIncreasingDifferencesLog | Defines a comparative restriction on log demand across the parameter.
+greatest_maximizer_le_of_hasIncreasingDifferencesLog | Orders the greatest profit-maximizing prices under demand restrictions.
+hasIncreasingDifferencesLog_iff_antitone_abs_elasticity | Restates the elasticity equivalence through the named property.
+concaveOn_profit_of_concaveOn_demand | Derives profit concavity under the displayed demand and domain conditions.
+not_exists_hasIncreasingDifferencesLog_not_concaveOn_demand_not_greatest_maximizer_le | With downward demand assumed, dropping concavity alone cannot produce the proposed failure.
+not_forall_concaveOn_demand_of_greatest_maximizer_le | Ordered greatest maximizers need not imply demand concavity even within the downward class.
+monopolyOutput_antitoneOn_unitCost | Selected profit-maximizing output weakly falls with unit cost under the stated model.
+expectedFine_lt_meterCost_of_bothGroupsNonempty | The general proposed fine comparison has an open proof.
+expectedFine_lt_meterCost_of_bothGroupsNonempty_of_strictConcave | Strict concavity helps obtain the restricted fine comparison.
+expectedFine_lt_meterCost_of_bothGroupsNonempty_of_strictParker | A strict parking decision gives another sufficient condition.
+meterFeederSet | Identifies the wealth levels at which paying the meter is chosen.
+IsFeederSetGrowingInFine | Defines inclusion of payment sets as the fine rises.
+feederSet_growing_in_fine | Establishes the predicted inclusion for the fine.
+IsFeederSetShrinkingInMeterCost | Defines the weak shrinkage property in meter cost.
+feederSet_shrinking_in_meterCost | Derives shrinkage for this discrete decision under the displayed assumptions.
+IsFeederSetMovingWithDetectionProbabilityByFineSign | Defines how the payment set moves with detection probability conditional on fine sign.
+feederSet_moving_with_detectionProbability_by_fineSign | Proves the corresponding direction in the specified parking model.
+aux_dwl_antitoneOn_hicksian | Every selection of least-cost bundles at a common target is weakly decreasing in the varying first price. No uniqueness required.
+aux_deriv_nonpos_of_antitoneOn | A non-increasing function has a nonpositive derivative in the displayed setting. The order is an input.
+aux_expDemand_antitoneOn | Checks the sign for a particular exponential equation used as a counterexample.
+ChoiceCorrespondence | Maps each admissible menu to a nonempty set of available choices.
+inducedChoiceCorrespondence | Keep every best alternative in each admissible menu.
+SatisfiesWA | Mutually available selected options must also be retained across the menus.
+SatisfiesConditionAlpha | Retain chosen options surviving a contraction of the menu.
+SatisfiesConditionBeta | If one of two co-chosen alternatives survives an expansion, so must the other.
+conditionAlpha_conditionBeta_iff_satisfiesWA | The two menu conditions together are equivalent to this set-valued WA.
+IsRationalizable | One preference relation generates all the sets of best choices.
+revealedRelCorr | Pairwise availability and selection recover a weak comparison.
+rationalizable_of_conditionAlpha_conditionBeta_of_small_subsets | Contraction and expansion consistency rationalize choices with all small menus available. Linear budgets alone need not include those menus.
+satisficingSet | The menu items meeting the aspiration threshold.
+IsSatisficingChoice | Take the first acceptable item or, if none is acceptable, the last inspected item.
+satisficingChoiceFunction | A unique result on each menu determines a selection rule.
+satisficingChoiceFunction_satisfiesConditionAlpha | The specified fixed-order search exhibits contraction consistency.
+satisficingChoiceFunction_isRationalizable | A single ranking can reproduce this threshold search. Observational equivalence limits psychological inference.

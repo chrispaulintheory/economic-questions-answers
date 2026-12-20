@@ -1,0 +1,19 @@
+Python 3.14.6
+v16.13.0
+Checking lean
+'Money.divergence' does not depend on any axioms
+Checking prior
+4 proofs, foundations: ['Classical.choice', 'Quot.sound', 'propext']
+Checking claims
+zero budget or capacity rejected
+Checking evidence
+screen 1 other growth also >=25% geometric 20 of 23
+Checking integrity
+Money 12 complete reports ['Classical.choice', 'Quot.sound', 'propext']
+Bills 28 complete reports ['Classical.choice', 'Quot.sound', 'propext']
+FedPurchases 4 complete reports ['Classical.choice', 'Quot.sound', 'propext']
+Traceback (most recent call last):
+  File "/Users/chris/economic-questions-answers/investigations/019-money-supply-and-inflation/verification/tests/integrity.py", line 34, in <module>
+    assert abs(100*log(prod(1+float(v)/100 for v in values))/n-float(actual))<1e-7
+                   ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: 'str' object is not callable

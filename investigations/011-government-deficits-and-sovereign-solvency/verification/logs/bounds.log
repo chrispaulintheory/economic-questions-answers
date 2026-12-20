@@ -1,0 +1,70 @@
+scheduled max rolling depreciation, inflation, min real, months>=7, max premium 0.0 2.02 1.322 0 0.0
+elastic max rolling depreciation, inflation, min real, months>=7, max premium 0.0 2.02 1.77 0 0.0
+central max rolling depreciation, inflation, min real, months>=7, max premium 0.0 2.02 1.759 0 0.314
+small max rolling depreciation, inflation, min real, months>=7, max premium 0.0 2.02 1.764 0 0.174
+short max rolling depreciation, inflation, min real, months>=7, max premium 0.0 2.02 1.763 0 0.21
+amplify max rolling depreciation, inflation, min real, months>=7, max premium 0.0 2.02 1.5 12 4.784
+fast max rolling depreciation, inflation, min real, months>=7, max premium 0.0 2.02 -1.063 24 10.335
+cap max rolling depreciation, inflation, min real, months>=7, max premium 0.517 2.232 1.638 0 0.723
+money max rolling depreciation, inflation, min real, months>=7, max premium 4.722 3.972 1.285 0 2.25
+flight max rolling depreciation, inflation, min real, months>=7, max premium 48.528 20.09 -10.415 51 19.227
+defend max rolling depreciation, inflation, min real, months>=7, max premium 101.527 45.64 -27.274 51 40.659
+safeSlump max rolling depreciation, inflation, min real, months>=7, max premium 0.0 2.02 -2.22 0 0.536
+safeBase max rolling depreciation, inflation, min real, months>=7, max premium 0.0 2.02 -2.651 0 0.168
+shock max rolling depreciation, inflation, min real, months>=7, max premium 0.0 2.02 -0.11 40 5.315
+shockBase max rolling depreciation, inflation, min real, months>=7, max premium 0.0 2.02 -0.524 40 4.823
+surprise max rolling depreciation, inflation, min real, months>=7, max premium 0.0 2.02 1.72 0 0.439
+discount max rolling depreciation, inflation, min real, months>=7, max premium 0.0 2.02 1.754 0 0.353
+fixed max rolling depreciation, inflation, min real, months>=7, max premium 0.0 2.02 1.77 15 4.564
+premium max rolling depreciation, inflation, min real, months>=7, max premium 0.0 2.02 -3.548 28 16.662
+paid max rolling depreciation, inflation, min real, months>=7, max premium 2.959 3.779 0.912 0 2.011
+k {}
+leverageLoss 25 first 20.3 previous 24.94395 here 25.01404
+yield10 5.82 first 22.1 previous 5.81096 here 5.82351
+yield10 6 first 23.5 previous 5.99022 here 6.00336
+yield10 6.82 first 29.2 previous 6.80598 here 6.82149
+yield10 7 first 30.4 previous 6.99472 here 7.0107
+yield10 7.56 first 33.7 previous 7.54788 here 7.56549
+premium 4 first 36.1 previous 3.98497 here 4.00381
+runRate 600 first 51.0 previous 599.60665 here 600.30841
+no hit through 70.0 []
+k {'feedback': 0}
+yield10 7 first 41.2 previous 6.99296 here 7.00094
+no hit through 70.0 []
+k {'short': 0.8}
+yield10 7 first 40.2 previous 6.99163 here 7.00522
+no hit through 70.0 []
+k {'slump': 2}
+yield10 7 first 12.2 previous 6.99086 here 7.02361
+no hit through 70.0 []
+shock {}
+yield10 7 first 1.72 previous 6.99887 here 7.01655
+no hit through 4.0 []
+shock {'tax': 0}
+yield10 7 first 1.98 previous 6.98843 here 7.00585
+no hit through 4.0 []
+flight {'policy': 'money', 'k': 0}
+level 4 first 0.102 previous 3.99183 here 4.01131
+yield10 7 first 0.132 previous 6.99693 here 7.02075
+level 6 first 0.205 previous 5.98659 here 6.00589
+fx 10 first 0.21 previous 9.97249 here 10.0212
+fx 20 first 0.412 previous 19.98306 here 20.03308
+level 10 first 0.414 previous 9.98948 here 10.00834
+fx 30 first 0.612 previous 29.97846 here 30.02803
+no hit through 0.8 []
+FX and prices for 12-month, annual constant log equivalent [(4, 3.9220713153281297), (6, 5.826890812397577), (10, 9.531017980432486), (20, 18.23215567939546), (30, 26.2364264467491)]
+additional $bn annual run rate, +518bp on initial maturities only
+1 19.551526055964565
+12 128.16116735682925
+24 187.14819459339378
+61 307.8927734072562
+Laubach approx normal intervals [(0.23751615881809787, 0.3424838411819021), (0.03418115942028985, 0.07181884057971015)]
+E1 [(2012, 16), (2013, 110), (2014, 110), (2015, 110), (2016, 99), (2017, 98)]
+E4 3.533650674688156 E7 172.9 0.10950079291493772
+five year zeros
+6 0.18222065502644091 exposure/equity thresholds 0.5487852076126585 1.3719630190316463 2.7439260380632926 direct loss 31.505951254071636
+7 0.21972700733797557 exposure/equity thresholds 0.45511018973732204 1.137775474343305 2.27555094868661 direct loss 37.99079956873598
+7.56 0.23982865307452905 exposure/equity thresholds 0.41696435650215674 1.0424108912553918 2.0848217825107835 direct loss 41.466374116586074
+required fiscal news for +300bp 56.60377358490566 10.344827586206897 tax effect FY16 0.6282574568288853
+bank fixed case, repo collateral, loss 78.02729926620245 27.57816058703804
+reference 0/8 independent upper 0.31234397806636793 7/36 0.19444444444444445

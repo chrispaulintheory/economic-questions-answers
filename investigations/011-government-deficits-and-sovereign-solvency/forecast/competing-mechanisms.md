@@ -1,0 +1,14 @@
+# Competing hypotheses fixed before the runs
+
+Every chain is reconstructed. Only the comparative crisis warning is attributed to the interview. Rules for matching are in [the forecast record](original-claim-and-criteria.md). Preserve this table and later join a separate observation column by ID.
+
+|Model|Trigger, behavior and discriminating timing|Response and 2011 warrant|Strongest objection and initial A/B test|
+|---|---|---|---|
+|S, scarce portfolios|Tax extension raises expected net supply. Price concession now or as positions grow, larger coupons at rollover, tax erosion after contraction, renewed supply.|Let yields clear. Laubach and Engen–Hubbard suggest a positive slope in some samples.|Known issuance is priced. A small forward effect may be too slow. Require cost crossing with actual maturities.|
+|D, elastic portfolios|Same issuance meets rising saving or safety demand, yields follow policy expectations while real activity and receipts recover.|Maintain low short rates, private purchases. December sale and slack support absorption.|Cannot assume perpetual trust or frictionless reserves. Test withdrawal, higher short rates and sticky output.|
+|F, coordination|Expect others to sell, illiquid collateral loses value, margin calls and forced sales precede credit contraction. If no assured repayment, refusal can validate doubts in one auction.|Lend or buy promptly. De Grauwe's coordination problem, European stress.|A defeats pure funding panic over final dollars. Inflation risk or funding losses can survive. Need both duration and leverage.|
+|M, monetary accommodation|Replace bonds by balances. Attempts to exchange excess balances weaken currency, raise import prices and nominal yields within months.|Buy, pay reserve interest or tighten. Significant reserve stock already coexisted with moderate inflation forecasts.|Desired holdings and pass-through unknown. Test anchored and flight responses with identical initial powers.|
+|T, fiscal limit|Expected discounted resources fall relative to outstanding promises. If real valuation must hold and nominal claims are honored, price level jumps today.|Change expected future primary path or accommodate. S&P cited fiscal and political risks.|A terminal condition and surplus process are additional premises. A valuation adjustment need not disrupt funding.|
+|X, common shock|External recession, private losses and safe-haven demand can simultaneously enlarge deficits and lower sovereign yields.|Liquidity support and automatic stabilizers. FOMC global strains.|No attribution from comovement. Match a contraction with and without extension.|
+
+A and B are comparisons within a hypothetical national float, domestic obligations, valid orders, immediate cooperation, no issue cap. C is withheld pending the first assessment. The experiment cannot rank policies without welfare weights.

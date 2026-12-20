@@ -1,0 +1,404 @@
++ python3 --version
+Python 3.14.6
++ node --version
+v16.13.0
++ lean --version
+Lean (version 4.31.0, x86_64-apple-darwin24.6.0, commit 68218e876d2a38b1985b8590fff244a83c321783, Release)
++ python3 verification/python/paths.py
+unscaled $bn initial, already due, scheduled from Dec20 to Jan19 2017 9869.79628681588 329.4847188 6400.84959466704
+by date (unscaled cumulative, scaled, old share) 8716.483 192.05325825464274
+2012-01-19 427.3835505747601 377.4425879529839 4.330216532895021
+2012-09-19 2097.8581938699103 1852.717599420388 21.255334283568132
+2012-12-19 2472.03443596991 2474.153809977399 28.384771816538834
+2013-09-19 3445.10439073428 3333.5178203414584 38.24384009400876
+2014-09-19 4519.82478197401 4282.654129518172 49.13282260193901
+2015-09-19 5288.43314584168 4961.448457447682 56.92030211551701
+2016-09-19 6103.1695783314 5680.980660231208 65.1751475937165
+2017-01-19 6400.84959466704 5943.875934503016 68.19121811518492
+case maxYld first7 maxI finalI last12I maxPi minReal endFX endGDP finalB endR maxLoss cumMaturity
+scheduled 4.0 - 355.796 355.796 347.789 2.0 1.314 1.0 19474.572 10618.407 1612.669 15.076 8709.659
+elastic 4.0 - 403.768 403.768 388.967 2.0 1.755 1.0 19980.867 12044.448 1612.669 15.076 9095.93
+central 4.314 - 414.442 414.442 397.505 2.0 1.734 1.0 19934.06 12073.451 1612.669 17.094 9100.311
+small 4.174 - 409.726 409.726 393.742 2.0 1.743 1.0 19954.687 12060.718 1612.669 16.199 9098.395
+short 4.21 - 291.403 291.403 281.266 2.0 1.74 1.0 19948.745 11680.787 1612.669 16.428 20538.527
+amplify 8.784 2016-02-19 533.063 533.063 484.277 2.0 0.515 1.0 19138.425 12389.383 1612.669 42.246 9138.384
+fast 14.335 2015-02-19 670.951 670.951 577.056 2.0 -2.799 1.0 18285.949 12713.379 1612.669 65.983 9173.972
+cap 4 - 363.422 363.422 353.696 2.225 1.502 1.011 20018.094 10853.482 2745.807 15.076 8763.561
+money 6.25 - 196.085 126.693 135.472 3.964 1.106 1.184 20299.373 2772.607 9993.831 28.771 5943.876
+flight 23.227 2012-11-19 196.085 124.768 133.885 18.586 -11.608 4.639 21898.944 2772.607 9197.038 92.226 5943.876
+defend 44.659 2012-11-19 13664.718 13664.718 9119.407 46.353 -39.439 5.906 19558.973 2772.607 25824.095 124.087 5943.876
+safeSlump 4.536 - 417.303 417.303 387.492 2.0 -2.245 1.0 16284.042 13715.347 1612.669 18.499 9455.395
+safeBase 4.168 - 358.62 358.62 339.282 2.0 -2.686 1.0 15888.696 12252.748 1612.669 16.159 9064.977
+shock 9.315 2013-10-19 912.073 912.073 831.452 2.0 -0.217 1.0 17656.695 14187.016 1612.669 44.837 9557.22
+shockBase 8.823 2013-10-19 777.894 777.894 720.22 2.0 -0.607 1.0 17316.353 12577.508 1612.669 42.437 9141.438
+surprise 4.439 - 426.143 426.143 408.087 2.0 1.696 1.0 19893.721 12123.112 1612.669 17.889 9111.815
+discount 4.353 - 421.182 421.182 403.476 2.0 1.728 1.0 19925.889 12218.066 1612.669 17.344 9146.118
+fixed 8.564 2015-11-19 555.643 555.643 507.248 2.0 1.755 1.0 19980.867 12454.976 1612.669 41.152 9165.454
+premium 20.662 2014-10-19 830.101 830.101 678.148 2.0 -6.169 1.0 17496.469 13028.314 1612.669 85.819 9206.896
+paid 6.011 - 472.704 472.704 459.827 3.83 0.759 1.062 19596.259 2772.607 11510.238 27.396 5943.876
+central FY, yield, service ann., GDP, pi, FX
+2012-09-19 2.52 225.15 15627.21 2.0 1.0
+2013-09-19 3.13 271.23 16223.36 2.0 1.0
+2014-09-19 4.04 322.55 17133.73 2.0 1.0
+2015-09-19 4.21 363.52 18449.03 2.0 1.0
+2016-09-19 4.29 402.34 19580.92 2.0 1.0
+2017-01-19 4.31 414.44 19934.06 2.0 1.0
+fast FY, yield, service ann., GDP, pi, FX
+2012-09-19 2.54 225.3 15626.77 2.0 1.0
+2013-09-19 3.79 278.31 16203.54 2.0 1.0
+2014-09-19 6.09 353.76 17004.63 2.0 1.0
+2015-09-19 8.64 447.12 17949.18 2.0 1.0
+2016-09-19 12.52 598.3 18310.04 2.0 1.0
+2017-01-19 14.33 670.95 18285.95 2.0 1.0
+cap FY, yield, service ann., GDP, pi, FX
+2012-09-19 2.54 225.3 15626.77 2.0 1.0
+2013-09-19 3.79 278.31 16203.54 2.0 1.0
+2014-09-19 3.41 309.51 17123.49 2.1 1.0
+2015-09-19 4 336.08 18466.96 2.14 1.0
+2016-09-19 4 357.91 19645.42 2.21 1.01
+2017-01-19 3.96 363.42 20018.09 2.22 1.01
+flight FY, yield, service ann., GDP, pi, FX
+2012-09-19 5.45 187.13 15838.82 7.68 1.06
+2013-09-19 14.19 174.4 16867.95 13.65 1.35
+2014-09-19 19.94 161.59 18144.67 16.73 1.88
+2015-09-19 22.23 146.5 19856.81 17.87 2.75
+2016-09-19 22.99 130.84 21395.98 18.43 4.06
+2017-01-19 23.23 124.77 21898.94 18.59 4.64
+defend FY, yield, service ann., GDP, pi, FX
+2012-09-19 5.23 350.33 15787.05 7.18 1.05
+2013-09-19 13.32 1031.27 16478.14 13.02 1.26
+2014-09-19 20.7 2155.65 17180.72 18.71 1.66
+2015-09-19 28.07 4309.36 18188.77 26.12 2.47
+2016-09-19 39.08 9790.0 19147.42 39.32 4.49
+2017-01-19 44.66 13664.72 19558.97 46.35 5.91
++ python3 verification/python/bounds.py
+scheduled max rolling depreciation, inflation, min real, months>=7, max premium 0.0 2.02 1.322 0 0.0
+elastic max rolling depreciation, inflation, min real, months>=7, max premium 0.0 2.02 1.77 0 0.0
+central max rolling depreciation, inflation, min real, months>=7, max premium 0.0 2.02 1.759 0 0.314
+small max rolling depreciation, inflation, min real, months>=7, max premium 0.0 2.02 1.764 0 0.174
+short max rolling depreciation, inflation, min real, months>=7, max premium 0.0 2.02 1.763 0 0.21
+amplify max rolling depreciation, inflation, min real, months>=7, max premium 0.0 2.02 1.5 12 4.784
+fast max rolling depreciation, inflation, min real, months>=7, max premium 0.0 2.02 -1.063 24 10.335
+cap max rolling depreciation, inflation, min real, months>=7, max premium 0.517 2.232 1.638 0 0.723
+money max rolling depreciation, inflation, min real, months>=7, max premium 4.722 3.972 1.285 0 2.25
+flight max rolling depreciation, inflation, min real, months>=7, max premium 48.528 20.09 -10.415 51 19.227
+defend max rolling depreciation, inflation, min real, months>=7, max premium 101.527 45.64 -27.274 51 40.659
+safeSlump max rolling depreciation, inflation, min real, months>=7, max premium 0.0 2.02 -2.22 0 0.536
+safeBase max rolling depreciation, inflation, min real, months>=7, max premium 0.0 2.02 -2.651 0 0.168
+shock max rolling depreciation, inflation, min real, months>=7, max premium 0.0 2.02 -0.11 40 5.315
+shockBase max rolling depreciation, inflation, min real, months>=7, max premium 0.0 2.02 -0.524 40 4.823
+surprise max rolling depreciation, inflation, min real, months>=7, max premium 0.0 2.02 1.72 0 0.439
+discount max rolling depreciation, inflation, min real, months>=7, max premium 0.0 2.02 1.754 0 0.353
+fixed max rolling depreciation, inflation, min real, months>=7, max premium 0.0 2.02 1.77 15 4.564
+premium max rolling depreciation, inflation, min real, months>=7, max premium 0.0 2.02 -3.548 28 16.662
+paid max rolling depreciation, inflation, min real, months>=7, max premium 2.959 3.779 0.912 0 2.011
+k {}
+leverageLoss 25 first 20.3 previous 24.94395 here 25.01404
+yield10 5.82 first 22.1 previous 5.81096 here 5.82351
+yield10 6 first 23.5 previous 5.99022 here 6.00336
+yield10 6.82 first 29.2 previous 6.80598 here 6.82149
+yield10 7 first 30.4 previous 6.99472 here 7.0107
+yield10 7.56 first 33.7 previous 7.54788 here 7.56549
+premium 4 first 36.1 previous 3.98497 here 4.00381
+runRate 600 first 51.0 previous 599.60665 here 600.30841
+no hit through 70.0 []
+k {'feedback': 0}
+yield10 7 first 41.2 previous 6.99296 here 7.00094
+no hit through 70.0 []
+k {'short': 0.8}
+yield10 7 first 40.2 previous 6.99163 here 7.00522
+no hit through 70.0 []
+k {'slump': 2}
+yield10 7 first 12.2 previous 6.99086 here 7.02361
+no hit through 70.0 []
+shock {}
+yield10 7 first 1.72 previous 6.99887 here 7.01655
+no hit through 4.0 []
+shock {'tax': 0}
+yield10 7 first 1.98 previous 6.98843 here 7.00585
+no hit through 4.0 []
+flight {'policy': 'money', 'k': 0}
+level 4 first 0.102 previous 3.99183 here 4.01131
+yield10 7 first 0.132 previous 6.99693 here 7.02075
+level 6 first 0.205 previous 5.98659 here 6.00589
+fx 10 first 0.21 previous 9.97249 here 10.0212
+fx 20 first 0.412 previous 19.98306 here 20.03308
+level 10 first 0.414 previous 9.98948 here 10.00834
+fx 30 first 0.612 previous 29.97846 here 30.02803
+no hit through 0.8 []
+FX and prices for 12-month, annual constant log equivalent [(4, 3.9220713153281297), (6, 5.826890812397577), (10, 9.531017980432486), (20, 18.23215567939546), (30, 26.2364264467491)]
+additional $bn annual run rate, +518bp on initial maturities only
+1 19.551526055964565
+12 128.16116735682925
+24 187.14819459339378
+61 307.8927734072562
+Laubach approx normal intervals [(0.23751615881809787, 0.3424838411819021), (0.03418115942028985, 0.07181884057971015)]
+E1 [(2012, 16), (2013, 110), (2014, 110), (2015, 110), (2016, 99), (2017, 98)]
+E4 3.533650674688156 E7 172.9 0.10950079291493772
+five year zeros
+6 0.18222065502644091 exposure/equity thresholds 0.5487852076126585 1.3719630190316463 2.7439260380632926 direct loss 31.505951254071636
+7 0.21972700733797557 exposure/equity thresholds 0.45511018973732204 1.137775474343305 2.27555094868661 direct loss 37.99079956873598
+7.56 0.23982865307452905 exposure/equity thresholds 0.41696435650215674 1.0424108912553918 2.0848217825107835 direct loss 41.466374116586074
+required fiscal news for +300bp 56.60377358490566 10.344827586206897 tax effect FY16 0.6282574568288853
+bank fixed case, repo collateral, loss 78.02729926620245 27.57816058703804
+reference 0/8 independent upper 0.31234397806636793 7/36 0.19444444444444445
++ python3 verification/python/robustness.py
+5.3 0.1 market 1 4.314 - 0.0 2.02 17.094 414.442 12073.451 1612.669
+5.3 0.1 cap 1 4 - 1.164 2.487 15.076 328.235 9130.117 4415.236
+5.3 0.1 money 1 3.708 - 4.502 3.886 13.167 196.085 2772.607 9775.357
+5.3 0.1 defend 1 3.457 - 2.909 3.638 11.495 376.852 2772.607 10568.207
+5.3 1 market 1 4.314 - 0.0 2.02 17.094 414.442 12073.451 1612.669
+5.3 1 cap 1 4 - 17.164 8.693 15.076 315.242 8072.376 5150.108
+5.3 1 money 1 19.391 2013-01-19 44.199 18.676 82.329 196.085 2772.607 8814.812
+5.3 1 defend 1 39.065 2013-02-19 88.99 41.265 118.438 11675.826 2772.607 24046.908
+60 0.1 market 1 14.335 2015-02-19 0.0 2.02 65.983 670.951 12713.379 1612.669
+60 0.1 cap 1 4 - 0.517 2.232 15.076 363.422 10853.482 2745.807
+60 0.1 money 1 2.52 - 4.502 3.886 5.051 196.085 2772.607 9775.357
+60 0.1 defend 1 2.52 - 2.909 3.638 5.051 376.852 2772.607 10568.207
+60 1 market 1 14.335 2015-02-19 0.0 2.02 65.983 670.951 12713.379 1612.669
+60 1 cap 1 4 - 7.177 4.933 15.076 346.788 10298.496 3078.259
+60 1 money 1 2.52 - 35.468 15.533 5.051 196.085 2772.607 6627.253
+60 1 defend 1 2.52 - 43.068 23.769 5.051 4917.335 2772.607 16692.099
+216 matched settings, bounds checked
+4 1 loss in equity points, E7 / niche / half-hedged niche 0.23 3.14 1.57
+4 5 loss in equity points, E7 / niche / half-hedged niche 1.1 15.08 7.54
+4 10 loss in equity points, E7 / niche / half-hedged niche 2.09 28.64 14.32
+7 1 loss in equity points, E7 / niche / half-hedged niche 0.53 7.26 3.63
+7 5 loss in equity points, E7 / niche / half-hedged niche 2.41 32.96 16.48
+7 10 loss in equity points, E7 / niche / half-hedged niche 4.28 58.68 29.34
+10 1 loss in equity points, E7 / niche / half-hedged niche 0.81 11.15 5.58
+10 5 loss in equity points, E7 / niche / half-hedged niche 3.51 48.07 24.04
+10 10 loss in equity points, E7 / niche / half-hedged niche 5.89 80.74 40.37
++ python3 verification/python/margin.py
+7% 0 (0.7802729926620244, 100, 82.02729926620245, False)
+scheduled first no private solution - min funding 93.95
+central first no private solution - min funding 92.604
+amplify first no private solution 2016-06-19 min funding 75.836
+fast first no private solution 2015-05-19 min funding 60.011
+cap first no private solution - min funding 93.95
+flight first no private solution 2012-12-19 min funding 42.516
+7% 0.0005 (0.7802729926620244, 100, 77.02729926620243, True)
+scheduled first no private solution - min funding 88.95
+central first no private solution - min funding 87.604
+amplify first no private solution 2015-07-19 min funding 70.836
+fast first no private solution 2014-10-19 min funding 55.011
+cap first no private solution - min funding 88.95
+flight first no private solution 2012-10-19 min funding 37.516
+7% 0.001 (0.7802729926620244, 100, 72.02729926620245, True)
+scheduled first no private solution - min funding 83.95
+central first no private solution - min funding 82.604
+amplify first no private solution 2014-07-19 min funding 65.836
+fast first no private solution 2014-01-19 min funding 50.091
+cap first no private solution - min funding 83.95
+flight first no private solution 2012-09-19 min funding 34.813
+7% 0.002 (0.7802729926620244, 0, 66.42183941296196, True)
+scheduled first no private solution 2012-10-19 min funding 76.207
+central first no private solution 2012-10-19 min funding 75.068
+amplify first no private solution 2012-10-19 min funding 61.469
+fast first no private solution 2012-10-19 min funding 48.809
+cap first no private solution 2012-10-19 min funding 76.207
+flight first no private solution 2012-05-19 min funding 34.813
+at 7%, 5y cap-only loss with .001 impact, 4 and 20 cash (0.7802729926620244, 100, 72.02729926620245, True) (0.7802729926620244, 100, 88.02729926620245, False)
++ python3 verification/python/accounts.py
+Household primary TGA 70 reserves 370 private+foreign NFA 300
+Household purchase TGA 20 reserves 420 private+foreign NFA 350
+Household tax TGA 30 reserves 410 private+foreign NFA 340
+Household coupon TGA 28 reserves 412 private+foreign NFA 342
+Firm primary TGA 70 reserves 370 private+foreign NFA 300
+Firm purchase TGA 20 reserves 420 private+foreign NFA 350
+Firm tax TGA 30 reserves 410 private+foreign NFA 340
+Firm coupon TGA 28 reserves 412 private+foreign NFA 342
+Fund primary TGA 70 reserves 370 private+foreign NFA 300
+Fund purchase TGA 20 reserves 420 private+foreign NFA 350
+Fund tax TGA 30 reserves 410 private+foreign NFA 340
+Fund coupon TGA 28 reserves 412 private+foreign NFA 342
+Bank primary TGA 70 reserves 370 private+foreign NFA 300
+Bank purchase TGA 20 reserves 420 private+foreign NFA 350
+Bank tax TGA 30 reserves 410 private+foreign NFA 340
+Bank coupon TGA 28 reserves 412 private+foreign NFA 342
+Overseas investor primary TGA 70 reserves 370 private+foreign NFA 300
+Overseas investor purchase TGA 20 reserves 420 private+foreign NFA 350
+Overseas investor tax TGA 30 reserves 410 private+foreign NFA 340
+Overseas investor coupon TGA 28 reserves 412 private+foreign NFA 342
+Foreign authority primary TGA 70 reserves 400 private+foreign NFA 300
+Foreign authority purchase TGA 20 reserves 450 private+foreign NFA 350
+Foreign authority tax TGA 30 reserves 440 private+foreign NFA 340
+Foreign authority coupon TGA 28 reserves 442 private+foreign NFA 342
+Central bank primary TGA 70 reserves 400 private+foreign NFA 300
+Central bank purchase TGA 20 reserves 450 private+foreign NFA 350
+Central bank tax TGA 30 reserves 440 private+foreign NFA 340
+Central bank coupon TGA 28 reserves 442 private+foreign NFA 342
+roll primary TGA 70 reserves 370 private+foreign NFA 300
+roll redeem TGA 40 reserves 400 private+foreign NFA 300
+OMO secondary TGA 40 reserves 420 private+foreign NFA 300
+bank funding loan TGA 40 reserves 440 private+foreign NFA 300
+bank funding deposit creation TGA 40 reserves 440 private+foreign NFA 300
+bank funding primary TGA 80 reserves 400 private+foreign NFA 300
+money advance TGA 100 reserves 400 private+foreign NFA 300
+money transfer TGA 0 reserves 500 private+foreign NFA 400
+money interest on reserves TGA 0 reserves 503 private+foreign NFA 403
+earnings internal coupon TGA 35 reserves 400 private+foreign NFA 300
+earnings remit TGA 40 reserves 400 private+foreign NFA 300
+12 transaction branches, sector stocks verified
++ python3 verification/python/controls.py
+(False, False, True, False, True) (0.8, 90, 72.0, 8.0, 0, False)
+(False, False, True, True, True) (1, 90, 90, 0, 0, True)
+(False, True, True, False, True) (0.8, 60, 48.0, 32.0, 0, False)
+(False, True, True, True, True) (1, 60, 60, 20, 0, False)
+(True, False, True, False, True) (1, 90, 90, 0, 0, True)
+(True, False, True, True, True) (1, 90, 90, 0, 0, True)
+(True, True, True, False, True) (1, 60, 60, 20, 20, True)
+(True, True, True, True, True) (1, 60, 60, 20, 20, True)
+household miss 8
+firm miss 7
+local miss 11
+foreign miss 6
+fx debt, conversions, shortfall 0 0 0
+fx debt, conversions, shortfall 0 10 0
+fx debt, conversions, shortfall 12 0 2
+fx debt, conversions, shortfall 12 10 12
+matched month 1 need 455.9452065936435 gap if market supplies 80%, ceiling 90%, both, backstop 91.1890413187287 45.59452065936435 91.1890413187287 0
+matched month 7 need 209.3387943953692 gap if market supplies 80%, ceiling 90%, both, backstop 41.86775887907385 20.933879439536923 41.86775887907385 0
+matched month 12 need 432.1858447360701 gap if market supplies 80%, ceiling 90%, both, backstop 86.43716894721403 43.21858447360702 86.43716894721403 0
+matched month 24 need 263.34407954289117 gap if market supplies 80%, ceiling 90%, both, backstop 52.66881590857824 26.33440795428912 52.66881590857824 0
+matched month 61 need 133.85573132992803 gap if market supplies 80%, ceiling 90%, both, backstop 26.771146265985607 13.385573132992803 26.771146265985607 0
++ python3 verification/python/results.py
+36 exact affine cases through 80 including signed net balances
+5 percent real growth, stable half, 80 exact steps
+PV residual with variable rates for 0,1,5,60 dates
+tax gap, control, impaired asset OK
+nominal demand capacity output price 110 120 110 1
+nominal demand capacity output price 110 100 100 11/10
+nominal demand capacity output price 110 80 80 11/8
+closed demand saving propensity, income, balanced 1/5 670 520
+closed demand saving propensity, income, balanced 1/2 280 220
+closed demand saving propensity, income, balanced 1 150 120
+FX price 1 to 2, importer dollars 100, imported kits 100 50
+51005 attainable draw edge tests
++ python3 verification/tests/transactions.py
+amplify 61 monthly books closed
+cap 61 monthly books closed
+central 61 monthly books closed
+defend 61 monthly books closed
+discount 61 monthly books closed
+elastic 61 monthly books closed
+fast 61 monthly books closed
+fixed 61 monthly books closed
+flight 61 monthly books closed
+money 61 monthly books closed
+paid 61 monthly books closed
+premium 61 monthly books closed
+safeBase 61 monthly books closed
+safeSlump 61 monthly books closed
+scheduled 61 monthly books closed
+shock 61 monthly books closed
+shockBase 61 monthly books closed
+short 61 monthly books closed
+small 61 monthly books closed
+surprise 61 monthly books closed
++ python3 verification/tests/independent.py
+315 unique outstanding lines, dated face 6400.84959466704
+amplify 61 settlements and accruals reconciled
+cap 61 settlements and accruals reconciled
+central 61 settlements and accruals reconciled
+defend 61 settlements and accruals reconciled
+discount 61 settlements and accruals reconciled
+elastic 61 settlements and accruals reconciled
+fast 61 settlements and accruals reconciled
+fixed 61 settlements and accruals reconciled
+flight 61 settlements and accruals reconciled
+money 61 settlements and accruals reconciled
+paid 61 settlements and accruals reconciled
+premium 61 settlements and accruals reconciled
+safeBase 61 settlements and accruals reconciled
+safeSlump 61 settlements and accruals reconciled
+scheduled 61 settlements and accruals reconciled
+shock 61 settlements and accruals reconciled
+shockBase 61 settlements and accruals reconciled
+short 61 settlements and accruals reconciled
+small 61 settlements and accruals reconciled
+surprise 61 settlements and accruals reconciled
++ python3 verification/python/observations.py
+2011-12-19 1272 1.37 3.04 2.47 2.1349606918238995
+2012-11-06 1050 1.37 3.04 2.47 2.1995809523809524
+2013-01-20 1000 1.37 3.04 2.47 2.22277
+2012 250 1.43 2.39 1.78 1.8034400000000002
+2013 250 1.66 3.04 3.04 2.35016
+2014 250 2.07 3.01 2.17 2.53956
+2015 251 1.68 2.5 2.27 2.1382868525896415
+2016 250 1.37 2.6 2.45 1.83744
+2017 12 2.33 2.47 2.47 2.401666666666667
++ python3 verification/python/history.py
+failure dates 54
+nominal note sales 305 min coverage 2.22
+ten-year 61 max stop 3.009 minimum accepted net SOMA / offered 1.0000000625
+months 61
+2011-12-19 10438.496 15104.055
+2012-09-28 11269.586 16066.241
+2013-09-30 11976.279 16738.184
+2014-09-30 12784.971 17824.071
+2015-09-30 13123.847 18150.618
+2016-09-30 14173.424 19573.445
+2017-01-20 14403.704 19947.305
+max monthly CPI yoy 2.9252167121508466
+{'year': '2011', 'deficit': '1299.599', 'net_interest': '229.962', 'growth': '1.56440685205419'} {'month': '2011-12', 'cpi': '225.672', 'u': '8.5', 'payroll': '132888'} 
+{'year': '2012', 'deficit': '1076.573', 'net_interest': '220.408', 'growth': '2.28911339009767'} {'month': '2012-12', 'cpi': '229.601', 'u': '7.9', 'payroll': '135074'} 1.741
+{'year': '2013', 'deficit': '679.775', 'net_interest': '220.885', 'growth': '2.11783009443471'} {'month': '2013-12', 'cpi': '233.049', 'u': '6.7', 'payroll': '137372'} 1.502
+{'year': '2014', 'deficit': '484.793', 'net_interest': '228.956', 'growth': '2.52381981757846'} {'month': '2014-12', 'cpi': '234.812', 'u': '5.6', 'payroll': '140364'} 0.756
+{'year': '2015', 'deficit': '441.96', 'net_interest': '223.181', 'growth': '2.94555045227337'} {'month': '2015-12', 'cpi': '236.525', 'u': '5.0', 'payroll': '143077'} 0.73
+{'year': '2016', 'deficit': '584.65', 'net_interest': '240.033', 'growth': '1.81945147909089'} {'month': '2016-12', 'cpi': '241.432', 'u': '4.7', 'payroll': '145408'} 2.075
+dollar 1262 2011-12-19 2017-01-19 (-2.561579006875314, '2012-12-19') (17.16824806714772, '2015-08-19')
+last full day {'date': '2017-01-19', 'public': '14403768885198.20', 'gross': '19944429217106.77'}
+FY16 public and net interest misses 1333.4235168958203 -166.967
+monthly comparison at first sample after warning
+2012-01-19 {'date': '2012-01-19', 'par10': '2.01'} 2.52 2.52 2.52 2.52 2.52
+2013-01-19 {'date': '2013-01-18', 'par10': '1.87'} 3.07 3.09 3.28 3.28 8.94
+2014-01-19 {'date': '2014-01-17', 'par10': '2.84'} 3.9 3.99 4.99 3.48 17.13
+2015-01-19 {'date': '2015-01-16', 'par10': '1.83'} 4.0 4.16 6.92 3.86 21.05
+2016-01-19 {'date': '2016-01-19', 'par10': '2.06'} 4.0 4.24 9.73 3.93 22.54
+2017-01-19 {'date': '2017-01-19', 'par10': '2.47'} 4.0 4.31 14.33 3.96 23.23
+first crossing actual 3 {'date': '2013-12-26', 'par10': '3.0'}
++ node verification/tests/site.cjs
+10248 monthly cross-checks with Python and contract ledger
+A · Household and issuer 12 control endpoints
+B · Spend and tax 4 control endpoints
+C · Buy a bond 10 control endpoints
+D · Persistent deficits 10 control endpoints
+E · Rates and growth 8 control endpoints
+F · Union and independent issue 12 control endpoints
+G · C only, legal constraints 12 control endpoints
+H · Foreign currency 12 control endpoints
+I · Real capacity 12 control endpoints
+J · Three balances 7 control endpoints
+K · Recession 12 control endpoints
+L · Exchange institutions 16 control endpoints
+M · Remove assumptions 12 control endpoints
+256 corner paths, stocks and income finite and nonnegative
++ '[' -n '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome' ']'
++ '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome' --version
+Google Chrome 159.0.8154.110 
++ python3 verification/tests/browser.py '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'
+390 PASS 111 checks at inner width 390
+1230 PASS 111 checks at inner width 1230
++ grep -En '(^|[^a-zA-Z])(sorry|sorryAx|admit|axiom|unsafe)([^a-zA-Z]|$)' verification/lean/Forecast.lean
++ lean -DwarningAsError=true verification/lean/Forecast.lean
+'Horizon.capped' depends on axioms: [propext, Quot.sound]
+'Horizon.below' depends on axioms: [propext, Quot.sound]
+'Horizon.sharp' does not depend on any axioms
+'Horizon.grows' depends on axioms: [propext, Quot.sound]
+'Horizon.horizon' does not depend on any axioms
+'Horizon.threshold' depends on axioms: [propext, Quot.sound]
+'Horizon.switches' depends on axioms: [propext, Quot.sound]
+'Horizon.sequence' depends on axioms: [propext, Quot.sound]
+'Horizon.growing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Horizon.unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Horizon.balance' depends on axioms: [propext]
+'Horizon.terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Horizon.realGap' depends on axioms: [propext, Quot.sound]
++ python3 verification/tests/audit.py
+original evidence, economic and initial assessment checksums OK
+local reference check OK
+13 declarations all printed, standard dependencies only
+required documents and model families present
++ echo 'Investigation 011 replay passed'
+Investigation 011 replay passed

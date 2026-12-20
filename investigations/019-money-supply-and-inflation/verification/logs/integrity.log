@@ -1,0 +1,19 @@
+Money 12 complete reports ['Classical.choice', 'Quot.sound', 'propext']
+Bills 28 complete reports ['Classical.choice', 'Quot.sound', 'propext']
+FedPurchases 4 complete reports ['Classical.choice', 'Quot.sound', 'propext']
+money 56 episode means verified via products to 1e-7
+prices 23 episode means verified via products to 1e-7
+ECU 1999 ('-50.8120267534888', '52.2420051858223', '-4.73938585363382')
+BFA 1986 ('22.3612940141505', '-2.61174292476783', '7.9553627287484')
+M2SL 2009 simple % 8.061
+M2SL 2020 simple % 19.059
+M2SL 2022 simple % 5.073
+M2SL 2023 simple % -3.418
+CPIAUCSL 2009 simple % -0.32
+CPIAUCSL 2020 simple % 1.253
+CPIAUCSL 2022 simple % 7.991
+CPIAUCSL 2023 simple % 4.127
+GDPDEF 2009 simple % 0.612
+GDPDEF 2020 simple % 1.334
+GDPDEF 2022 simple % 7.16
+GDPDEF 2023 simple % 3.751

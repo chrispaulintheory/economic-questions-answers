@@ -1,0 +1,737 @@
+case,step,holder,issuer,instrument,face
+Household,open,Treasury,Central bank,TGA,40
+Household,open,Bank,Central bank,reserves,400
+Household,open,Central bank,Treasury,bond,200
+Household,open,Central bank,Bank,advance,240
+Household,open,Bank,Firm,loan,140
+Household,open,Bank,Treasury,bond,60
+Household,open,Household,Treasury,bond,30
+Household,open,Foreign authority,Central bank,official balance,50
+Household,open,Foreign authority,Overseas investor,foreign credit,20
+Household,open,Overseas investor,Foreign authority,foreign currency,20
+Household,open,Household,Bank,deposit,80
+Household,open,Firm,Bank,deposit,80
+Household,open,Fund,Bank,deposit,80
+Household,open,Overseas investor,Bank,deposit,80
+Household,primary,Treasury,Central bank,TGA,70
+Household,primary,Bank,Central bank,reserves,370
+Household,primary,Central bank,Treasury,bond,200
+Household,primary,Central bank,Bank,advance,240
+Household,primary,Bank,Firm,loan,140
+Household,primary,Bank,Treasury,bond,60
+Household,primary,Household,Treasury,bond,60
+Household,primary,Foreign authority,Central bank,official balance,50
+Household,primary,Foreign authority,Overseas investor,foreign credit,20
+Household,primary,Overseas investor,Foreign authority,foreign currency,20
+Household,primary,Household,Bank,deposit,50
+Household,primary,Firm,Bank,deposit,80
+Household,primary,Fund,Bank,deposit,80
+Household,primary,Overseas investor,Bank,deposit,80
+Household,purchase,Treasury,Central bank,TGA,20
+Household,purchase,Bank,Central bank,reserves,420
+Household,purchase,Central bank,Treasury,bond,200
+Household,purchase,Central bank,Bank,advance,240
+Household,purchase,Bank,Firm,loan,140
+Household,purchase,Bank,Treasury,bond,60
+Household,purchase,Household,Treasury,bond,60
+Household,purchase,Foreign authority,Central bank,official balance,50
+Household,purchase,Foreign authority,Overseas investor,foreign credit,20
+Household,purchase,Overseas investor,Foreign authority,foreign currency,20
+Household,purchase,Household,Bank,deposit,50
+Household,purchase,Firm,Bank,deposit,130
+Household,purchase,Fund,Bank,deposit,80
+Household,purchase,Overseas investor,Bank,deposit,80
+Household,tax,Treasury,Central bank,TGA,30
+Household,tax,Bank,Central bank,reserves,410
+Household,tax,Central bank,Treasury,bond,200
+Household,tax,Central bank,Bank,advance,240
+Household,tax,Bank,Firm,loan,140
+Household,tax,Bank,Treasury,bond,60
+Household,tax,Household,Treasury,bond,60
+Household,tax,Foreign authority,Central bank,official balance,50
+Household,tax,Foreign authority,Overseas investor,foreign credit,20
+Household,tax,Overseas investor,Foreign authority,foreign currency,20
+Household,tax,Household,Bank,deposit,40
+Household,tax,Firm,Bank,deposit,130
+Household,tax,Fund,Bank,deposit,80
+Household,tax,Overseas investor,Bank,deposit,80
+Household,coupon,Treasury,Central bank,TGA,28
+Household,coupon,Bank,Central bank,reserves,412
+Household,coupon,Central bank,Treasury,bond,200
+Household,coupon,Central bank,Bank,advance,240
+Household,coupon,Bank,Firm,loan,140
+Household,coupon,Bank,Treasury,bond,60
+Household,coupon,Household,Treasury,bond,60
+Household,coupon,Foreign authority,Central bank,official balance,50
+Household,coupon,Foreign authority,Overseas investor,foreign credit,20
+Household,coupon,Overseas investor,Foreign authority,foreign currency,20
+Household,coupon,Household,Bank,deposit,42
+Household,coupon,Firm,Bank,deposit,130
+Household,coupon,Fund,Bank,deposit,80
+Household,coupon,Overseas investor,Bank,deposit,80
+Firm,open,Treasury,Central bank,TGA,40
+Firm,open,Bank,Central bank,reserves,400
+Firm,open,Central bank,Treasury,bond,200
+Firm,open,Central bank,Bank,advance,240
+Firm,open,Bank,Firm,loan,140
+Firm,open,Bank,Treasury,bond,60
+Firm,open,Household,Treasury,bond,30
+Firm,open,Foreign authority,Central bank,official balance,50
+Firm,open,Foreign authority,Overseas investor,foreign credit,20
+Firm,open,Overseas investor,Foreign authority,foreign currency,20
+Firm,open,Household,Bank,deposit,80
+Firm,open,Firm,Bank,deposit,80
+Firm,open,Fund,Bank,deposit,80
+Firm,open,Overseas investor,Bank,deposit,80
+Firm,primary,Treasury,Central bank,TGA,70
+Firm,primary,Bank,Central bank,reserves,370
+Firm,primary,Central bank,Treasury,bond,200
+Firm,primary,Central bank,Bank,advance,240
+Firm,primary,Bank,Firm,loan,140
+Firm,primary,Bank,Treasury,bond,60
+Firm,primary,Household,Treasury,bond,30
+Firm,primary,Foreign authority,Central bank,official balance,50
+Firm,primary,Foreign authority,Overseas investor,foreign credit,20
+Firm,primary,Overseas investor,Foreign authority,foreign currency,20
+Firm,primary,Household,Bank,deposit,80
+Firm,primary,Firm,Bank,deposit,50
+Firm,primary,Fund,Bank,deposit,80
+Firm,primary,Overseas investor,Bank,deposit,80
+Firm,primary,Firm,Treasury,bond,30
+Firm,purchase,Treasury,Central bank,TGA,20
+Firm,purchase,Bank,Central bank,reserves,420
+Firm,purchase,Central bank,Treasury,bond,200
+Firm,purchase,Central bank,Bank,advance,240
+Firm,purchase,Bank,Firm,loan,140
+Firm,purchase,Bank,Treasury,bond,60
+Firm,purchase,Household,Treasury,bond,30
+Firm,purchase,Foreign authority,Central bank,official balance,50
+Firm,purchase,Foreign authority,Overseas investor,foreign credit,20
+Firm,purchase,Overseas investor,Foreign authority,foreign currency,20
+Firm,purchase,Household,Bank,deposit,80
+Firm,purchase,Firm,Bank,deposit,100
+Firm,purchase,Fund,Bank,deposit,80
+Firm,purchase,Overseas investor,Bank,deposit,80
+Firm,purchase,Firm,Treasury,bond,30
+Firm,tax,Treasury,Central bank,TGA,30
+Firm,tax,Bank,Central bank,reserves,410
+Firm,tax,Central bank,Treasury,bond,200
+Firm,tax,Central bank,Bank,advance,240
+Firm,tax,Bank,Firm,loan,140
+Firm,tax,Bank,Treasury,bond,60
+Firm,tax,Household,Treasury,bond,30
+Firm,tax,Foreign authority,Central bank,official balance,50
+Firm,tax,Foreign authority,Overseas investor,foreign credit,20
+Firm,tax,Overseas investor,Foreign authority,foreign currency,20
+Firm,tax,Household,Bank,deposit,70
+Firm,tax,Firm,Bank,deposit,100
+Firm,tax,Fund,Bank,deposit,80
+Firm,tax,Overseas investor,Bank,deposit,80
+Firm,tax,Firm,Treasury,bond,30
+Firm,coupon,Treasury,Central bank,TGA,28
+Firm,coupon,Bank,Central bank,reserves,412
+Firm,coupon,Central bank,Treasury,bond,200
+Firm,coupon,Central bank,Bank,advance,240
+Firm,coupon,Bank,Firm,loan,140
+Firm,coupon,Bank,Treasury,bond,60
+Firm,coupon,Household,Treasury,bond,30
+Firm,coupon,Foreign authority,Central bank,official balance,50
+Firm,coupon,Foreign authority,Overseas investor,foreign credit,20
+Firm,coupon,Overseas investor,Foreign authority,foreign currency,20
+Firm,coupon,Household,Bank,deposit,72
+Firm,coupon,Firm,Bank,deposit,100
+Firm,coupon,Fund,Bank,deposit,80
+Firm,coupon,Overseas investor,Bank,deposit,80
+Firm,coupon,Firm,Treasury,bond,30
+Fund,open,Treasury,Central bank,TGA,40
+Fund,open,Bank,Central bank,reserves,400
+Fund,open,Central bank,Treasury,bond,200
+Fund,open,Central bank,Bank,advance,240
+Fund,open,Bank,Firm,loan,140
+Fund,open,Bank,Treasury,bond,60
+Fund,open,Household,Treasury,bond,30
+Fund,open,Foreign authority,Central bank,official balance,50
+Fund,open,Foreign authority,Overseas investor,foreign credit,20
+Fund,open,Overseas investor,Foreign authority,foreign currency,20
+Fund,open,Household,Bank,deposit,80
+Fund,open,Firm,Bank,deposit,80
+Fund,open,Fund,Bank,deposit,80
+Fund,open,Overseas investor,Bank,deposit,80
+Fund,primary,Treasury,Central bank,TGA,70
+Fund,primary,Bank,Central bank,reserves,370
+Fund,primary,Central bank,Treasury,bond,200
+Fund,primary,Central bank,Bank,advance,240
+Fund,primary,Bank,Firm,loan,140
+Fund,primary,Bank,Treasury,bond,60
+Fund,primary,Household,Treasury,bond,30
+Fund,primary,Foreign authority,Central bank,official balance,50
+Fund,primary,Foreign authority,Overseas investor,foreign credit,20
+Fund,primary,Overseas investor,Foreign authority,foreign currency,20
+Fund,primary,Household,Bank,deposit,80
+Fund,primary,Firm,Bank,deposit,80
+Fund,primary,Fund,Bank,deposit,50
+Fund,primary,Overseas investor,Bank,deposit,80
+Fund,primary,Fund,Treasury,bond,30
+Fund,purchase,Treasury,Central bank,TGA,20
+Fund,purchase,Bank,Central bank,reserves,420
+Fund,purchase,Central bank,Treasury,bond,200
+Fund,purchase,Central bank,Bank,advance,240
+Fund,purchase,Bank,Firm,loan,140
+Fund,purchase,Bank,Treasury,bond,60
+Fund,purchase,Household,Treasury,bond,30
+Fund,purchase,Foreign authority,Central bank,official balance,50
+Fund,purchase,Foreign authority,Overseas investor,foreign credit,20
+Fund,purchase,Overseas investor,Foreign authority,foreign currency,20
+Fund,purchase,Household,Bank,deposit,80
+Fund,purchase,Firm,Bank,deposit,130
+Fund,purchase,Fund,Bank,deposit,50
+Fund,purchase,Overseas investor,Bank,deposit,80
+Fund,purchase,Fund,Treasury,bond,30
+Fund,tax,Treasury,Central bank,TGA,30
+Fund,tax,Bank,Central bank,reserves,410
+Fund,tax,Central bank,Treasury,bond,200
+Fund,tax,Central bank,Bank,advance,240
+Fund,tax,Bank,Firm,loan,140
+Fund,tax,Bank,Treasury,bond,60
+Fund,tax,Household,Treasury,bond,30
+Fund,tax,Foreign authority,Central bank,official balance,50
+Fund,tax,Foreign authority,Overseas investor,foreign credit,20
+Fund,tax,Overseas investor,Foreign authority,foreign currency,20
+Fund,tax,Household,Bank,deposit,70
+Fund,tax,Firm,Bank,deposit,130
+Fund,tax,Fund,Bank,deposit,50
+Fund,tax,Overseas investor,Bank,deposit,80
+Fund,tax,Fund,Treasury,bond,30
+Fund,coupon,Treasury,Central bank,TGA,28
+Fund,coupon,Bank,Central bank,reserves,412
+Fund,coupon,Central bank,Treasury,bond,200
+Fund,coupon,Central bank,Bank,advance,240
+Fund,coupon,Bank,Firm,loan,140
+Fund,coupon,Bank,Treasury,bond,60
+Fund,coupon,Household,Treasury,bond,30
+Fund,coupon,Foreign authority,Central bank,official balance,50
+Fund,coupon,Foreign authority,Overseas investor,foreign credit,20
+Fund,coupon,Overseas investor,Foreign authority,foreign currency,20
+Fund,coupon,Household,Bank,deposit,72
+Fund,coupon,Firm,Bank,deposit,130
+Fund,coupon,Fund,Bank,deposit,50
+Fund,coupon,Overseas investor,Bank,deposit,80
+Fund,coupon,Fund,Treasury,bond,30
+Bank,open,Treasury,Central bank,TGA,40
+Bank,open,Bank,Central bank,reserves,400
+Bank,open,Central bank,Treasury,bond,200
+Bank,open,Central bank,Bank,advance,240
+Bank,open,Bank,Firm,loan,140
+Bank,open,Bank,Treasury,bond,60
+Bank,open,Household,Treasury,bond,30
+Bank,open,Foreign authority,Central bank,official balance,50
+Bank,open,Foreign authority,Overseas investor,foreign credit,20
+Bank,open,Overseas investor,Foreign authority,foreign currency,20
+Bank,open,Household,Bank,deposit,80
+Bank,open,Firm,Bank,deposit,80
+Bank,open,Fund,Bank,deposit,80
+Bank,open,Overseas investor,Bank,deposit,80
+Bank,primary,Treasury,Central bank,TGA,70
+Bank,primary,Bank,Central bank,reserves,370
+Bank,primary,Central bank,Treasury,bond,200
+Bank,primary,Central bank,Bank,advance,240
+Bank,primary,Bank,Firm,loan,140
+Bank,primary,Bank,Treasury,bond,90
+Bank,primary,Household,Treasury,bond,30
+Bank,primary,Foreign authority,Central bank,official balance,50
+Bank,primary,Foreign authority,Overseas investor,foreign credit,20
+Bank,primary,Overseas investor,Foreign authority,foreign currency,20
+Bank,primary,Household,Bank,deposit,80
+Bank,primary,Firm,Bank,deposit,80
+Bank,primary,Fund,Bank,deposit,80
+Bank,primary,Overseas investor,Bank,deposit,80
+Bank,purchase,Treasury,Central bank,TGA,20
+Bank,purchase,Bank,Central bank,reserves,420
+Bank,purchase,Central bank,Treasury,bond,200
+Bank,purchase,Central bank,Bank,advance,240
+Bank,purchase,Bank,Firm,loan,140
+Bank,purchase,Bank,Treasury,bond,90
+Bank,purchase,Household,Treasury,bond,30
+Bank,purchase,Foreign authority,Central bank,official balance,50
+Bank,purchase,Foreign authority,Overseas investor,foreign credit,20
+Bank,purchase,Overseas investor,Foreign authority,foreign currency,20
+Bank,purchase,Household,Bank,deposit,80
+Bank,purchase,Firm,Bank,deposit,130
+Bank,purchase,Fund,Bank,deposit,80
+Bank,purchase,Overseas investor,Bank,deposit,80
+Bank,tax,Treasury,Central bank,TGA,30
+Bank,tax,Bank,Central bank,reserves,410
+Bank,tax,Central bank,Treasury,bond,200
+Bank,tax,Central bank,Bank,advance,240
+Bank,tax,Bank,Firm,loan,140
+Bank,tax,Bank,Treasury,bond,90
+Bank,tax,Household,Treasury,bond,30
+Bank,tax,Foreign authority,Central bank,official balance,50
+Bank,tax,Foreign authority,Overseas investor,foreign credit,20
+Bank,tax,Overseas investor,Foreign authority,foreign currency,20
+Bank,tax,Household,Bank,deposit,70
+Bank,tax,Firm,Bank,deposit,130
+Bank,tax,Fund,Bank,deposit,80
+Bank,tax,Overseas investor,Bank,deposit,80
+Bank,coupon,Treasury,Central bank,TGA,28
+Bank,coupon,Bank,Central bank,reserves,412
+Bank,coupon,Central bank,Treasury,bond,200
+Bank,coupon,Central bank,Bank,advance,240
+Bank,coupon,Bank,Firm,loan,140
+Bank,coupon,Bank,Treasury,bond,90
+Bank,coupon,Household,Treasury,bond,30
+Bank,coupon,Foreign authority,Central bank,official balance,50
+Bank,coupon,Foreign authority,Overseas investor,foreign credit,20
+Bank,coupon,Overseas investor,Foreign authority,foreign currency,20
+Bank,coupon,Household,Bank,deposit,72
+Bank,coupon,Firm,Bank,deposit,130
+Bank,coupon,Fund,Bank,deposit,80
+Bank,coupon,Overseas investor,Bank,deposit,80
+Overseas investor,open,Treasury,Central bank,TGA,40
+Overseas investor,open,Bank,Central bank,reserves,400
+Overseas investor,open,Central bank,Treasury,bond,200
+Overseas investor,open,Central bank,Bank,advance,240
+Overseas investor,open,Bank,Firm,loan,140
+Overseas investor,open,Bank,Treasury,bond,60
+Overseas investor,open,Household,Treasury,bond,30
+Overseas investor,open,Foreign authority,Central bank,official balance,50
+Overseas investor,open,Foreign authority,Overseas investor,foreign credit,20
+Overseas investor,open,Overseas investor,Foreign authority,foreign currency,20
+Overseas investor,open,Household,Bank,deposit,80
+Overseas investor,open,Firm,Bank,deposit,80
+Overseas investor,open,Fund,Bank,deposit,80
+Overseas investor,open,Overseas investor,Bank,deposit,80
+Overseas investor,primary,Treasury,Central bank,TGA,70
+Overseas investor,primary,Bank,Central bank,reserves,370
+Overseas investor,primary,Central bank,Treasury,bond,200
+Overseas investor,primary,Central bank,Bank,advance,240
+Overseas investor,primary,Bank,Firm,loan,140
+Overseas investor,primary,Bank,Treasury,bond,60
+Overseas investor,primary,Household,Treasury,bond,30
+Overseas investor,primary,Foreign authority,Central bank,official balance,50
+Overseas investor,primary,Foreign authority,Overseas investor,foreign credit,20
+Overseas investor,primary,Overseas investor,Foreign authority,foreign currency,20
+Overseas investor,primary,Household,Bank,deposit,80
+Overseas investor,primary,Firm,Bank,deposit,80
+Overseas investor,primary,Fund,Bank,deposit,80
+Overseas investor,primary,Overseas investor,Bank,deposit,50
+Overseas investor,primary,Overseas investor,Treasury,bond,30
+Overseas investor,purchase,Treasury,Central bank,TGA,20
+Overseas investor,purchase,Bank,Central bank,reserves,420
+Overseas investor,purchase,Central bank,Treasury,bond,200
+Overseas investor,purchase,Central bank,Bank,advance,240
+Overseas investor,purchase,Bank,Firm,loan,140
+Overseas investor,purchase,Bank,Treasury,bond,60
+Overseas investor,purchase,Household,Treasury,bond,30
+Overseas investor,purchase,Foreign authority,Central bank,official balance,50
+Overseas investor,purchase,Foreign authority,Overseas investor,foreign credit,20
+Overseas investor,purchase,Overseas investor,Foreign authority,foreign currency,20
+Overseas investor,purchase,Household,Bank,deposit,80
+Overseas investor,purchase,Firm,Bank,deposit,130
+Overseas investor,purchase,Fund,Bank,deposit,80
+Overseas investor,purchase,Overseas investor,Bank,deposit,50
+Overseas investor,purchase,Overseas investor,Treasury,bond,30
+Overseas investor,tax,Treasury,Central bank,TGA,30
+Overseas investor,tax,Bank,Central bank,reserves,410
+Overseas investor,tax,Central bank,Treasury,bond,200
+Overseas investor,tax,Central bank,Bank,advance,240
+Overseas investor,tax,Bank,Firm,loan,140
+Overseas investor,tax,Bank,Treasury,bond,60
+Overseas investor,tax,Household,Treasury,bond,30
+Overseas investor,tax,Foreign authority,Central bank,official balance,50
+Overseas investor,tax,Foreign authority,Overseas investor,foreign credit,20
+Overseas investor,tax,Overseas investor,Foreign authority,foreign currency,20
+Overseas investor,tax,Household,Bank,deposit,70
+Overseas investor,tax,Firm,Bank,deposit,130
+Overseas investor,tax,Fund,Bank,deposit,80
+Overseas investor,tax,Overseas investor,Bank,deposit,50
+Overseas investor,tax,Overseas investor,Treasury,bond,30
+Overseas investor,coupon,Treasury,Central bank,TGA,28
+Overseas investor,coupon,Bank,Central bank,reserves,412
+Overseas investor,coupon,Central bank,Treasury,bond,200
+Overseas investor,coupon,Central bank,Bank,advance,240
+Overseas investor,coupon,Bank,Firm,loan,140
+Overseas investor,coupon,Bank,Treasury,bond,60
+Overseas investor,coupon,Household,Treasury,bond,30
+Overseas investor,coupon,Foreign authority,Central bank,official balance,50
+Overseas investor,coupon,Foreign authority,Overseas investor,foreign credit,20
+Overseas investor,coupon,Overseas investor,Foreign authority,foreign currency,20
+Overseas investor,coupon,Household,Bank,deposit,72
+Overseas investor,coupon,Firm,Bank,deposit,130
+Overseas investor,coupon,Fund,Bank,deposit,80
+Overseas investor,coupon,Overseas investor,Bank,deposit,50
+Overseas investor,coupon,Overseas investor,Treasury,bond,30
+Foreign authority,open,Treasury,Central bank,TGA,40
+Foreign authority,open,Bank,Central bank,reserves,400
+Foreign authority,open,Central bank,Treasury,bond,200
+Foreign authority,open,Central bank,Bank,advance,240
+Foreign authority,open,Bank,Firm,loan,140
+Foreign authority,open,Bank,Treasury,bond,60
+Foreign authority,open,Household,Treasury,bond,30
+Foreign authority,open,Foreign authority,Central bank,official balance,50
+Foreign authority,open,Foreign authority,Overseas investor,foreign credit,20
+Foreign authority,open,Overseas investor,Foreign authority,foreign currency,20
+Foreign authority,open,Household,Bank,deposit,80
+Foreign authority,open,Firm,Bank,deposit,80
+Foreign authority,open,Fund,Bank,deposit,80
+Foreign authority,open,Overseas investor,Bank,deposit,80
+Foreign authority,primary,Treasury,Central bank,TGA,70
+Foreign authority,primary,Bank,Central bank,reserves,400
+Foreign authority,primary,Central bank,Treasury,bond,200
+Foreign authority,primary,Central bank,Bank,advance,240
+Foreign authority,primary,Bank,Firm,loan,140
+Foreign authority,primary,Bank,Treasury,bond,60
+Foreign authority,primary,Household,Treasury,bond,30
+Foreign authority,primary,Foreign authority,Central bank,official balance,20
+Foreign authority,primary,Foreign authority,Overseas investor,foreign credit,20
+Foreign authority,primary,Overseas investor,Foreign authority,foreign currency,20
+Foreign authority,primary,Household,Bank,deposit,80
+Foreign authority,primary,Firm,Bank,deposit,80
+Foreign authority,primary,Fund,Bank,deposit,80
+Foreign authority,primary,Overseas investor,Bank,deposit,80
+Foreign authority,primary,Foreign authority,Treasury,bond,30
+Foreign authority,purchase,Treasury,Central bank,TGA,20
+Foreign authority,purchase,Bank,Central bank,reserves,450
+Foreign authority,purchase,Central bank,Treasury,bond,200
+Foreign authority,purchase,Central bank,Bank,advance,240
+Foreign authority,purchase,Bank,Firm,loan,140
+Foreign authority,purchase,Bank,Treasury,bond,60
+Foreign authority,purchase,Household,Treasury,bond,30
+Foreign authority,purchase,Foreign authority,Central bank,official balance,20
+Foreign authority,purchase,Foreign authority,Overseas investor,foreign credit,20
+Foreign authority,purchase,Overseas investor,Foreign authority,foreign currency,20
+Foreign authority,purchase,Household,Bank,deposit,80
+Foreign authority,purchase,Firm,Bank,deposit,130
+Foreign authority,purchase,Fund,Bank,deposit,80
+Foreign authority,purchase,Overseas investor,Bank,deposit,80
+Foreign authority,purchase,Foreign authority,Treasury,bond,30
+Foreign authority,tax,Treasury,Central bank,TGA,30
+Foreign authority,tax,Bank,Central bank,reserves,440
+Foreign authority,tax,Central bank,Treasury,bond,200
+Foreign authority,tax,Central bank,Bank,advance,240
+Foreign authority,tax,Bank,Firm,loan,140
+Foreign authority,tax,Bank,Treasury,bond,60
+Foreign authority,tax,Household,Treasury,bond,30
+Foreign authority,tax,Foreign authority,Central bank,official balance,20
+Foreign authority,tax,Foreign authority,Overseas investor,foreign credit,20
+Foreign authority,tax,Overseas investor,Foreign authority,foreign currency,20
+Foreign authority,tax,Household,Bank,deposit,70
+Foreign authority,tax,Firm,Bank,deposit,130
+Foreign authority,tax,Fund,Bank,deposit,80
+Foreign authority,tax,Overseas investor,Bank,deposit,80
+Foreign authority,tax,Foreign authority,Treasury,bond,30
+Foreign authority,coupon,Treasury,Central bank,TGA,28
+Foreign authority,coupon,Bank,Central bank,reserves,442
+Foreign authority,coupon,Central bank,Treasury,bond,200
+Foreign authority,coupon,Central bank,Bank,advance,240
+Foreign authority,coupon,Bank,Firm,loan,140
+Foreign authority,coupon,Bank,Treasury,bond,60
+Foreign authority,coupon,Household,Treasury,bond,30
+Foreign authority,coupon,Foreign authority,Central bank,official balance,20
+Foreign authority,coupon,Foreign authority,Overseas investor,foreign credit,20
+Foreign authority,coupon,Overseas investor,Foreign authority,foreign currency,20
+Foreign authority,coupon,Household,Bank,deposit,72
+Foreign authority,coupon,Firm,Bank,deposit,130
+Foreign authority,coupon,Fund,Bank,deposit,80
+Foreign authority,coupon,Overseas investor,Bank,deposit,80
+Foreign authority,coupon,Foreign authority,Treasury,bond,30
+Central bank,open,Treasury,Central bank,TGA,40
+Central bank,open,Bank,Central bank,reserves,400
+Central bank,open,Central bank,Treasury,bond,200
+Central bank,open,Central bank,Bank,advance,240
+Central bank,open,Bank,Firm,loan,140
+Central bank,open,Bank,Treasury,bond,60
+Central bank,open,Household,Treasury,bond,30
+Central bank,open,Foreign authority,Central bank,official balance,50
+Central bank,open,Foreign authority,Overseas investor,foreign credit,20
+Central bank,open,Overseas investor,Foreign authority,foreign currency,20
+Central bank,open,Household,Bank,deposit,80
+Central bank,open,Firm,Bank,deposit,80
+Central bank,open,Fund,Bank,deposit,80
+Central bank,open,Overseas investor,Bank,deposit,80
+Central bank,primary,Treasury,Central bank,TGA,70
+Central bank,primary,Bank,Central bank,reserves,400
+Central bank,primary,Central bank,Treasury,bond,230
+Central bank,primary,Central bank,Bank,advance,240
+Central bank,primary,Bank,Firm,loan,140
+Central bank,primary,Bank,Treasury,bond,60
+Central bank,primary,Household,Treasury,bond,30
+Central bank,primary,Foreign authority,Central bank,official balance,50
+Central bank,primary,Foreign authority,Overseas investor,foreign credit,20
+Central bank,primary,Overseas investor,Foreign authority,foreign currency,20
+Central bank,primary,Household,Bank,deposit,80
+Central bank,primary,Firm,Bank,deposit,80
+Central bank,primary,Fund,Bank,deposit,80
+Central bank,primary,Overseas investor,Bank,deposit,80
+Central bank,purchase,Treasury,Central bank,TGA,20
+Central bank,purchase,Bank,Central bank,reserves,450
+Central bank,purchase,Central bank,Treasury,bond,230
+Central bank,purchase,Central bank,Bank,advance,240
+Central bank,purchase,Bank,Firm,loan,140
+Central bank,purchase,Bank,Treasury,bond,60
+Central bank,purchase,Household,Treasury,bond,30
+Central bank,purchase,Foreign authority,Central bank,official balance,50
+Central bank,purchase,Foreign authority,Overseas investor,foreign credit,20
+Central bank,purchase,Overseas investor,Foreign authority,foreign currency,20
+Central bank,purchase,Household,Bank,deposit,80
+Central bank,purchase,Firm,Bank,deposit,130
+Central bank,purchase,Fund,Bank,deposit,80
+Central bank,purchase,Overseas investor,Bank,deposit,80
+Central bank,tax,Treasury,Central bank,TGA,30
+Central bank,tax,Bank,Central bank,reserves,440
+Central bank,tax,Central bank,Treasury,bond,230
+Central bank,tax,Central bank,Bank,advance,240
+Central bank,tax,Bank,Firm,loan,140
+Central bank,tax,Bank,Treasury,bond,60
+Central bank,tax,Household,Treasury,bond,30
+Central bank,tax,Foreign authority,Central bank,official balance,50
+Central bank,tax,Foreign authority,Overseas investor,foreign credit,20
+Central bank,tax,Overseas investor,Foreign authority,foreign currency,20
+Central bank,tax,Household,Bank,deposit,70
+Central bank,tax,Firm,Bank,deposit,130
+Central bank,tax,Fund,Bank,deposit,80
+Central bank,tax,Overseas investor,Bank,deposit,80
+Central bank,coupon,Treasury,Central bank,TGA,28
+Central bank,coupon,Bank,Central bank,reserves,442
+Central bank,coupon,Central bank,Treasury,bond,230
+Central bank,coupon,Central bank,Bank,advance,240
+Central bank,coupon,Bank,Firm,loan,140
+Central bank,coupon,Bank,Treasury,bond,60
+Central bank,coupon,Household,Treasury,bond,30
+Central bank,coupon,Foreign authority,Central bank,official balance,50
+Central bank,coupon,Foreign authority,Overseas investor,foreign credit,20
+Central bank,coupon,Overseas investor,Foreign authority,foreign currency,20
+Central bank,coupon,Household,Bank,deposit,72
+Central bank,coupon,Firm,Bank,deposit,130
+Central bank,coupon,Fund,Bank,deposit,80
+Central bank,coupon,Overseas investor,Bank,deposit,80
+roll,open,Treasury,Central bank,TGA,40
+roll,open,Bank,Central bank,reserves,400
+roll,open,Central bank,Treasury,bond,200
+roll,open,Central bank,Bank,advance,240
+roll,open,Bank,Firm,loan,140
+roll,open,Bank,Treasury,bond,60
+roll,open,Household,Treasury,bond,30
+roll,open,Foreign authority,Central bank,official balance,50
+roll,open,Foreign authority,Overseas investor,foreign credit,20
+roll,open,Overseas investor,Foreign authority,foreign currency,20
+roll,open,Household,Bank,deposit,80
+roll,open,Firm,Bank,deposit,80
+roll,open,Fund,Bank,deposit,80
+roll,open,Overseas investor,Bank,deposit,80
+roll,primary,Treasury,Central bank,TGA,70
+roll,primary,Bank,Central bank,reserves,370
+roll,primary,Central bank,Treasury,bond,200
+roll,primary,Central bank,Bank,advance,240
+roll,primary,Bank,Firm,loan,140
+roll,primary,Bank,Treasury,bond,60
+roll,primary,Household,Treasury,bond,30
+roll,primary,Foreign authority,Central bank,official balance,50
+roll,primary,Foreign authority,Overseas investor,foreign credit,20
+roll,primary,Overseas investor,Foreign authority,foreign currency,20
+roll,primary,Household,Bank,deposit,80
+roll,primary,Firm,Bank,deposit,80
+roll,primary,Fund,Bank,deposit,50
+roll,primary,Overseas investor,Bank,deposit,80
+roll,primary,Fund,Treasury,bond,30
+roll,redeem,Treasury,Central bank,TGA,40
+roll,redeem,Bank,Central bank,reserves,400
+roll,redeem,Central bank,Treasury,bond,200
+roll,redeem,Central bank,Bank,advance,240
+roll,redeem,Bank,Firm,loan,140
+roll,redeem,Bank,Treasury,bond,60
+roll,redeem,Household,Treasury,bond,0
+roll,redeem,Foreign authority,Central bank,official balance,50
+roll,redeem,Foreign authority,Overseas investor,foreign credit,20
+roll,redeem,Overseas investor,Foreign authority,foreign currency,20
+roll,redeem,Household,Bank,deposit,110
+roll,redeem,Firm,Bank,deposit,80
+roll,redeem,Fund,Bank,deposit,50
+roll,redeem,Overseas investor,Bank,deposit,80
+roll,redeem,Fund,Treasury,bond,30
+OMO,open,Treasury,Central bank,TGA,40
+OMO,open,Bank,Central bank,reserves,400
+OMO,open,Central bank,Treasury,bond,200
+OMO,open,Central bank,Bank,advance,240
+OMO,open,Bank,Firm,loan,140
+OMO,open,Bank,Treasury,bond,60
+OMO,open,Household,Treasury,bond,30
+OMO,open,Foreign authority,Central bank,official balance,50
+OMO,open,Foreign authority,Overseas investor,foreign credit,20
+OMO,open,Overseas investor,Foreign authority,foreign currency,20
+OMO,open,Household,Bank,deposit,80
+OMO,open,Firm,Bank,deposit,80
+OMO,open,Fund,Bank,deposit,80
+OMO,open,Overseas investor,Bank,deposit,80
+OMO,secondary,Treasury,Central bank,TGA,40
+OMO,secondary,Bank,Central bank,reserves,420
+OMO,secondary,Central bank,Treasury,bond,220
+OMO,secondary,Central bank,Bank,advance,240
+OMO,secondary,Bank,Firm,loan,140
+OMO,secondary,Bank,Treasury,bond,60
+OMO,secondary,Household,Treasury,bond,10
+OMO,secondary,Foreign authority,Central bank,official balance,50
+OMO,secondary,Foreign authority,Overseas investor,foreign credit,20
+OMO,secondary,Overseas investor,Foreign authority,foreign currency,20
+OMO,secondary,Household,Bank,deposit,100
+OMO,secondary,Firm,Bank,deposit,80
+OMO,secondary,Fund,Bank,deposit,80
+OMO,secondary,Overseas investor,Bank,deposit,80
+bank funding,open,Treasury,Central bank,TGA,40
+bank funding,open,Bank,Central bank,reserves,400
+bank funding,open,Central bank,Treasury,bond,200
+bank funding,open,Central bank,Bank,advance,240
+bank funding,open,Bank,Firm,loan,140
+bank funding,open,Bank,Treasury,bond,60
+bank funding,open,Household,Treasury,bond,30
+bank funding,open,Foreign authority,Central bank,official balance,50
+bank funding,open,Foreign authority,Overseas investor,foreign credit,20
+bank funding,open,Overseas investor,Foreign authority,foreign currency,20
+bank funding,open,Household,Bank,deposit,80
+bank funding,open,Firm,Bank,deposit,80
+bank funding,open,Fund,Bank,deposit,80
+bank funding,open,Overseas investor,Bank,deposit,80
+bank funding,loan,Treasury,Central bank,TGA,40
+bank funding,loan,Bank,Central bank,reserves,440
+bank funding,loan,Central bank,Treasury,bond,200
+bank funding,loan,Central bank,Bank,advance,280
+bank funding,loan,Bank,Firm,loan,140
+bank funding,loan,Bank,Treasury,bond,60
+bank funding,loan,Household,Treasury,bond,30
+bank funding,loan,Foreign authority,Central bank,official balance,50
+bank funding,loan,Foreign authority,Overseas investor,foreign credit,20
+bank funding,loan,Overseas investor,Foreign authority,foreign currency,20
+bank funding,loan,Household,Bank,deposit,80
+bank funding,loan,Firm,Bank,deposit,80
+bank funding,loan,Fund,Bank,deposit,80
+bank funding,loan,Overseas investor,Bank,deposit,80
+bank funding,deposit creation,Treasury,Central bank,TGA,40
+bank funding,deposit creation,Bank,Central bank,reserves,440
+bank funding,deposit creation,Central bank,Treasury,bond,200
+bank funding,deposit creation,Central bank,Bank,advance,280
+bank funding,deposit creation,Bank,Firm,loan,180
+bank funding,deposit creation,Bank,Treasury,bond,60
+bank funding,deposit creation,Household,Treasury,bond,30
+bank funding,deposit creation,Foreign authority,Central bank,official balance,50
+bank funding,deposit creation,Foreign authority,Overseas investor,foreign credit,20
+bank funding,deposit creation,Overseas investor,Foreign authority,foreign currency,20
+bank funding,deposit creation,Household,Bank,deposit,80
+bank funding,deposit creation,Firm,Bank,deposit,120
+bank funding,deposit creation,Fund,Bank,deposit,80
+bank funding,deposit creation,Overseas investor,Bank,deposit,80
+bank funding,primary,Treasury,Central bank,TGA,80
+bank funding,primary,Bank,Central bank,reserves,400
+bank funding,primary,Central bank,Treasury,bond,200
+bank funding,primary,Central bank,Bank,advance,280
+bank funding,primary,Bank,Firm,loan,180
+bank funding,primary,Bank,Treasury,bond,60
+bank funding,primary,Household,Treasury,bond,30
+bank funding,primary,Foreign authority,Central bank,official balance,50
+bank funding,primary,Foreign authority,Overseas investor,foreign credit,20
+bank funding,primary,Overseas investor,Foreign authority,foreign currency,20
+bank funding,primary,Household,Bank,deposit,80
+bank funding,primary,Firm,Bank,deposit,80
+bank funding,primary,Fund,Bank,deposit,80
+bank funding,primary,Overseas investor,Bank,deposit,80
+bank funding,primary,Firm,Treasury,bond,40
+money,open,Treasury,Central bank,TGA,40
+money,open,Bank,Central bank,reserves,400
+money,open,Central bank,Treasury,bond,200
+money,open,Central bank,Bank,advance,240
+money,open,Bank,Firm,loan,140
+money,open,Bank,Treasury,bond,60
+money,open,Household,Treasury,bond,30
+money,open,Foreign authority,Central bank,official balance,50
+money,open,Foreign authority,Overseas investor,foreign credit,20
+money,open,Overseas investor,Foreign authority,foreign currency,20
+money,open,Household,Bank,deposit,80
+money,open,Firm,Bank,deposit,80
+money,open,Fund,Bank,deposit,80
+money,open,Overseas investor,Bank,deposit,80
+money,advance,Treasury,Central bank,TGA,100
+money,advance,Bank,Central bank,reserves,400
+money,advance,Central bank,Treasury,bond,200
+money,advance,Central bank,Bank,advance,240
+money,advance,Bank,Firm,loan,140
+money,advance,Bank,Treasury,bond,60
+money,advance,Household,Treasury,bond,30
+money,advance,Foreign authority,Central bank,official balance,50
+money,advance,Foreign authority,Overseas investor,foreign credit,20
+money,advance,Overseas investor,Foreign authority,foreign currency,20
+money,advance,Household,Bank,deposit,80
+money,advance,Firm,Bank,deposit,80
+money,advance,Fund,Bank,deposit,80
+money,advance,Overseas investor,Bank,deposit,80
+money,advance,Central bank,Treasury,credit,60
+money,transfer,Treasury,Central bank,TGA,0
+money,transfer,Bank,Central bank,reserves,500
+money,transfer,Central bank,Treasury,bond,200
+money,transfer,Central bank,Bank,advance,240
+money,transfer,Bank,Firm,loan,140
+money,transfer,Bank,Treasury,bond,60
+money,transfer,Household,Treasury,bond,30
+money,transfer,Foreign authority,Central bank,official balance,50
+money,transfer,Foreign authority,Overseas investor,foreign credit,20
+money,transfer,Overseas investor,Foreign authority,foreign currency,20
+money,transfer,Household,Bank,deposit,180
+money,transfer,Firm,Bank,deposit,80
+money,transfer,Fund,Bank,deposit,80
+money,transfer,Overseas investor,Bank,deposit,80
+money,transfer,Central bank,Treasury,credit,60
+money,interest on reserves,Treasury,Central bank,TGA,0
+money,interest on reserves,Bank,Central bank,reserves,503
+money,interest on reserves,Central bank,Treasury,bond,200
+money,interest on reserves,Central bank,Bank,advance,240
+money,interest on reserves,Bank,Firm,loan,140
+money,interest on reserves,Bank,Treasury,bond,60
+money,interest on reserves,Household,Treasury,bond,30
+money,interest on reserves,Foreign authority,Central bank,official balance,50
+money,interest on reserves,Foreign authority,Overseas investor,foreign credit,20
+money,interest on reserves,Overseas investor,Foreign authority,foreign currency,20
+money,interest on reserves,Household,Bank,deposit,180
+money,interest on reserves,Firm,Bank,deposit,80
+money,interest on reserves,Fund,Bank,deposit,80
+money,interest on reserves,Overseas investor,Bank,deposit,80
+money,interest on reserves,Central bank,Treasury,credit,60
+earnings,open,Treasury,Central bank,TGA,40
+earnings,open,Bank,Central bank,reserves,400
+earnings,open,Central bank,Treasury,bond,200
+earnings,open,Central bank,Bank,advance,240
+earnings,open,Bank,Firm,loan,140
+earnings,open,Bank,Treasury,bond,60
+earnings,open,Household,Treasury,bond,30
+earnings,open,Foreign authority,Central bank,official balance,50
+earnings,open,Foreign authority,Overseas investor,foreign credit,20
+earnings,open,Overseas investor,Foreign authority,foreign currency,20
+earnings,open,Household,Bank,deposit,80
+earnings,open,Firm,Bank,deposit,80
+earnings,open,Fund,Bank,deposit,80
+earnings,open,Overseas investor,Bank,deposit,80
+earnings,internal coupon,Treasury,Central bank,TGA,35
+earnings,internal coupon,Bank,Central bank,reserves,400
+earnings,internal coupon,Central bank,Treasury,bond,200
+earnings,internal coupon,Central bank,Bank,advance,240
+earnings,internal coupon,Bank,Firm,loan,140
+earnings,internal coupon,Bank,Treasury,bond,60
+earnings,internal coupon,Household,Treasury,bond,30
+earnings,internal coupon,Foreign authority,Central bank,official balance,50
+earnings,internal coupon,Foreign authority,Overseas investor,foreign credit,20
+earnings,internal coupon,Overseas investor,Foreign authority,foreign currency,20
+earnings,internal coupon,Household,Bank,deposit,80
+earnings,internal coupon,Firm,Bank,deposit,80
+earnings,internal coupon,Fund,Bank,deposit,80
+earnings,internal coupon,Overseas investor,Bank,deposit,80
+earnings,remit,Treasury,Central bank,TGA,40
+earnings,remit,Bank,Central bank,reserves,400
+earnings,remit,Central bank,Treasury,bond,200
+earnings,remit,Central bank,Bank,advance,240
+earnings,remit,Bank,Firm,loan,140
+earnings,remit,Bank,Treasury,bond,60
+earnings,remit,Household,Treasury,bond,30
+earnings,remit,Foreign authority,Central bank,official balance,50
+earnings,remit,Foreign authority,Overseas investor,foreign credit,20
+earnings,remit,Overseas investor,Foreign authority,foreign currency,20
+earnings,remit,Household,Bank,deposit,80
+earnings,remit,Firm,Bank,deposit,80
+earnings,remit,Fund,Bank,deposit,80
+earnings,remit,Overseas investor,Bank,deposit,80

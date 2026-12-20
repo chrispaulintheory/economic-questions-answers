@@ -1,0 +1,248 @@
+{
+  "M2SL": {
+    "url": "https://fred.stlouisfed.org/data/M2SL.txt",
+    "sha256": "b95f8c66e6b265b91c77eae983deefbf3d820d0e1c987877d8b45983cd66b7b4",
+    "retrievedUTC": "2026-12-20",
+    "fields": [
+      "M2",
+      "M2SL",
+      "Board of Governors of the Federal Reserve System (US)",
+      "H.6 Money Stock Measures",
+      "Seasonally Adjusted",
+      "Monthly",
+      "Billions of Dollars",
+      "1959-01-01 to 2026-10-01",
+      "2026-11-24 12:02 PM CST"
+    ]
+  },
+  "CURRSL": {
+    "url": "https://fred.stlouisfed.org/data/CURRSL.txt",
+    "sha256": "311c9893817eacc9a5b444aa52db5e0ce83d01c32e06f975dd289d3bfe0432b1",
+    "retrievedUTC": "2026-12-20",
+    "fields": [
+      "Currency Component of M1",
+      "CURRSL",
+      "Board of Governors of the Federal Reserve System (US)",
+      "H.6 Money Stock Measures",
+      "Seasonally Adjusted",
+      "Monthly",
+      "Billions of Dollars",
+      "1959-01-01 to 2026-10-01",
+      "2026-11-24 12:01 PM CST"
+    ]
+  },
+  "BOGMBASE": {
+    "url": "https://fred.stlouisfed.org/data/BOGMBASE.txt",
+    "sha256": "5f5388098656475c807f3b10c5bf13e89c1cd7f27573881e353b2070fc9f4b35",
+    "retrievedUTC": "2026-12-20",
+    "fields": [
+      "Monetary Base: Total",
+      "BOGMBASE",
+      "Board of Governors of the Federal Reserve System (US)",
+      "H.6 Money Stock Measures",
+      "Not Seasonally Adjusted",
+      "Monthly",
+      "Billions of Dollars",
+      "1959-01-01 to 2026-10-01",
+      "2026-11-24 12:01 PM CST"
+    ]
+  },
+  "BOGMBBM": {
+    "url": "https://fred.stlouisfed.org/data/BOGMBBM.txt",
+    "sha256": "839c0e35e9eab2f852bb5744f8d76313e2ba46e7447f0bcab7db93296c1484e8",
+    "retrievedUTC": "2026-12-20",
+    "fields": [
+      "Monetary Base: Reserve Balances",
+      "BOGMBBM",
+      "Board of Governors of the Federal Reserve System (US)",
+      "H.6 Money Stock Measures",
+      "Not Seasonally Adjusted",
+      "Monthly",
+      "Billions of Dollars",
+      "1959-01-01 to 2026-10-01",
+      "2026-11-24 12:01 PM CST"
+    ]
+  },
+  "DEMDEPSL": {
+    "url": "https://fred.stlouisfed.org/data/DEMDEPSL.txt",
+    "sha256": "03d2755e91c777613556303ccc9fbbdcb777f42567d17916584d86d40af61923",
+    "retrievedUTC": "2026-12-20",
+    "fields": [
+      "Demand Deposits",
+      "DEMDEPSL",
+      "Board of Governors of the Federal Reserve System (US)",
+      "H.6 Money Stock Measures",
+      "Seasonally Adjusted",
+      "Monthly",
+      "Billions of Dollars",
+      "1959-01-01 to 2026-10-01",
+      "2026-11-24 12:01 PM CST"
+    ]
+  },
+  "CPIAUCSL": {
+    "url": "https://fred.stlouisfed.org/data/CPIAUCSL.txt",
+    "sha256": "470e7638ea2c4468a7266e6f055b6865864797f3024483056e96390de19288d8",
+    "retrievedUTC": "2026-12-20",
+    "fields": [
+      "Consumer Price Index for All Urban Consumers: All Items in U.S. City Average",
+      "CPIAUCSL",
+      "U.S. Bureau of Labor Statistics",
+      "Consumer Price Index",
+      "Seasonally Adjusted",
+      "Monthly",
+      "Index 1982-1984=100",
+      "1947-01-01 to 2026-11-01",
+      "2026-12-10 8:03 AM CST"
+    ]
+  },
+  "CPIENGSL": {
+    "url": "https://fred.stlouisfed.org/data/CPIENGSL.txt",
+    "sha256": "9a51e93991c95d68f6918d46083ab229e8c181ed9ac44ef0dc74d9c03033603f",
+    "retrievedUTC": "2026-12-20",
+    "fields": [
+      "Consumer Price Index for All Urban Consumers: Energy in U.S. City Average",
+      "CPIENGSL",
+      "U.S. Bureau of Labor Statistics",
+      "Consumer Price Index",
+      "Seasonally Adjusted",
+      "Monthly",
+      "Index 1982-1984=100",
+      "1957-01-01 to 2026-11-01",
+      "2026-12-10 8:03 AM CST"
+    ]
+  },
+  "PCEPI": {
+    "url": "https://fred.stlouisfed.org/data/PCEPI.txt",
+    "sha256": "bdd4e1751ea93e62448b322d60fa41a547f5547be46f3977975cc4debffdf132",
+    "retrievedUTC": "2026-12-20",
+    "fields": [
+      "Personal Consumption Expenditures: Chain-type Price Index",
+      "PCEPI",
+      "U.S. Bureau of Economic Analysis",
+      "Personal Income and Outlays",
+      "Seasonally Adjusted",
+      "Monthly",
+      "Index 2017=100",
+      "1959-01-01 to 2026-10-01",
+      "2026-11-25 7:42 AM CST"
+    ]
+  },
+  "GDP": {
+    "url": "https://fred.stlouisfed.org/data/GDP.txt",
+    "sha256": "33550d02da6717cfeb94f119c396c385fbd554cf375544578b3d15d384e978ba",
+    "retrievedUTC": "2026-12-20",
+    "fields": [
+      "Gross Domestic Product",
+      "GDP",
+      "U.S. Bureau of Economic Analysis",
+      "Gross Domestic Product",
+      "Seasonally Adjusted Annual Rate",
+      "Quarterly",
+      "Billions of Dollars",
+      "1947-01-01 to 2026-07-01",
+      "2026-11-25 7:57 AM CST"
+    ]
+  },
+  "GDPC1": {
+    "url": "https://fred.stlouisfed.org/data/GDPC1.txt",
+    "sha256": "8afa4e55cd657d567f0eadca66ab9f9102846db2cc9f58c9b59abf17274b6c14",
+    "retrievedUTC": "2026-12-20",
+    "fields": [
+      "Real Gross Domestic Product",
+      "GDPC1",
+      "U.S. Bureau of Economic Analysis",
+      "Gross Domestic Product",
+      "Seasonally Adjusted Annual Rate",
+      "Quarterly",
+      "Billions of Chained 2017 Dollars",
+      "1947-01-01 to 2026-07-01",
+      "2026-11-25 7:57 AM CST"
+    ]
+  },
+  "GDPDEF": {
+    "url": "https://fred.stlouisfed.org/data/GDPDEF.txt",
+    "sha256": "f688c9c84b4447938db0b9ca49dce31fba7187167ca419486ce0dce2e6998baf",
+    "retrievedUTC": "2026-12-20",
+    "fields": [
+      "Gross Domestic Product: Implicit Price Deflator",
+      "GDPDEF",
+      "U.S. Bureau of Economic Analysis",
+      "Gross Domestic Product",
+      "Seasonally Adjusted",
+      "Quarterly",
+      "Index 2017=100",
+      "1947-01-01 to 2026-07-01",
+      "2026-11-25 7:57 AM CST"
+    ]
+  },
+  "TCU": {
+    "url": "https://fred.stlouisfed.org/data/TCU.txt",
+    "sha256": "ecbe8687c5fe5fff81a8c1c070a4cf3579ba983975fb4d6b4cfd30744924bc1d",
+    "retrievedUTC": "2026-12-20",
+    "fields": [
+      "Capacity Utilization: Total Index",
+      "TCU",
+      "Board of Governors of the Federal Reserve System (US)",
+      "G.17 Industrial Production and Capacity Utilization",
+      "Seasonally Adjusted",
+      "Monthly",
+      "Percent",
+      "1967-01-01 to 2026-11-01",
+      "2026-12-16 8:20 AM CST"
+    ]
+  },
+  "MTSDS133FMS": {
+    "url": "https://fred.stlouisfed.org/data/MTSDS133FMS.txt",
+    "sha256": "591512117f10d46f8d258388f7530dbd7e41fde89966d1ffa9c58746c4c0d3e2",
+    "retrievedUTC": "2026-12-20",
+    "fields": [
+      "Federal Surplus or Deficit [-]",
+      "MTSDS133FMS",
+      "U.S. Department of the Treasury. Fiscal Service",
+      "Monthly Treasury Statement",
+      "Not Seasonally Adjusted",
+      "Monthly",
+      "Millions of Dollars",
+      "1980-10-01 to 2026-11-01",
+      "2026-12-10 2:04 PM CST"
+    ]
+  },
+  "country": {
+    "url": "https://api.worldbank.org/v2/country?format=json&per_page=400",
+    "sha256": "c9acf3932785191a649cbc04c3056af4cf64a236e5c3b49d49be25ddb0440bce",
+    "retrievedUTC": "2026-12-20"
+  },
+  "m2": {
+    "url": "https://api.worldbank.org/v2/country/all/indicator/FM.LBL.BMNY.ZG?format=json&per_page=20000",
+    "sha256": "d0da959000bb03753908b8ce865dc094736fd3252f4ee49c0f6e7257cd2b16f3",
+    "retrievedUTC": "2026-12-20",
+    "page": 1,
+    "pages": 1,
+    "per_page": 20000,
+    "total": 17556,
+    "sourceid": "2",
+    "lastupdated": "2026-12-16"
+  },
+  "p": {
+    "url": "https://api.worldbank.org/v2/country/all/indicator/FP.CPI.TOTL.ZG?format=json&per_page=25000",
+    "sha256": "9f594ded85df2a15a5cea437f6d76904f64395146ad7537b6854b4dbbbbd3e36",
+    "retrievedUTC": "2026-12-20",
+    "page": 1,
+    "pages": 1,
+    "per_page": 25000,
+    "total": 17556,
+    "sourceid": "2",
+    "lastupdated": "2026-12-16"
+  },
+  "y": {
+    "url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.MKTP.KD.ZG?format=json&per_page=25000",
+    "sha256": "a1fadeeaee6c32a5a8b25d082c256a5f526b71df97ee3f3a77834e5d5632fe58",
+    "retrievedUTC": "2026-12-20",
+    "page": 1,
+    "pages": 1,
+    "per_page": 25000,
+    "total": 17556,
+    "sourceid": "2",
+    "lastupdated": "2026-12-16"
+  }
+}

@@ -1,0 +1,7 @@
+# Institutional evidence and scope
+
+[Comparison matrix](../case-studies/comparative-country-analysis.md) collects primary law and contemporaneous cases. [Reversal tests](../forecast/restrictions-comparison.md) show which rules actually bind. [Payment entries](monetary-operations-audit.md) describe the route. Treat the TGA, commercial deposits, reserve liabilities, bills and foreign claims separately. A national currency, a unit of tax collection and power over the marginal settlement asset are distinct.
+
+For a government that uses foreign money, taxes and export receipts help only insofar as they supply that money. Resident exporters need not surrender FX. FX debt and conversion calls share reserves. With required deliveries U, pledged reserves R, accessible external loan L, captured export receipts X and FX offered Q(e), the total condition at a given exchange price e>0 is U≤R+L+X+min(Q(e),spendable local money/e), allowing divisible purchases and ignoring fees. A floating issuer can remove the local cash bound but cannot create Q. A peg fixes e and may raise U through conversion requests. Default, devaluation and import compression are different margins. See the [additional controls](empirical-audit.md).
+
+Uncertainty remains about emergency authority, precise encumbrances and intraday receipt sequencing. No all-instrument ruling on the US or on exchanges under different governing laws. Treat a change to a US domestic statute, a treaty revision and access to an outside creditor as different interventions.

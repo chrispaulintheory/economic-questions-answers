@@ -1,0 +1,2 @@
+# Finite means
+A dated income stream plus opening balances, transfers and **jointly** attainable net borrowing must cover every prior bill as well as today's. With initial 20 and continuing annual deficit 4, lifetime support 8 moves the first cash miss from 6 to 8. Adding transfers of 4 each year would prevent it. [Calculation](../../verification/python/controls.py) and [conditions](../../audits/household-government-analogy.md).

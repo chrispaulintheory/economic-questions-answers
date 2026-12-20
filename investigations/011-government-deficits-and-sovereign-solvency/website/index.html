@@ -1,0 +1,31 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Before the second term · Inquiry 011</title><link href="styles.css" rel="stylesheet"></head><body>
+<header><div class="wrap"><div class="eyebrow">Economic Questions and Answers <b> / </b> 011</div>
+<h1>Could the US hit a Greece-like wall?</h1>
+<p>Imagine it’s December 19, 2011. Mitt Romney sees a “very high risk” if Barack Obama wins again. What would have to happen before January 20, 2017?</p>
+<nav><a href="#test">Run the forecast</a><a href="#lab">Test an assumption</a><a href="#judge">Record a verdict</a></nav></div></header>
+<main class="wrap">
+<section id="test"><div class="eyebrow">01 &nbsp; / &nbsp; Information available then</div>
+<h2>Pick the event before you look ahead</h2>
+<p>Greece needed conditional loans. Italy still sold bonds at painful rates. A yield is the return implied by the price you pay. If the price of an existing bond falls, its yield rises. Its promised coupon stays put.</p>
+<div class="facts"><p><b>1.82%</b>US ten-year par yield<br>December 19</p><p><b>7.56%</b>Italian ten-year auction<br>November 29</p><p><b>$6.40tn</b>November US book due<br>in the wider window</p></div>
+<p><a href="../forecast/original-claim-and-criteria.md">Event definitions</a> · <a href="../forecast/evidence-available-in-2011.md">Source ledger</a> · <a href="https://www.cbo.gov/sites/default/files/cbofiles/attachments/BudgetTables.pdf">CBO projections</a></p>
+<div class="split"><aside><h3>Economic test</h3><p>Cooperating dollar issuer. No borrowing ceiling. All sliders are hypotheses.</p><div id="settings"></div><button id="restore">Reset forecast</button></aside>
+<article><div class="eyebrow">Simulated monthly paths</div><h2 id="metric"></h2>
+<div id="plot"></div><div class="key"><b>Selected path</b> · <span>Same policy, scheduled taxes</span> · <i>Screen</i></div>
+<div id="readout" aria-live="polite"></div><div id="timeline" class="table"></div>
+<p id="explain"></p></article></div>
+<details><summary>Where the numbers come from</summary><p>The August law-based outlook projected $278bn deficit in fiscal 2016. Extending specified tax provisions and indexing the alternative minimum tax adds $414bn that year before debt service. Try zero for full absorption, 5.3 for a historical forward estimate translated to this model, then 40 for a stress case. These are basis points per unexpected percentage point of outside bonds relative to GDP. One basis point equals 0.01 percentage point. No setting has an assigned probability.</p><p>Contracts mature on a scaled Treasury schedule. The model prices last month’s extra debt, updates credit losses, growth, tax receipts and interest, and retires principal. Under the cap the public buyer steps in above 4%. Under money finance the bank creates reserves, the settlement balances used by banks. A higher flight setting means holders try harder to exchange them for other assets. The defense raises reserve interest in response to expected inflation. These deliberately simple rules can produce extreme values beyond their useful range.</p><a href="../forecast/economic-baseline-and-stress-tests.md">Equations and constraints</a> · <a href="../verification/python/paths.py">Python model</a> · <a href="forecast.js">Browser code</a></details>
+</section>
+<section id="lab"><div class="eyebrow">02 &nbsp; / &nbsp; Counterexamples and rules</div><h2>Change one premise</h2>
+<label>Experiment<select id="lesson"></select></label>
+<div class="split"><aside><div id="controls"></div><button id="again">Reset example</button></aside><article><h3 id="question"></h3><div id="result" aria-live="polite"></div><p id="reason"></p><p><a href="../models/guide.md">Models and checks</a> · <a href="../verification/lean/Forecast.lean">Lean proofs</a> · <a href="experiments.js">Code</a></p></article></div>
+<details><summary>Which historical rules matter?</summary><p>US Treasury had to operate through an account. The Fed could buy on the open market. The Greek and Italian treasuries shared a common central bank and could not individually require new euros. Try F and L, then isolate the legal switch in G. Neither a bank loan nor a secondary bond purchase automatically credits Treasury.</p>
+<a href="https://www.federalreserve.gov/aboutthefed/section14.htm">Federal Reserve Act</a> · <a href="https://eur-lex.europa.eu/eli/treaty/tfeu_2008/art_123/oj/eng">Treaty article 123</a> · <a href="../forecast/restrictions-comparison.md">Controlled comparisons</a></details></section>
+<section id="judge"><div class="eyebrow">03 &nbsp; / &nbsp; Before the reveal</div><h2>Would you defend “very high”?</h2><label>Write down your judgment and the link you trust least. The record stays on this page.<textarea id="opinion" rows="3"></textarea></label>
+<button id="reveal">Record and reveal the outcome</button><p id="note"></p>
+<article id="later" hidden><h3>The forecast condition was met</h3><p>Obama won. Across 1,000 second-term observations the US ten-year par yield ranged from 1.37% to 3.04%. Monthly ten-year sales continued. No comparable external rescue, distressed exchange or sovereign banking spiral was identified. Debt held by the public exceeded the August FY2016 projection by roughly $1.33tn while net interest came in about $167bn below projection.</p>
+<p>Our initial assessment found too little evidence for very high risk. One history cannot settle the probability. Investors, policy and economic activity changed together. Which of those changes would you need to isolate?</p>
+<a href="../forecast/ex-ante-verdict.md">Initial judgment</a> · <a href="../case-studies/historical-forecast-evaluation.md">Outcomes and sources</a> · <a href="../knowledge-register.md">Findings</a> · <a href="../unresolved-questions.md">Open questions</a></article>
+</section></main><footer class="wrap">011 / Sovereign solvency &nbsp; · &nbsp; <a href="../README.md">Research files</a></footer>
+<script src="inputs.js"></script><script src="forecast.js"></script><script src="experiments.js"></script></body></html>

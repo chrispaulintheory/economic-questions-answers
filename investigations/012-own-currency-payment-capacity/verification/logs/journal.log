@@ -1,0 +1,4 @@
+'Journal.allEntries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Journal.consolidated' depends on axioms: [propext, Quot.sound]
+'Journal.noCommonLimit' does not depend on any axioms
+'Journal.rollover' depends on axioms: [propext, Classical.choice, Quot.sound]

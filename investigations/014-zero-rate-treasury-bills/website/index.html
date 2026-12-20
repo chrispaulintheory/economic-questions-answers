@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>When the bill comes due · 014</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f8f7f2;color:#182f34;font:17px/1.55 system-ui,sans-serif}
+main{max-width:1024px;margin:auto;padding:3rem 5%}header{border-top:4px solid #175d53;padding-top:1rem}
+h1,h2{font:normal clamp(2.1rem,5vw,3.6rem)/1.08 Georgia,serif;letter-spacing:-.025em;margin:.5em 0 .35em}
+h2{font-size:1.7rem}p{max-width:73ch;margin:.7rem 0 1.2rem}.mark{color:#175d53;font-size:.79rem;font-weight:bold;letter-spacing:.13em;text-transform:uppercase}
+nav,.inputs{display:flex;flex-wrap:wrap;gap:.6rem}button,input{font:inherit;color:inherit;background:white;border:1px solid #748784;padding:.46em .75em;border-radius:5px}
+button{cursor:pointer;font-size:.92rem}button:hover{background:#e0eee4}input[type=number]{display:block;width:100%;margin-top:.35em}
+label{flex:1 0 160px;font-size:.9rem;font-weight:600}.inputs{margin:1.3em 0 .7em}
+input[type=checkbox]{width:1.2rem;height:1.2rem;accent-color:#175d53;vertical-align:middle}
+section{border-left:5px solid #175d53;background:#e3efe9;padding:.9em 1.2em;margin:1.5rem 0}
+section.stop{border-color:#a9461d;background:#faecdf}section h2{margin:.2em 0}section p{margin:0}
+.scroll{overflow:auto;max-height:23rem;border:1px solid #c7d2cd;background:#fff}table{border-collapse:collapse;width:100%;font-size:.92rem;text-align:right;font-variant-numeric:tabular-nums}
+td,th{padding:.55em .8em;border-bottom:1px solid #dce4df}thead th{position:sticky;top:0;background:#173f40;color:white;vertical-align:bottom}
+tr.due{background:#e3efe9}a{color:#175d53;text-decoration-thickness:1.5px}footer{margin:2em 0;font-size:.92rem}
+:focus-visible{outline:3px solid #0766b4;outline-offset:2px}small{display:block;margin-bottom:.6em}
+@media(max-width:520px){main{padding:1.25rem 4%}label{flex-basis:135px}td,th{padding:.5em}button{flex:auto}}
+</style>
+<main>
+<header><div class="mark">014 &nbsp; / &nbsp; Dollar payments</div>
+<h1>When the bill comes due</h1>
+<p>Treasury pays $100 today by selling a 13-week bill for $100. Interest is zero. In week 13 it still owes $100. Who supplies the cash if buyers walk away?</p></header>
+<nav aria-label="Load an example">
+<button id="reset">No rollover</button><button id="renew">Renew in full</button>
+<button id="switch">Replace bills with reserves</button><button id="direct">No bills from day one</button>
+</nav>
+<form id="settings">
+<div class="inputs">
+<label>Week 0 extra ($)<input type="number" id="initial" value="100" min="0" max="10000" required></label>
+<label>Every week ($)<input type="number" id="weekly" value="0" min="0" max="10000" required></label>
+<label>Limit starts in week<input type="number" id="start" value="13" min="0" max="40" required></label>
+<label>Weekly buying limit ($)<input type="number" id="limit" value="0" min="0" max="50000" required></label>
+</div>
+<label><input type="checkbox" id="credit"> Allow the Fed to cover Treasury’s shortfall directly (hypothetical)</label>
+</form>
+<section aria-live="polite" id="result"><h2 id="headline"></h2><p id="detail"></p></section>
+<h2>Follow the dollars</h2>
+<small>Each row is a completed week in dollars. Shading marks a maturity. Scroll to see more.</small>
+<div class="scroll" tabindex="0" role="region" aria-label="Weekly dollar ledger">
+<table aria-label="Settlement history in dollars"><thead><tr><th>Week</th><th>New payments</th><th>Bills due</th><th>Bills sold</th><th>Fed draw</th><th>Bills left</th><th>Total Fed credit</th></tr></thead>
+<tbody id="entries"></tbody></table></div>
+<p>Try a buying limit of $99 starting in week 13. Then enable direct credit. Each dollar of shortfall becomes a dollar of Treasury debt to the Fed, with a matching bank reserve balance. With no new bills from day one, there is no bill to redeem.</p>
+<details><summary>Rules and limits of this example</summary>
+<p>This illustrative model runs 40 weeks, numbered 0 to 39. The Fed’s overnight lending rate and interest on reserves stay at zero. Every new bill sells at face value. Treasury starts with zero cash and has no receipts. Until the limit begins, buyers accept the full amount offered. Set the start to 40 to leave buying unrestricted throughout.</p>
+<p>Each week Treasury offers exactly that week’s new payments plus bills due. Buyers can borrow settlement balances at zero. Direct credit, if allowed, covers any remainder without interest or a repayment deadline. If funding falls short, the calculation stops before that week settles. There is no partial payment or early sale to build a buffer. Other strategies may work.</p>
+<p>The example assumes authority, timely settlement, and willing buyers up to the selected limit. It says nothing about the likelihood of these assumptions, changes in prices, or legal permission for a Treasury overdraft.</p>
+</details>
+<footer><a href="../investigation.md">Read the investigation</a> · <a href="../verification/lean/Bills.lean">Lean proofs</a> · <a href="../sources.md">US rules and auction records</a></footer>
+</main>
+<script src="model.js"></script>
+<script>
+const el = id => document.getElementById(id);
+const keys = ["initial","weekly","start","limit"];
+function display() {
+  const valid = el("settings").checkValidity();
+  const params = Object.fromEntries(keys.map(k => [k,el(k).valueAsNumber]));
+  const {rows,stop} = valid ? simulate({...params,credit:el("credit").checked}) : {rows:[],stop:null};
+  const last = rows.at(-1);
+  el("result").classList.toggle("stop", !!stop || !valid);
+  el("headline").textContent = !valid ? "Check the amounts" : stop ? "Week "+stop.week+" falls $"+stop.gap+" short" : "All 40 weeks are funded";
+  el("detail").textContent = !valid ? "Use whole dollars within the field limits and a starting week from 0 to 40." :
+    stop ? "Treasury needs $"+stop.gross+" ($"+stop.transfer+" in new payments and $"+stop.mature+" in redemptions). Buyers offer $"+stop.issue+". Settlement stops here." :
+    "Recipients received $"+last.paid+". Treasury still owes $"+last.stock+" in bills and $"+last.advances+" to the Fed. Bills outstanding at the end mature after this display.";
+  el("entries").innerHTML = rows.map(r => '<tr class="'+(r.mature?'due':'')+'">'+["week","transfer","mature","issue","draw","stock","advances"].map(k => '<td>'+r[k]+'</td>').join('')+'</tr>').join('');
+  document.querySelector(".scroll").scrollTop=0;
+}
+el("settings").oninput=display;
+el("settings").onsubmit=e=>e.preventDefault();
+for(const [id,start,credit] of [["reset",13,false],["renew",40,false],["switch",13,true],["direct",0,true]]){
+  el(id).onclick=()=>{el("settings").reset();el("start").value=start;el("credit").checked=credit;display()};
+}
+display();
+</script>
+</html>

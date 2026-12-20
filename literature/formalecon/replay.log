@@ -1,0 +1,13 @@
+Lean (version 4.31.0, x86_64-apple-darwin24.6.0, commit 68218e876d2a38b1985b8590fff244a83c321783, Release)
+0747db1a64949b3b1d744fa76eb46898fca7d518 book/lean/Rubinstein/Lecture01/Preferences.lean lines 27-297
+Rubinstein.Lecture01.Preferences.strict_trans_indiff.{u} {X : Type u} (p : Preferences X) (x y z : X) (hxy : x ≠ y)
+  (hyz : y ≠ z) (hxz : x ≠ z) (hpref : p.f x y = PrefValue.prefers x) (hindiff : p.f y z = PrefValue.indiff) :
+  p.f x z = PrefValue.prefers x
+'Rubinstein.Lecture01.Preferences.strict_trans_indiff' depends on axioms: [propext]
+Rubinstein.Lecture01.Preferences.indiff_trans_strict.{u} {X : Type u} (p : Preferences X) (x y z : X) (hxy : x ≠ y)
+  (hyz : y ≠ z) (hxz : x ≠ z) (hindiff : p.f x y = PrefValue.indiff) (hpref : p.f y z = PrefValue.prefers y) :
+  p.f x z = PrefValue.prefers x
+'Rubinstein.Lecture01.Preferences.indiff_trans_strict' depends on axioms: [propext]
+Three alternatives, admissible tables: 13
+Ordered triples satisfying each antecedent across tables: [6, 6]
+Counterexamples among those triples: 0

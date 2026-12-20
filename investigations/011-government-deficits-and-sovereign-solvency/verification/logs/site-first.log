@@ -1,0 +1,21 @@
+10248 monthly cross-checks with Python and contract ledger
+node:assert:400
+    throw err;
+    ^
+
+AssertionError [ERR_ASSERTION]: A · Household and issuer <div class="table"><table><thead><tr><th>Entity</th><th>Cash + income</th><th>Borrow</th><th>Issue</th><th>Due</th><th>End cash</th><th>Unpaid</th></tr></thead><tbody><tr><td>User</td><td>40</td><td>20</td><td>0</td><td>90</td><td>0</td><td>30</td></tr><tr><td>Issuer</td><td>40</td><td>20</td><td>30</td><td>90</td><td>0</td><td>0</td></tr></tbody></table></div>
+    at /Users/chris/economic-questions-answers/investigations/011-government-deficits-and-sovereign-solvency/verification/tests/site.cjs:20:2
+    at Array.forEach (<anonymous>)
+    at Object.<anonymous> (/Users/chris/economic-questions-answers/investigations/011-government-deficits-and-sovereign-solvency/verification/tests/site.cjs:18:13)
+    at Module._compile (node:internal/modules/cjs/loader:1101:14)
+    at Object.Module._extensions..js (node:internal/modules/cjs/loader:1153:10)
+    at Module.load (node:internal/modules/cjs/loader:981:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:822:12)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:81:12)
+    at node:internal/main/run_main_module:17:47 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '=='
+}

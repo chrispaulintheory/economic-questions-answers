@@ -1,0 +1,115 @@
+Capacity.lean:47:68: error: unexpected identifier; expected '}'
+Capacity.lean:65:88: error: unsolved goals
+r : Rules
+b p : Nat
+a : access r
+first :
+  Step r p (initial b)
+    { cash := (initial b).cash + (p - b), reserves := (initial b).reserves, privateLoan := (initial b).privateLoan,
+      advance := p - b, deposit := (initial b).deposit, openClaim := (initial b).openClaim }
+⊢ 0 = p
+Capacity.lean:65:83: error: Application type mismatch: The argument
+  rfl
+has type
+  ?m.41 = ?m.41
+but is expected to have type
+  {
+        cash :=
+          { cash := (initial b).cash + (p - b), reserves := (initial b).reserves,
+                privateLoan := (initial b).privateLoan, advance := p - b, deposit := (initial b).deposit,
+                openClaim := (initial b).openClaim }.cash -
+            p,
+        reserves :=
+          { cash := (initial b).cash + (p - b), reserves := (initial b).reserves,
+                privateLoan := (initial b).privateLoan, advance := p - b, deposit := (initial b).deposit,
+                openClaim := (initial b).openClaim }.reserves +
+            p,
+        privateLoan :=
+          { cash := (initial b).cash + (p - b), reserves := (initial b).reserves,
+              privateLoan := (initial b).privateLoan, advance := p - b, deposit := (initial b).deposit,
+              openClaim := (initial b).openClaim }.privateLoan,
+        advance :=
+          { cash := (initial b).cash + (p - b), reserves := (initial b).reserves,
+              privateLoan := (initial b).privateLoan, advance := p - b, deposit := (initial b).deposit,
+              openClaim := (initial b).openClaim }.advance,
+        deposit :=
+          { cash := (initial b).cash + (p - b), reserves := (initial b).reserves,
+              privateLoan := (initial b).privateLoan, advance := p - b, deposit := (initial b).deposit,
+              openClaim := (initial b).openClaim }.deposit,
+        openClaim :=
+          { cash := (initial b).cash + (p - b), reserves := (initial b).reserves,
+              privateLoan := (initial b).privateLoan, advance := p - b, deposit := (initial b).deposit,
+              openClaim := (initial b).openClaim }.openClaim }.openClaim =
+    false
+in the application
+  And.intro rfl
+Capacity.lean:74:4: error: Too many variable names provided at alternative `draw`: 5 provided, but 4 expected
+Capacity.lean:74:34: error: Application type mismatch: The argument
+  a
+has type
+  s✝.advance = 0
+but is expected to have type
+  access r
+in the application
+  ha a
+Capacity.lean:75:4: error: Too many variable names provided at alternative `settle`: 3 provided, but 2 expected
+Capacity.lean:88:53: error: unsolved goals
+r : Rules
+b p : Nat
+h : p ≤ b
+⊢ 0 = p
+Capacity.lean:88:48: error: Application type mismatch: The argument
+  rfl
+has type
+  ?m.93 = ?m.93
+but is expected to have type
+  { cash := (initial b).cash - p, reserves := (initial b).reserves + p, privateLoan := (initial b).privateLoan,
+        advance := (initial b).advance, deposit := (initial b).deposit, openClaim := (initial b).openClaim }.openClaim =
+    false
+in the application
+  And.intro rfl
+Capacity.lean:100:70: error: failed to synthesize
+  Decidable (access fast)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+Capacity.lean:128:4: error: Too many variable names provided at alternative `draw`: 5 provided, but 4 expected
+Capacity.lean:129:4: error: Too many variable names provided at alternative `settle`: 3 provided, but 2 expected
+Capacity.lean:129:52: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  f ≥ 0
+  e ≥ 0
+  e ≥ 1
+  e + f ≥ 0
+  d ≥ 0
+  d - e ≤ 0
+  c ≥ 0
+  c + d - e ≥ 0
+  a ≥ 0
+  a + d - 2*e - f ≤ 0
+where
+ a := ↑s✝.advance
+ c := ↑s✝.reserves
+ d := ↑(if s✝.openClaim = true then p else 0)
+ e := ↑p
+ f := ↑(s✝.cash - p)
+Capacity.lean:129:34: error: This simp argument is unused:
+  pending
+
+Hint: Omit it from the simp argument list.
+  simp [̵p̵e̵n̵d̵i̵n̵g̵]̵ ̵at ih ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Capacity.cutoff' depends on axioms: [propext, Quot.sound]
+'Capacity.leastFunds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Capacity.edges' depends on axioms: [propext, Quot.sound]
+'Capacity.issues' does not depend on any axioms
+'Capacity.route' depends on axioms: [sorryAx]
+'Capacity.noAccess' depends on axioms: [propext, sorryAx, Quot.sound]
+'Capacity.institutional' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Capacity.blocked' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Capacity.timing' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Capacity.lostDecision' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Capacity.books' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Capacity.posting' depends on axioms: [propext, Quot.sound]
+'Capacity.competing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Capacity.foresight' does not depend on any axioms

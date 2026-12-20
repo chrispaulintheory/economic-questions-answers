@@ -1,0 +1,3 @@
+auction,cusip,issue,maturity,high_discount_percent,price_per_100,accepted_face_usd,source
+2015-10-13,912796GX1,2015-10-15,2016-01-14,0.000,100.000000,20000513500,https://www.treasurydirect.gov/instit/annceresult/press/preanre/2015/R_20151013_1.pdf
+2015-10-19,912796GY9,2015-10-22,2016-01-21,0.015,99.996208,26000105100,https://www.treasurydirect.gov/instit/annceresult/press/preanre/2015/R_20151019_2.pdf

@@ -1,0 +1,316 @@
+case,time,event,unit,debit,credit,opening A/L/W,closing assets,closing liabilities,closing A/L/W,change W
+tax,09:00,Recognized balances,books T,,,100/100/0,"{""cash"": 20, ""tax"": 80, ""transit"": 0}","{""invoice"": 100, ""advance"": 0, ""bank bond"": 0, ""saver bond"": 0}",100/100/0,0
+tax,09:00,Recognized balances,books C,,,220/220/0,"{""bullion"": 220, ""advance"": 0}","{""cash"": 20, ""reserves"": 200}",220/220/0,0
+tax,09:00,Recognized balances,books B,,,200/200/0,"{""reserves"": 200, ""bank bond"": 0}","{""deposit"": 200, ""transit"": 0, ""supplier deposit"": 0}",200/200/0,0
+tax,09:00,Recognized balances,books S,,,100/0/100,"{""invoice"": 100, ""supplier deposit"": 0}",{},100/0/100,0
+tax,09:00,Recognized balances,books H,,,200/80/120,"{""deposit"": 200, ""saver bond"": 0}","{""tax"": 80}",200/80/120,0
+tax,11:30,Funding final,books T,cash 80,tax 80,100/100/0,"{""cash"": 100, ""tax"": 0, ""transit"": 0}","{""invoice"": 100, ""advance"": 0, ""bank bond"": 0, ""saver bond"": 0}",100/100/0,0
+tax,11:30,Funding final,books C,reserves 80,cash 80,220/220/0,"{""bullion"": 220, ""advance"": 0}","{""cash"": 100, ""reserves"": 120}",220/220/0,0
+tax,11:30,Funding final,books B,deposit 80,reserves 80,200/200/0,"{""reserves"": 120, ""bank bond"": 0}","{""deposit"": 120, ""transit"": 0, ""supplier deposit"": 0}",120/120/0,0
+tax,11:30,Funding final,books S,,,100/0/100,"{""invoice"": 100, ""supplier deposit"": 0}",{},100/0/100,0
+tax,11:30,Funding final,books H,tax 80,deposit 80,200/80/120,"{""deposit"": 120, ""saver bond"": 0}","{""tax"": 0}",120/0/120,0
+tax,11:58,"Reserves transferred, bank holds funds for Treasury",books T,transit 100,cash 100,100/100/0,"{""cash"": 0, ""tax"": 0, ""transit"": 100}","{""invoice"": 100, ""advance"": 0, ""bank bond"": 0, ""saver bond"": 0}",100/100/0,0
+tax,11:58,"Reserves transferred, bank holds funds for Treasury",books C,cash 100,reserves 100,220/220/0,"{""bullion"": 220, ""advance"": 0}","{""cash"": 0, ""reserves"": 220}",220/220/0,0
+tax,11:58,"Reserves transferred, bank holds funds for Treasury",books B,reserves 100,transit 100,120/120/0,"{""reserves"": 220, ""bank bond"": 0}","{""deposit"": 120, ""transit"": 100, ""supplier deposit"": 0}",220/220/0,0
+tax,11:58,"Reserves transferred, bank holds funds for Treasury",books S,,,100/0/100,"{""invoice"": 100, ""supplier deposit"": 0}",{},100/0/100,0
+tax,11:58,"Reserves transferred, bank holds funds for Treasury",books H,,,120/0/120,"{""deposit"": 120, ""saver bond"": 0}","{""tax"": 0}",120/0/120,0
+tax,11:59,"Supplier credited, invoice discharged",books T,invoice 100,transit 100,100/100/0,"{""cash"": 0, ""tax"": 0, ""transit"": 0}","{""invoice"": 0, ""advance"": 0, ""bank bond"": 0, ""saver bond"": 0}",0/0/0,0
+tax,11:59,"Supplier credited, invoice discharged",books C,,,220/220/0,"{""bullion"": 220, ""advance"": 0}","{""cash"": 0, ""reserves"": 220}",220/220/0,0
+tax,11:59,"Supplier credited, invoice discharged",books B,transit 100,supplier deposit 100,220/220/0,"{""reserves"": 220, ""bank bond"": 0}","{""deposit"": 120, ""transit"": 0, ""supplier deposit"": 100}",220/220/0,0
+tax,11:59,"Supplier credited, invoice discharged",books S,supplier deposit 100,invoice 100,100/0/100,"{""invoice"": 0, ""supplier deposit"": 100}",{},100/0/100,0
+tax,11:59,"Supplier credited, invoice discharged",books H,,,120/0/120,"{""deposit"": 120, ""saver bond"": 0}","{""tax"": 0}",120/0/120,0
+tax,12:00,Deadline,books T,,,0/0/0,"{""cash"": 0, ""tax"": 0, ""transit"": 0}","{""invoice"": 0, ""advance"": 0, ""bank bond"": 0, ""saver bond"": 0}",0/0/0,0
+tax,12:00,Deadline,books C,,,220/220/0,"{""bullion"": 220, ""advance"": 0}","{""cash"": 0, ""reserves"": 220}",220/220/0,0
+tax,12:00,Deadline,books B,,,220/220/0,"{""reserves"": 220, ""bank bond"": 0}","{""deposit"": 120, ""transit"": 0, ""supplier deposit"": 100}",220/220/0,0
+tax,12:00,Deadline,books S,,,100/0/100,"{""invoice"": 0, ""supplier deposit"": 100}",{},100/0/100,0
+tax,12:00,Deadline,books H,,,120/0/120,"{""deposit"": 120, ""saver bond"": 0}","{""tax"": 0}",120/0/120,0
+tax,09:00,Recognized balances,public P,,,300/300/0,"{""bullion"": 220, ""tax"": 80, ""transit"": 0}","{""reserves"": 200, ""invoice"": 100, ""bank bond"": 0, ""saver bond"": 0}",300/300/0,0
+tax,09:00,Recognized balances,public B,,,200/200/0,"{""reserves"": 200, ""bank bond"": 0}","{""deposit"": 200, ""transit"": 0, ""supplier deposit"": 0}",200/200/0,0
+tax,09:00,Recognized balances,public S,,,100/0/100,"{""invoice"": 100, ""supplier deposit"": 0}",{},100/0/100,0
+tax,09:00,Recognized balances,public H,,,200/80/120,"{""deposit"": 200, ""saver bond"": 0}","{""tax"": 80}",200/80/120,0
+tax,11:30,Funding final,public P,reserves 80,tax 80,300/300/0,"{""bullion"": 220, ""tax"": 0, ""transit"": 0}","{""reserves"": 120, ""invoice"": 100, ""bank bond"": 0, ""saver bond"": 0}",220/220/0,0
+tax,11:30,Funding final,public B,deposit 80,reserves 80,200/200/0,"{""reserves"": 120, ""bank bond"": 0}","{""deposit"": 120, ""transit"": 0, ""supplier deposit"": 0}",120/120/0,0
+tax,11:30,Funding final,public S,,,100/0/100,"{""invoice"": 100, ""supplier deposit"": 0}",{},100/0/100,0
+tax,11:30,Funding final,public H,tax 80,deposit 80,200/80/120,"{""deposit"": 120, ""saver bond"": 0}","{""tax"": 0}",120/0/120,0
+tax,11:58,"Reserves transferred, bank holds funds for Treasury",public P,transit 100,reserves 100,220/220/0,"{""bullion"": 220, ""tax"": 0, ""transit"": 100}","{""reserves"": 220, ""invoice"": 100, ""bank bond"": 0, ""saver bond"": 0}",320/320/0,0
+tax,11:58,"Reserves transferred, bank holds funds for Treasury",public B,reserves 100,transit 100,120/120/0,"{""reserves"": 220, ""bank bond"": 0}","{""deposit"": 120, ""transit"": 100, ""supplier deposit"": 0}",220/220/0,0
+tax,11:58,"Reserves transferred, bank holds funds for Treasury",public S,,,100/0/100,"{""invoice"": 100, ""supplier deposit"": 0}",{},100/0/100,0
+tax,11:58,"Reserves transferred, bank holds funds for Treasury",public H,,,120/0/120,"{""deposit"": 120, ""saver bond"": 0}","{""tax"": 0}",120/0/120,0
+tax,11:59,"Supplier credited, invoice discharged",public P,invoice 100,transit 100,320/320/0,"{""bullion"": 220, ""tax"": 0, ""transit"": 0}","{""reserves"": 220, ""invoice"": 0, ""bank bond"": 0, ""saver bond"": 0}",220/220/0,0
+tax,11:59,"Supplier credited, invoice discharged",public B,transit 100,supplier deposit 100,220/220/0,"{""reserves"": 220, ""bank bond"": 0}","{""deposit"": 120, ""transit"": 0, ""supplier deposit"": 100}",220/220/0,0
+tax,11:59,"Supplier credited, invoice discharged",public S,supplier deposit 100,invoice 100,100/0/100,"{""invoice"": 0, ""supplier deposit"": 100}",{},100/0/100,0
+tax,11:59,"Supplier credited, invoice discharged",public H,,,120/0/120,"{""deposit"": 120, ""saver bond"": 0}","{""tax"": 0}",120/0/120,0
+tax,12:00,Deadline,public P,,,220/220/0,"{""bullion"": 220, ""tax"": 0, ""transit"": 0}","{""reserves"": 220, ""invoice"": 0, ""bank bond"": 0, ""saver bond"": 0}",220/220/0,0
+tax,12:00,Deadline,public B,,,220/220/0,"{""reserves"": 220, ""bank bond"": 0}","{""deposit"": 120, ""transit"": 0, ""supplier deposit"": 100}",220/220/0,0
+tax,12:00,Deadline,public S,,,100/0/100,"{""invoice"": 0, ""supplier deposit"": 100}",{},100/0/100,0
+tax,12:00,Deadline,public H,,,120/0/120,"{""deposit"": 120, ""saver bond"": 0}","{""tax"": 0}",120/0/120,0
+bank,09:00,Recognized balances,books T,,,100/100/0,"{""cash"": 20, ""tax"": 80, ""transit"": 0}","{""invoice"": 100, ""advance"": 0, ""bank bond"": 0, ""saver bond"": 0}",100/100/0,0
+bank,09:00,Recognized balances,books C,,,220/220/0,"{""bullion"": 220, ""advance"": 0}","{""cash"": 20, ""reserves"": 200}",220/220/0,0
+bank,09:00,Recognized balances,books B,,,200/200/0,"{""reserves"": 200, ""bank bond"": 0}","{""deposit"": 200, ""transit"": 0, ""supplier deposit"": 0}",200/200/0,0
+bank,09:00,Recognized balances,books S,,,100/0/100,"{""invoice"": 100, ""supplier deposit"": 0}",{},100/0/100,0
+bank,09:00,Recognized balances,books H,,,200/80/120,"{""deposit"": 200, ""saver bond"": 0}","{""tax"": 80}",200/80/120,0
+bank,11:30,Funding final,books T,cash 80,bank bond 80,100/100/0,"{""cash"": 100, ""tax"": 80, ""transit"": 0}","{""invoice"": 100, ""advance"": 0, ""bank bond"": 80, ""saver bond"": 0}",180/180/0,0
+bank,11:30,Funding final,books C,reserves 80,cash 80,220/220/0,"{""bullion"": 220, ""advance"": 0}","{""cash"": 100, ""reserves"": 120}",220/220/0,0
+bank,11:30,Funding final,books B,bank bond 80,reserves 80,200/200/0,"{""reserves"": 120, ""bank bond"": 80}","{""deposit"": 200, ""transit"": 0, ""supplier deposit"": 0}",200/200/0,0
+bank,11:30,Funding final,books S,,,100/0/100,"{""invoice"": 100, ""supplier deposit"": 0}",{},100/0/100,0
+bank,11:30,Funding final,books H,,,200/80/120,"{""deposit"": 200, ""saver bond"": 0}","{""tax"": 80}",200/80/120,0
+bank,11:58,"Reserves transferred, bank holds funds for Treasury",books T,transit 100,cash 100,180/180/0,"{""cash"": 0, ""tax"": 80, ""transit"": 100}","{""invoice"": 100, ""advance"": 0, ""bank bond"": 80, ""saver bond"": 0}",180/180/0,0
+bank,11:58,"Reserves transferred, bank holds funds for Treasury",books C,cash 100,reserves 100,220/220/0,"{""bullion"": 220, ""advance"": 0}","{""cash"": 0, ""reserves"": 220}",220/220/0,0
+bank,11:58,"Reserves transferred, bank holds funds for Treasury",books B,reserves 100,transit 100,200/200/0,"{""reserves"": 220, ""bank bond"": 80}","{""deposit"": 200, ""transit"": 100, ""supplier deposit"": 0}",300/300/0,0
+bank,11:58,"Reserves transferred, bank holds funds for Treasury",books S,,,100/0/100,"{""invoice"": 100, ""supplier deposit"": 0}",{},100/0/100,0
+bank,11:58,"Reserves transferred, bank holds funds for Treasury",books H,,,200/80/120,"{""deposit"": 200, ""saver bond"": 0}","{""tax"": 80}",200/80/120,0
+bank,11:59,"Supplier credited, invoice discharged",books T,invoice 100,transit 100,180/180/0,"{""cash"": 0, ""tax"": 80, ""transit"": 0}","{""invoice"": 0, ""advance"": 0, ""bank bond"": 80, ""saver bond"": 0}",80/80/0,0
+bank,11:59,"Supplier credited, invoice discharged",books C,,,220/220/0,"{""bullion"": 220, ""advance"": 0}","{""cash"": 0, ""reserves"": 220}",220/220/0,0
+bank,11:59,"Supplier credited, invoice discharged",books B,transit 100,supplier deposit 100,300/300/0,"{""reserves"": 220, ""bank bond"": 80}","{""deposit"": 200, ""transit"": 0, ""supplier deposit"": 100}",300/300/0,0
+bank,11:59,"Supplier credited, invoice discharged",books S,supplier deposit 100,invoice 100,100/0/100,"{""invoice"": 0, ""supplier deposit"": 100}",{},100/0/100,0
+bank,11:59,"Supplier credited, invoice discharged",books H,,,200/80/120,"{""deposit"": 200, ""saver bond"": 0}","{""tax"": 80}",200/80/120,0
+bank,12:00,Deadline,books T,,,80/80/0,"{""cash"": 0, ""tax"": 80, ""transit"": 0}","{""invoice"": 0, ""advance"": 0, ""bank bond"": 80, ""saver bond"": 0}",80/80/0,0
+bank,12:00,Deadline,books C,,,220/220/0,"{""bullion"": 220, ""advance"": 0}","{""cash"": 0, ""reserves"": 220}",220/220/0,0
+bank,12:00,Deadline,books B,,,300/300/0,"{""reserves"": 220, ""bank bond"": 80}","{""deposit"": 200, ""transit"": 0, ""supplier deposit"": 100}",300/300/0,0
+bank,12:00,Deadline,books S,,,100/0/100,"{""invoice"": 0, ""supplier deposit"": 100}",{},100/0/100,0
+bank,12:00,Deadline,books H,,,200/80/120,"{""deposit"": 200, ""saver bond"": 0}","{""tax"": 80}",200/80/120,0
+bank,09:00,Recognized balances,public P,,,300/300/0,"{""bullion"": 220, ""tax"": 80, ""transit"": 0}","{""reserves"": 200, ""invoice"": 100, ""bank bond"": 0, ""saver bond"": 0}",300/300/0,0
+bank,09:00,Recognized balances,public B,,,200/200/0,"{""reserves"": 200, ""bank bond"": 0}","{""deposit"": 200, ""transit"": 0, ""supplier deposit"": 0}",200/200/0,0
+bank,09:00,Recognized balances,public S,,,100/0/100,"{""invoice"": 100, ""supplier deposit"": 0}",{},100/0/100,0
+bank,09:00,Recognized balances,public H,,,200/80/120,"{""deposit"": 200, ""saver bond"": 0}","{""tax"": 80}",200/80/120,0
+bank,11:30,Funding final,public P,reserves 80,bank bond 80,300/300/0,"{""bullion"": 220, ""tax"": 80, ""transit"": 0}","{""reserves"": 120, ""invoice"": 100, ""bank bond"": 80, ""saver bond"": 0}",300/300/0,0
+bank,11:30,Funding final,public B,bank bond 80,reserves 80,200/200/0,"{""reserves"": 120, ""bank bond"": 80}","{""deposit"": 200, ""transit"": 0, ""supplier deposit"": 0}",200/200/0,0
+bank,11:30,Funding final,public S,,,100/0/100,"{""invoice"": 100, ""supplier deposit"": 0}",{},100/0/100,0
+bank,11:30,Funding final,public H,,,200/80/120,"{""deposit"": 200, ""saver bond"": 0}","{""tax"": 80}",200/80/120,0
+bank,11:58,"Reserves transferred, bank holds funds for Treasury",public P,transit 100,reserves 100,300/300/0,"{""bullion"": 220, ""tax"": 80, ""transit"": 100}","{""reserves"": 220, ""invoice"": 100, ""bank bond"": 80, ""saver bond"": 0}",400/400/0,0
+bank,11:58,"Reserves transferred, bank holds funds for Treasury",public B,reserves 100,transit 100,200/200/0,"{""reserves"": 220, ""bank bond"": 80}","{""deposit"": 200, ""transit"": 100, ""supplier deposit"": 0}",300/300/0,0
+bank,11:58,"Reserves transferred, bank holds funds for Treasury",public S,,,100/0/100,"{""invoice"": 100, ""supplier deposit"": 0}",{},100/0/100,0
+bank,11:58,"Reserves transferred, bank holds funds for Treasury",public H,,,200/80/120,"{""deposit"": 200, ""saver bond"": 0}","{""tax"": 80}",200/80/120,0
+bank,11:59,"Supplier credited, invoice discharged",public P,invoice 100,transit 100,400/400/0,"{""bullion"": 220, ""tax"": 80, ""transit"": 0}","{""reserves"": 220, ""invoice"": 0, ""bank bond"": 80, ""saver bond"": 0}",300/300/0,0
+bank,11:59,"Supplier credited, invoice discharged",public B,transit 100,supplier deposit 100,300/300/0,"{""reserves"": 220, ""bank bond"": 80}","{""deposit"": 200, ""transit"": 0, ""supplier deposit"": 100}",300/300/0,0
+bank,11:59,"Supplier credited, invoice discharged",public S,supplier deposit 100,invoice 100,100/0/100,"{""invoice"": 0, ""supplier deposit"": 100}",{},100/0/100,0
+bank,11:59,"Supplier credited, invoice discharged",public H,,,200/80/120,"{""deposit"": 200, ""saver bond"": 0}","{""tax"": 80}",200/80/120,0
+bank,12:00,Deadline,public P,,,300/300/0,"{""bullion"": 220, ""tax"": 80, ""transit"": 0}","{""reserves"": 220, ""invoice"": 0, ""bank bond"": 80, ""saver bond"": 0}",300/300/0,0
+bank,12:00,Deadline,public B,,,300/300/0,"{""reserves"": 220, ""bank bond"": 80}","{""deposit"": 200, ""transit"": 0, ""supplier deposit"": 100}",300/300/0,0
+bank,12:00,Deadline,public S,,,100/0/100,"{""invoice"": 0, ""supplier deposit"": 100}",{},100/0/100,0
+bank,12:00,Deadline,public H,,,200/80/120,"{""deposit"": 200, ""saver bond"": 0}","{""tax"": 80}",200/80/120,0
+saver,09:00,Recognized balances,books T,,,100/100/0,"{""cash"": 20, ""tax"": 80, ""transit"": 0}","{""invoice"": 100, ""advance"": 0, ""bank bond"": 0, ""saver bond"": 0}",100/100/0,0
+saver,09:00,Recognized balances,books C,,,220/220/0,"{""bullion"": 220, ""advance"": 0}","{""cash"": 20, ""reserves"": 200}",220/220/0,0
+saver,09:00,Recognized balances,books B,,,200/200/0,"{""reserves"": 200, ""bank bond"": 0}","{""deposit"": 200, ""transit"": 0, ""supplier deposit"": 0}",200/200/0,0
+saver,09:00,Recognized balances,books S,,,100/0/100,"{""invoice"": 100, ""supplier deposit"": 0}",{},100/0/100,0
+saver,09:00,Recognized balances,books H,,,200/80/120,"{""deposit"": 200, ""saver bond"": 0}","{""tax"": 80}",200/80/120,0
+saver,11:30,Funding final,books T,cash 80,saver bond 80,100/100/0,"{""cash"": 100, ""tax"": 80, ""transit"": 0}","{""invoice"": 100, ""advance"": 0, ""bank bond"": 0, ""saver bond"": 80}",180/180/0,0
+saver,11:30,Funding final,books C,reserves 80,cash 80,220/220/0,"{""bullion"": 220, ""advance"": 0}","{""cash"": 100, ""reserves"": 120}",220/220/0,0
+saver,11:30,Funding final,books B,deposit 80,reserves 80,200/200/0,"{""reserves"": 120, ""bank bond"": 0}","{""deposit"": 120, ""transit"": 0, ""supplier deposit"": 0}",120/120/0,0
+saver,11:30,Funding final,books S,,,100/0/100,"{""invoice"": 100, ""supplier deposit"": 0}",{},100/0/100,0
+saver,11:30,Funding final,books H,saver bond 80,deposit 80,200/80/120,"{""deposit"": 120, ""saver bond"": 80}","{""tax"": 80}",200/80/120,0
+saver,11:58,"Reserves transferred, bank holds funds for Treasury",books T,transit 100,cash 100,180/180/0,"{""cash"": 0, ""tax"": 80, ""transit"": 100}","{""invoice"": 100, ""advance"": 0, ""bank bond"": 0, ""saver bond"": 80}",180/180/0,0
+saver,11:58,"Reserves transferred, bank holds funds for Treasury",books C,cash 100,reserves 100,220/220/0,"{""bullion"": 220, ""advance"": 0}","{""cash"": 0, ""reserves"": 220}",220/220/0,0
+saver,11:58,"Reserves transferred, bank holds funds for Treasury",books B,reserves 100,transit 100,120/120/0,"{""reserves"": 220, ""bank bond"": 0}","{""deposit"": 120, ""transit"": 100, ""supplier deposit"": 0}",220/220/0,0
+saver,11:58,"Reserves transferred, bank holds funds for Treasury",books S,,,100/0/100,"{""invoice"": 100, ""supplier deposit"": 0}",{},100/0/100,0
+saver,11:58,"Reserves transferred, bank holds funds for Treasury",books H,,,200/80/120,"{""deposit"": 120, ""saver bond"": 80}","{""tax"": 80}",200/80/120,0
+saver,11:59,"Supplier credited, invoice discharged",books T,invoice 100,transit 100,180/180/0,"{""cash"": 0, ""tax"": 80, ""transit"": 0}","{""invoice"": 0, ""advance"": 0, ""bank bond"": 0, ""saver bond"": 80}",80/80/0,0
+saver,11:59,"Supplier credited, invoice discharged",books C,,,220/220/0,"{""bullion"": 220, ""advance"": 0}","{""cash"": 0, ""reserves"": 220}",220/220/0,0
+saver,11:59,"Supplier credited, invoice discharged",books B,transit 100,supplier deposit 100,220/220/0,"{""reserves"": 220, ""bank bond"": 0}","{""deposit"": 120, ""transit"": 0, ""supplier deposit"": 100}",220/220/0,0
+saver,11:59,"Supplier credited, invoice discharged",books S,supplier deposit 100,invoice 100,100/0/100,"{""invoice"": 0, ""supplier deposit"": 100}",{},100/0/100,0
+saver,11:59,"Supplier credited, invoice discharged",books H,,,200/80/120,"{""deposit"": 120, ""saver bond"": 80}","{""tax"": 80}",200/80/120,0
+saver,12:00,Deadline,books T,,,80/80/0,"{""cash"": 0, ""tax"": 80, ""transit"": 0}","{""invoice"": 0, ""advance"": 0, ""bank bond"": 0, ""saver bond"": 80}",80/80/0,0
+saver,12:00,Deadline,books C,,,220/220/0,"{""bullion"": 220, ""advance"": 0}","{""cash"": 0, ""reserves"": 220}",220/220/0,0
+saver,12:00,Deadline,books B,,,220/220/0,"{""reserves"": 220, ""bank bond"": 0}","{""deposit"": 120, ""transit"": 0, ""supplier deposit"": 100}",220/220/0,0
+saver,12:00,Deadline,books S,,,100/0/100,"{""invoice"": 0, ""supplier deposit"": 100}",{},100/0/100,0
+saver,12:00,Deadline,books H,,,200/80/120,"{""deposit"": 120, ""saver bond"": 80}","{""tax"": 80}",200/80/120,0
+saver,09:00,Recognized balances,public P,,,300/300/0,"{""bullion"": 220, ""tax"": 80, ""transit"": 0}","{""reserves"": 200, ""invoice"": 100, ""bank bond"": 0, ""saver bond"": 0}",300/300/0,0
+saver,09:00,Recognized balances,public B,,,200/200/0,"{""reserves"": 200, ""bank bond"": 0}","{""deposit"": 200, ""transit"": 0, ""supplier deposit"": 0}",200/200/0,0
+saver,09:00,Recognized balances,public S,,,100/0/100,"{""invoice"": 100, ""supplier deposit"": 0}",{},100/0/100,0
+saver,09:00,Recognized balances,public H,,,200/80/120,"{""deposit"": 200, ""saver bond"": 0}","{""tax"": 80}",200/80/120,0
+saver,11:30,Funding final,public P,reserves 80,saver bond 80,300/300/0,"{""bullion"": 220, ""tax"": 80, ""transit"": 0}","{""reserves"": 120, ""invoice"": 100, ""bank bond"": 0, ""saver bond"": 80}",300/300/0,0
+saver,11:30,Funding final,public B,deposit 80,reserves 80,200/200/0,"{""reserves"": 120, ""bank bond"": 0}","{""deposit"": 120, ""transit"": 0, ""supplier deposit"": 0}",120/120/0,0
+saver,11:30,Funding final,public S,,,100/0/100,"{""invoice"": 100, ""supplier deposit"": 0}",{},100/0/100,0
+saver,11:30,Funding final,public H,saver bond 80,deposit 80,200/80/120,"{""deposit"": 120, ""saver bond"": 80}","{""tax"": 80}",200/80/120,0
+saver,11:58,"Reserves transferred, bank holds funds for Treasury",public P,transit 100,reserves 100,300/300/0,"{""bullion"": 220, ""tax"": 80, ""transit"": 100}","{""reserves"": 220, ""invoice"": 100, ""bank bond"": 0, ""saver bond"": 80}",400/400/0,0
+saver,11:58,"Reserves transferred, bank holds funds for Treasury",public B,reserves 100,transit 100,120/120/0,"{""reserves"": 220, ""bank bond"": 0}","{""deposit"": 120, ""transit"": 100, ""supplier deposit"": 0}",220/220/0,0
+saver,11:58,"Reserves transferred, bank holds funds for Treasury",public S,,,100/0/100,"{""invoice"": 100, ""supplier deposit"": 0}",{},100/0/100,0
+saver,11:58,"Reserves transferred, bank holds funds for Treasury",public H,,,200/80/120,"{""deposit"": 120, ""saver bond"": 80}","{""tax"": 80}",200/80/120,0
+saver,11:59,"Supplier credited, invoice discharged",public P,invoice 100,transit 100,400/400/0,"{""bullion"": 220, ""tax"": 80, ""transit"": 0}","{""reserves"": 220, ""invoice"": 0, ""bank bond"": 0, ""saver bond"": 80}",300/300/0,0
+saver,11:59,"Supplier credited, invoice discharged",public B,transit 100,supplier deposit 100,220/220/0,"{""reserves"": 220, ""bank bond"": 0}","{""deposit"": 120, ""transit"": 0, ""supplier deposit"": 100}",220/220/0,0
+saver,11:59,"Supplier credited, invoice discharged",public S,supplier deposit 100,invoice 100,100/0/100,"{""invoice"": 0, ""supplier deposit"": 100}",{},100/0/100,0
+saver,11:59,"Supplier credited, invoice discharged",public H,,,200/80/120,"{""deposit"": 120, ""saver bond"": 80}","{""tax"": 80}",200/80/120,0
+saver,12:00,Deadline,public P,,,300/300/0,"{""bullion"": 220, ""tax"": 80, ""transit"": 0}","{""reserves"": 220, ""invoice"": 0, ""bank bond"": 0, ""saver bond"": 80}",300/300/0,0
+saver,12:00,Deadline,public B,,,220/220/0,"{""reserves"": 220, ""bank bond"": 0}","{""deposit"": 120, ""transit"": 0, ""supplier deposit"": 100}",220/220/0,0
+saver,12:00,Deadline,public S,,,100/0/100,"{""invoice"": 0, ""supplier deposit"": 100}",{},100/0/100,0
+saver,12:00,Deadline,public H,,,200/80/120,"{""deposit"": 120, ""saver bond"": 80}","{""tax"": 80}",200/80/120,0
+advance,09:00,Recognized balances,books T,,,100/100/0,"{""cash"": 20, ""tax"": 80, ""transit"": 0}","{""invoice"": 100, ""advance"": 0, ""bank bond"": 0, ""saver bond"": 0}",100/100/0,0
+advance,09:00,Recognized balances,books C,,,220/220/0,"{""bullion"": 220, ""advance"": 0}","{""cash"": 20, ""reserves"": 200}",220/220/0,0
+advance,09:00,Recognized balances,books B,,,200/200/0,"{""reserves"": 200, ""bank bond"": 0}","{""deposit"": 200, ""transit"": 0, ""supplier deposit"": 0}",200/200/0,0
+advance,09:00,Recognized balances,books S,,,100/0/100,"{""invoice"": 100, ""supplier deposit"": 0}",{},100/0/100,0
+advance,09:00,Recognized balances,books H,,,200/80/120,"{""deposit"": 200, ""saver bond"": 0}","{""tax"": 80}",200/80/120,0
+advance,11:30,Funding final,books T,cash 80,advance 80,100/100/0,"{""cash"": 100, ""tax"": 80, ""transit"": 0}","{""invoice"": 100, ""advance"": 80, ""bank bond"": 0, ""saver bond"": 0}",180/180/0,0
+advance,11:30,Funding final,books C,advance 80,cash 80,220/220/0,"{""bullion"": 220, ""advance"": 80}","{""cash"": 100, ""reserves"": 200}",300/300/0,0
+advance,11:30,Funding final,books B,,,200/200/0,"{""reserves"": 200, ""bank bond"": 0}","{""deposit"": 200, ""transit"": 0, ""supplier deposit"": 0}",200/200/0,0
+advance,11:30,Funding final,books S,,,100/0/100,"{""invoice"": 100, ""supplier deposit"": 0}",{},100/0/100,0
+advance,11:30,Funding final,books H,,,200/80/120,"{""deposit"": 200, ""saver bond"": 0}","{""tax"": 80}",200/80/120,0
+advance,11:58,"Reserves transferred, bank holds funds for Treasury",books T,transit 100,cash 100,180/180/0,"{""cash"": 0, ""tax"": 80, ""transit"": 100}","{""invoice"": 100, ""advance"": 80, ""bank bond"": 0, ""saver bond"": 0}",180/180/0,0
+advance,11:58,"Reserves transferred, bank holds funds for Treasury",books C,cash 100,reserves 100,300/300/0,"{""bullion"": 220, ""advance"": 80}","{""cash"": 0, ""reserves"": 300}",300/300/0,0
+advance,11:58,"Reserves transferred, bank holds funds for Treasury",books B,reserves 100,transit 100,200/200/0,"{""reserves"": 300, ""bank bond"": 0}","{""deposit"": 200, ""transit"": 100, ""supplier deposit"": 0}",300/300/0,0
+advance,11:58,"Reserves transferred, bank holds funds for Treasury",books S,,,100/0/100,"{""invoice"": 100, ""supplier deposit"": 0}",{},100/0/100,0
+advance,11:58,"Reserves transferred, bank holds funds for Treasury",books H,,,200/80/120,"{""deposit"": 200, ""saver bond"": 0}","{""tax"": 80}",200/80/120,0
+advance,11:59,"Supplier credited, invoice discharged",books T,invoice 100,transit 100,180/180/0,"{""cash"": 0, ""tax"": 80, ""transit"": 0}","{""invoice"": 0, ""advance"": 80, ""bank bond"": 0, ""saver bond"": 0}",80/80/0,0
+advance,11:59,"Supplier credited, invoice discharged",books C,,,300/300/0,"{""bullion"": 220, ""advance"": 80}","{""cash"": 0, ""reserves"": 300}",300/300/0,0
+advance,11:59,"Supplier credited, invoice discharged",books B,transit 100,supplier deposit 100,300/300/0,"{""reserves"": 300, ""bank bond"": 0}","{""deposit"": 200, ""transit"": 0, ""supplier deposit"": 100}",300/300/0,0
+advance,11:59,"Supplier credited, invoice discharged",books S,supplier deposit 100,invoice 100,100/0/100,"{""invoice"": 0, ""supplier deposit"": 100}",{},100/0/100,0
+advance,11:59,"Supplier credited, invoice discharged",books H,,,200/80/120,"{""deposit"": 200, ""saver bond"": 0}","{""tax"": 80}",200/80/120,0
+advance,12:00,Deadline,books T,,,80/80/0,"{""cash"": 0, ""tax"": 80, ""transit"": 0}","{""invoice"": 0, ""advance"": 80, ""bank bond"": 0, ""saver bond"": 0}",80/80/0,0
+advance,12:00,Deadline,books C,,,300/300/0,"{""bullion"": 220, ""advance"": 80}","{""cash"": 0, ""reserves"": 300}",300/300/0,0
+advance,12:00,Deadline,books B,,,300/300/0,"{""reserves"": 300, ""bank bond"": 0}","{""deposit"": 200, ""transit"": 0, ""supplier deposit"": 100}",300/300/0,0
+advance,12:00,Deadline,books S,,,100/0/100,"{""invoice"": 0, ""supplier deposit"": 100}",{},100/0/100,0
+advance,12:00,Deadline,books H,,,200/80/120,"{""deposit"": 200, ""saver bond"": 0}","{""tax"": 80}",200/80/120,0
+advance,09:00,Recognized balances,public P,,,300/300/0,"{""bullion"": 220, ""tax"": 80, ""transit"": 0}","{""reserves"": 200, ""invoice"": 100, ""bank bond"": 0, ""saver bond"": 0}",300/300/0,0
+advance,09:00,Recognized balances,public B,,,200/200/0,"{""reserves"": 200, ""bank bond"": 0}","{""deposit"": 200, ""transit"": 0, ""supplier deposit"": 0}",200/200/0,0
+advance,09:00,Recognized balances,public S,,,100/0/100,"{""invoice"": 100, ""supplier deposit"": 0}",{},100/0/100,0
+advance,09:00,Recognized balances,public H,,,200/80/120,"{""deposit"": 200, ""saver bond"": 0}","{""tax"": 80}",200/80/120,0
+advance,11:30,Funding final,public P,,,300/300/0,"{""bullion"": 220, ""tax"": 80, ""transit"": 0}","{""reserves"": 200, ""invoice"": 100, ""bank bond"": 0, ""saver bond"": 0}",300/300/0,0
+advance,11:30,Funding final,public B,,,200/200/0,"{""reserves"": 200, ""bank bond"": 0}","{""deposit"": 200, ""transit"": 0, ""supplier deposit"": 0}",200/200/0,0
+advance,11:30,Funding final,public S,,,100/0/100,"{""invoice"": 100, ""supplier deposit"": 0}",{},100/0/100,0
+advance,11:30,Funding final,public H,,,200/80/120,"{""deposit"": 200, ""saver bond"": 0}","{""tax"": 80}",200/80/120,0
+advance,11:58,"Reserves transferred, bank holds funds for Treasury",public P,transit 100,reserves 100,300/300/0,"{""bullion"": 220, ""tax"": 80, ""transit"": 100}","{""reserves"": 300, ""invoice"": 100, ""bank bond"": 0, ""saver bond"": 0}",400/400/0,0
+advance,11:58,"Reserves transferred, bank holds funds for Treasury",public B,reserves 100,transit 100,200/200/0,"{""reserves"": 300, ""bank bond"": 0}","{""deposit"": 200, ""transit"": 100, ""supplier deposit"": 0}",300/300/0,0
+advance,11:58,"Reserves transferred, bank holds funds for Treasury",public S,,,100/0/100,"{""invoice"": 100, ""supplier deposit"": 0}",{},100/0/100,0
+advance,11:58,"Reserves transferred, bank holds funds for Treasury",public H,,,200/80/120,"{""deposit"": 200, ""saver bond"": 0}","{""tax"": 80}",200/80/120,0
+advance,11:59,"Supplier credited, invoice discharged",public P,invoice 100,transit 100,400/400/0,"{""bullion"": 220, ""tax"": 80, ""transit"": 0}","{""reserves"": 300, ""invoice"": 0, ""bank bond"": 0, ""saver bond"": 0}",300/300/0,0
+advance,11:59,"Supplier credited, invoice discharged",public B,transit 100,supplier deposit 100,300/300/0,"{""reserves"": 300, ""bank bond"": 0}","{""deposit"": 200, ""transit"": 0, ""supplier deposit"": 100}",300/300/0,0
+advance,11:59,"Supplier credited, invoice discharged",public S,supplier deposit 100,invoice 100,100/0/100,"{""invoice"": 0, ""supplier deposit"": 100}",{},100/0/100,0
+advance,11:59,"Supplier credited, invoice discharged",public H,,,200/80/120,"{""deposit"": 200, ""saver bond"": 0}","{""tax"": 80}",200/80/120,0
+advance,12:00,Deadline,public P,,,300/300/0,"{""bullion"": 220, ""tax"": 80, ""transit"": 0}","{""reserves"": 300, ""invoice"": 0, ""bank bond"": 0, ""saver bond"": 0}",300/300/0,0
+advance,12:00,Deadline,public B,,,300/300/0,"{""reserves"": 300, ""bank bond"": 0}","{""deposit"": 200, ""transit"": 0, ""supplier deposit"": 100}",300/300/0,0
+advance,12:00,Deadline,public S,,,100/0/100,"{""invoice"": 0, ""supplier deposit"": 100}",{},100/0/100,0
+advance,12:00,Deadline,public H,,,200/80/120,"{""deposit"": 200, ""saver bond"": 0}","{""tax"": 80}",200/80/120,0
+none,09:00,Recognized balances,books T,,,100/100/0,"{""cash"": 20, ""tax"": 80, ""transit"": 0}","{""invoice"": 100, ""advance"": 0, ""bank bond"": 0, ""saver bond"": 0}",100/100/0,0
+none,09:00,Recognized balances,books C,,,220/220/0,"{""bullion"": 220, ""advance"": 0}","{""cash"": 20, ""reserves"": 200}",220/220/0,0
+none,09:00,Recognized balances,books B,,,200/200/0,"{""reserves"": 200, ""bank bond"": 0}","{""deposit"": 200, ""transit"": 0, ""supplier deposit"": 0}",200/200/0,0
+none,09:00,Recognized balances,books S,,,100/0/100,"{""invoice"": 100, ""supplier deposit"": 0}",{},100/0/100,0
+none,09:00,Recognized balances,books H,,,200/80/120,"{""deposit"": 200, ""saver bond"": 0}","{""tax"": 80}",200/80/120,0
+none,11:58,Instruction rejected,books T,,,100/100/0,"{""cash"": 20, ""tax"": 80, ""transit"": 0}","{""invoice"": 100, ""advance"": 0, ""bank bond"": 0, ""saver bond"": 0}",100/100/0,0
+none,11:58,Instruction rejected,books C,,,220/220/0,"{""bullion"": 220, ""advance"": 0}","{""cash"": 20, ""reserves"": 200}",220/220/0,0
+none,11:58,Instruction rejected,books B,,,200/200/0,"{""reserves"": 200, ""bank bond"": 0}","{""deposit"": 200, ""transit"": 0, ""supplier deposit"": 0}",200/200/0,0
+none,11:58,Instruction rejected,books S,,,100/0/100,"{""invoice"": 100, ""supplier deposit"": 0}",{},100/0/100,0
+none,11:58,Instruction rejected,books H,,,200/80/120,"{""deposit"": 200, ""saver bond"": 0}","{""tax"": 80}",200/80/120,0
+none,12:00,Deadline,books T,,,100/100/0,"{""cash"": 20, ""tax"": 80, ""transit"": 0}","{""invoice"": 100, ""advance"": 0, ""bank bond"": 0, ""saver bond"": 0}",100/100/0,0
+none,12:00,Deadline,books C,,,220/220/0,"{""bullion"": 220, ""advance"": 0}","{""cash"": 20, ""reserves"": 200}",220/220/0,0
+none,12:00,Deadline,books B,,,200/200/0,"{""reserves"": 200, ""bank bond"": 0}","{""deposit"": 200, ""transit"": 0, ""supplier deposit"": 0}",200/200/0,0
+none,12:00,Deadline,books S,,,100/0/100,"{""invoice"": 100, ""supplier deposit"": 0}",{},100/0/100,0
+none,12:00,Deadline,books H,,,200/80/120,"{""deposit"": 200, ""saver bond"": 0}","{""tax"": 80}",200/80/120,0
+none,09:00,Recognized balances,public P,,,300/300/0,"{""bullion"": 220, ""tax"": 80, ""transit"": 0}","{""reserves"": 200, ""invoice"": 100, ""bank bond"": 0, ""saver bond"": 0}",300/300/0,0
+none,09:00,Recognized balances,public B,,,200/200/0,"{""reserves"": 200, ""bank bond"": 0}","{""deposit"": 200, ""transit"": 0, ""supplier deposit"": 0}",200/200/0,0
+none,09:00,Recognized balances,public S,,,100/0/100,"{""invoice"": 100, ""supplier deposit"": 0}",{},100/0/100,0
+none,09:00,Recognized balances,public H,,,200/80/120,"{""deposit"": 200, ""saver bond"": 0}","{""tax"": 80}",200/80/120,0
+none,11:58,Instruction rejected,public P,,,300/300/0,"{""bullion"": 220, ""tax"": 80, ""transit"": 0}","{""reserves"": 200, ""invoice"": 100, ""bank bond"": 0, ""saver bond"": 0}",300/300/0,0
+none,11:58,Instruction rejected,public B,,,200/200/0,"{""reserves"": 200, ""bank bond"": 0}","{""deposit"": 200, ""transit"": 0, ""supplier deposit"": 0}",200/200/0,0
+none,11:58,Instruction rejected,public S,,,100/0/100,"{""invoice"": 100, ""supplier deposit"": 0}",{},100/0/100,0
+none,11:58,Instruction rejected,public H,,,200/80/120,"{""deposit"": 200, ""saver bond"": 0}","{""tax"": 80}",200/80/120,0
+none,12:00,Deadline,public P,,,300/300/0,"{""bullion"": 220, ""tax"": 80, ""transit"": 0}","{""reserves"": 200, ""invoice"": 100, ""bank bond"": 0, ""saver bond"": 0}",300/300/0,0
+none,12:00,Deadline,public B,,,200/200/0,"{""reserves"": 200, ""bank bond"": 0}","{""deposit"": 200, ""transit"": 0, ""supplier deposit"": 0}",200/200/0,0
+none,12:00,Deadline,public S,,,100/0/100,"{""invoice"": 100, ""supplier deposit"": 0}",{},100/0/100,0
+none,12:00,Deadline,public H,,,200/80/120,"{""deposit"": 200, ""saver bond"": 0}","{""tax"": 80}",200/80/120,0
+late,09:00,Recognized balances,books T,,,100/100/0,"{""cash"": 20, ""tax"": 80, ""transit"": 0}","{""invoice"": 100, ""advance"": 0, ""bank bond"": 0, ""saver bond"": 0}",100/100/0,0
+late,09:00,Recognized balances,books C,,,220/220/0,"{""bullion"": 220, ""advance"": 0}","{""cash"": 20, ""reserves"": 200}",220/220/0,0
+late,09:00,Recognized balances,books B,,,200/200/0,"{""reserves"": 200, ""bank bond"": 0}","{""deposit"": 200, ""transit"": 0, ""supplier deposit"": 0}",200/200/0,0
+late,09:00,Recognized balances,books S,,,100/0/100,"{""invoice"": 100, ""supplier deposit"": 0}",{},100/0/100,0
+late,09:00,Recognized balances,books H,,,200/80/120,"{""deposit"": 200, ""saver bond"": 0}","{""tax"": 80}",200/80/120,0
+late,11:58,Instruction rejected,books T,,,100/100/0,"{""cash"": 20, ""tax"": 80, ""transit"": 0}","{""invoice"": 100, ""advance"": 0, ""bank bond"": 0, ""saver bond"": 0}",100/100/0,0
+late,11:58,Instruction rejected,books C,,,220/220/0,"{""bullion"": 220, ""advance"": 0}","{""cash"": 20, ""reserves"": 200}",220/220/0,0
+late,11:58,Instruction rejected,books B,,,200/200/0,"{""reserves"": 200, ""bank bond"": 0}","{""deposit"": 200, ""transit"": 0, ""supplier deposit"": 0}",200/200/0,0
+late,11:58,Instruction rejected,books S,,,100/0/100,"{""invoice"": 100, ""supplier deposit"": 0}",{},100/0/100,0
+late,11:58,Instruction rejected,books H,,,200/80/120,"{""deposit"": 200, ""saver bond"": 0}","{""tax"": 80}",200/80/120,0
+late,12:00,Deadline,books T,,,100/100/0,"{""cash"": 20, ""tax"": 80, ""transit"": 0}","{""invoice"": 100, ""advance"": 0, ""bank bond"": 0, ""saver bond"": 0}",100/100/0,0
+late,12:00,Deadline,books C,,,220/220/0,"{""bullion"": 220, ""advance"": 0}","{""cash"": 20, ""reserves"": 200}",220/220/0,0
+late,12:00,Deadline,books B,,,200/200/0,"{""reserves"": 200, ""bank bond"": 0}","{""deposit"": 200, ""transit"": 0, ""supplier deposit"": 0}",200/200/0,0
+late,12:00,Deadline,books S,,,100/0/100,"{""invoice"": 100, ""supplier deposit"": 0}",{},100/0/100,0
+late,12:00,Deadline,books H,,,200/80/120,"{""deposit"": 200, ""saver bond"": 0}","{""tax"": 80}",200/80/120,0
+late,12:01,Bank sale settles after deadline,books T,cash 80,bank bond 80,100/100/0,"{""cash"": 100, ""tax"": 80, ""transit"": 0}","{""invoice"": 100, ""advance"": 0, ""bank bond"": 80, ""saver bond"": 0}",180/180/0,0
+late,12:01,Bank sale settles after deadline,books C,reserves 80,cash 80,220/220/0,"{""bullion"": 220, ""advance"": 0}","{""cash"": 100, ""reserves"": 120}",220/220/0,0
+late,12:01,Bank sale settles after deadline,books B,bank bond 80,reserves 80,200/200/0,"{""reserves"": 120, ""bank bond"": 80}","{""deposit"": 200, ""transit"": 0, ""supplier deposit"": 0}",200/200/0,0
+late,12:01,Bank sale settles after deadline,books S,,,100/0/100,"{""invoice"": 100, ""supplier deposit"": 0}",{},100/0/100,0
+late,12:01,Bank sale settles after deadline,books H,,,200/80/120,"{""deposit"": 200, ""saver bond"": 0}","{""tax"": 80}",200/80/120,0
+late,09:00,Recognized balances,public P,,,300/300/0,"{""bullion"": 220, ""tax"": 80, ""transit"": 0}","{""reserves"": 200, ""invoice"": 100, ""bank bond"": 0, ""saver bond"": 0}",300/300/0,0
+late,09:00,Recognized balances,public B,,,200/200/0,"{""reserves"": 200, ""bank bond"": 0}","{""deposit"": 200, ""transit"": 0, ""supplier deposit"": 0}",200/200/0,0
+late,09:00,Recognized balances,public S,,,100/0/100,"{""invoice"": 100, ""supplier deposit"": 0}",{},100/0/100,0
+late,09:00,Recognized balances,public H,,,200/80/120,"{""deposit"": 200, ""saver bond"": 0}","{""tax"": 80}",200/80/120,0
+late,11:58,Instruction rejected,public P,,,300/300/0,"{""bullion"": 220, ""tax"": 80, ""transit"": 0}","{""reserves"": 200, ""invoice"": 100, ""bank bond"": 0, ""saver bond"": 0}",300/300/0,0
+late,11:58,Instruction rejected,public B,,,200/200/0,"{""reserves"": 200, ""bank bond"": 0}","{""deposit"": 200, ""transit"": 0, ""supplier deposit"": 0}",200/200/0,0
+late,11:58,Instruction rejected,public S,,,100/0/100,"{""invoice"": 100, ""supplier deposit"": 0}",{},100/0/100,0
+late,11:58,Instruction rejected,public H,,,200/80/120,"{""deposit"": 200, ""saver bond"": 0}","{""tax"": 80}",200/80/120,0
+late,12:00,Deadline,public P,,,300/300/0,"{""bullion"": 220, ""tax"": 80, ""transit"": 0}","{""reserves"": 200, ""invoice"": 100, ""bank bond"": 0, ""saver bond"": 0}",300/300/0,0
+late,12:00,Deadline,public B,,,200/200/0,"{""reserves"": 200, ""bank bond"": 0}","{""deposit"": 200, ""transit"": 0, ""supplier deposit"": 0}",200/200/0,0
+late,12:00,Deadline,public S,,,100/0/100,"{""invoice"": 100, ""supplier deposit"": 0}",{},100/0/100,0
+late,12:00,Deadline,public H,,,200/80/120,"{""deposit"": 200, ""saver bond"": 0}","{""tax"": 80}",200/80/120,0
+late,12:01,Bank sale settles after deadline,public P,reserves 80,bank bond 80,300/300/0,"{""bullion"": 220, ""tax"": 80, ""transit"": 0}","{""reserves"": 120, ""invoice"": 100, ""bank bond"": 80, ""saver bond"": 0}",300/300/0,0
+late,12:01,Bank sale settles after deadline,public B,bank bond 80,reserves 80,200/200/0,"{""reserves"": 120, ""bank bond"": 80}","{""deposit"": 200, ""transit"": 0, ""supplier deposit"": 0}",200/200/0,0
+late,12:01,Bank sale settles after deadline,public S,,,100/0/100,"{""invoice"": 100, ""supplier deposit"": 0}",{},100/0/100,0
+late,12:01,Bank sale settles after deadline,public H,,,200/80/120,"{""deposit"": 200, ""saver bond"": 0}","{""tax"": 80}",200/80/120,0
+partial,09:00,Recognized balances,books T,,,100/100/0,"{""cash"": 20, ""tax"": 80, ""transit"": 0}","{""invoice"": 100, ""advance"": 0, ""bank bond"": 0, ""saver bond"": 0}",100/100/0,0
+partial,09:00,Recognized balances,books C,,,220/220/0,"{""bullion"": 220, ""advance"": 0}","{""cash"": 20, ""reserves"": 200}",220/220/0,0
+partial,09:00,Recognized balances,books B,,,200/200/0,"{""reserves"": 200, ""bank bond"": 0}","{""deposit"": 200, ""transit"": 0, ""supplier deposit"": 0}",200/200/0,0
+partial,09:00,Recognized balances,books S,,,100/0/100,"{""invoice"": 100, ""supplier deposit"": 0}",{},100/0/100,0
+partial,09:00,Recognized balances,books H,,,200/80/120,"{""deposit"": 200, ""saver bond"": 0}","{""tax"": 80}",200/80/120,0
+partial,11:30,Only 79 accepted,books T,cash 79,bank bond 79,100/100/0,"{""cash"": 99, ""tax"": 80, ""transit"": 0}","{""invoice"": 100, ""advance"": 0, ""bank bond"": 79, ""saver bond"": 0}",179/179/0,0
+partial,11:30,Only 79 accepted,books C,reserves 79,cash 79,220/220/0,"{""bullion"": 220, ""advance"": 0}","{""cash"": 99, ""reserves"": 121}",220/220/0,0
+partial,11:30,Only 79 accepted,books B,bank bond 79,reserves 79,200/200/0,"{""reserves"": 121, ""bank bond"": 79}","{""deposit"": 200, ""transit"": 0, ""supplier deposit"": 0}",200/200/0,0
+partial,11:30,Only 79 accepted,books S,,,100/0/100,"{""invoice"": 100, ""supplier deposit"": 0}",{},100/0/100,0
+partial,11:30,Only 79 accepted,books H,,,200/80/120,"{""deposit"": 200, ""saver bond"": 0}","{""tax"": 80}",200/80/120,0
+partial,11:58,Instruction rejected,books T,,,179/179/0,"{""cash"": 99, ""tax"": 80, ""transit"": 0}","{""invoice"": 100, ""advance"": 0, ""bank bond"": 79, ""saver bond"": 0}",179/179/0,0
+partial,11:58,Instruction rejected,books C,,,220/220/0,"{""bullion"": 220, ""advance"": 0}","{""cash"": 99, ""reserves"": 121}",220/220/0,0
+partial,11:58,Instruction rejected,books B,,,200/200/0,"{""reserves"": 121, ""bank bond"": 79}","{""deposit"": 200, ""transit"": 0, ""supplier deposit"": 0}",200/200/0,0
+partial,11:58,Instruction rejected,books S,,,100/0/100,"{""invoice"": 100, ""supplier deposit"": 0}",{},100/0/100,0
+partial,11:58,Instruction rejected,books H,,,200/80/120,"{""deposit"": 200, ""saver bond"": 0}","{""tax"": 80}",200/80/120,0
+partial,12:00,Deadline,books T,,,179/179/0,"{""cash"": 99, ""tax"": 80, ""transit"": 0}","{""invoice"": 100, ""advance"": 0, ""bank bond"": 79, ""saver bond"": 0}",179/179/0,0
+partial,12:00,Deadline,books C,,,220/220/0,"{""bullion"": 220, ""advance"": 0}","{""cash"": 99, ""reserves"": 121}",220/220/0,0
+partial,12:00,Deadline,books B,,,200/200/0,"{""reserves"": 121, ""bank bond"": 79}","{""deposit"": 200, ""transit"": 0, ""supplier deposit"": 0}",200/200/0,0
+partial,12:00,Deadline,books S,,,100/0/100,"{""invoice"": 100, ""supplier deposit"": 0}",{},100/0/100,0
+partial,12:00,Deadline,books H,,,200/80/120,"{""deposit"": 200, ""saver bond"": 0}","{""tax"": 80}",200/80/120,0
+partial,09:00,Recognized balances,public P,,,300/300/0,"{""bullion"": 220, ""tax"": 80, ""transit"": 0}","{""reserves"": 200, ""invoice"": 100, ""bank bond"": 0, ""saver bond"": 0}",300/300/0,0
+partial,09:00,Recognized balances,public B,,,200/200/0,"{""reserves"": 200, ""bank bond"": 0}","{""deposit"": 200, ""transit"": 0, ""supplier deposit"": 0}",200/200/0,0
+partial,09:00,Recognized balances,public S,,,100/0/100,"{""invoice"": 100, ""supplier deposit"": 0}",{},100/0/100,0
+partial,09:00,Recognized balances,public H,,,200/80/120,"{""deposit"": 200, ""saver bond"": 0}","{""tax"": 80}",200/80/120,0
+partial,11:30,Only 79 accepted,public P,reserves 79,bank bond 79,300/300/0,"{""bullion"": 220, ""tax"": 80, ""transit"": 0}","{""reserves"": 121, ""invoice"": 100, ""bank bond"": 79, ""saver bond"": 0}",300/300/0,0
+partial,11:30,Only 79 accepted,public B,bank bond 79,reserves 79,200/200/0,"{""reserves"": 121, ""bank bond"": 79}","{""deposit"": 200, ""transit"": 0, ""supplier deposit"": 0}",200/200/0,0
+partial,11:30,Only 79 accepted,public S,,,100/0/100,"{""invoice"": 100, ""supplier deposit"": 0}",{},100/0/100,0
+partial,11:30,Only 79 accepted,public H,,,200/80/120,"{""deposit"": 200, ""saver bond"": 0}","{""tax"": 80}",200/80/120,0
+partial,11:58,Instruction rejected,public P,,,300/300/0,"{""bullion"": 220, ""tax"": 80, ""transit"": 0}","{""reserves"": 121, ""invoice"": 100, ""bank bond"": 79, ""saver bond"": 0}",300/300/0,0
+partial,11:58,Instruction rejected,public B,,,200/200/0,"{""reserves"": 121, ""bank bond"": 79}","{""deposit"": 200, ""transit"": 0, ""supplier deposit"": 0}",200/200/0,0
+partial,11:58,Instruction rejected,public S,,,100/0/100,"{""invoice"": 100, ""supplier deposit"": 0}",{},100/0/100,0
+partial,11:58,Instruction rejected,public H,,,200/80/120,"{""deposit"": 200, ""saver bond"": 0}","{""tax"": 80}",200/80/120,0
+partial,12:00,Deadline,public P,,,300/300/0,"{""bullion"": 220, ""tax"": 80, ""transit"": 0}","{""reserves"": 121, ""invoice"": 100, ""bank bond"": 79, ""saver bond"": 0}",300/300/0,0
+partial,12:00,Deadline,public B,,,200/200/0,"{""reserves"": 121, ""bank bond"": 79}","{""deposit"": 200, ""transit"": 0, ""supplier deposit"": 0}",200/200/0,0
+partial,12:00,Deadline,public S,,,100/0/100,"{""invoice"": 100, ""supplier deposit"": 0}",{},100/0/100,0
+partial,12:00,Deadline,public H,,,200/80/120,"{""deposit"": 200, ""saver bond"": 0}","{""tax"": 80}",200/80/120,0
+outage,09:00,Recognized balances,books T,,,100/100/0,"{""cash"": 20, ""tax"": 80, ""transit"": 0}","{""invoice"": 100, ""advance"": 0, ""bank bond"": 0, ""saver bond"": 0}",100/100/0,0
+outage,09:00,Recognized balances,books C,,,220/220/0,"{""bullion"": 220, ""advance"": 0}","{""cash"": 20, ""reserves"": 200}",220/220/0,0
+outage,09:00,Recognized balances,books B,,,200/200/0,"{""reserves"": 200, ""bank bond"": 0}","{""deposit"": 200, ""transit"": 0, ""supplier deposit"": 0}",200/200/0,0
+outage,09:00,Recognized balances,books S,,,100/0/100,"{""invoice"": 100, ""supplier deposit"": 0}",{},100/0/100,0
+outage,09:00,Recognized balances,books H,,,200/80/120,"{""deposit"": 200, ""saver bond"": 0}","{""tax"": 80}",200/80/120,0
+outage,11:30,Funding final,books T,cash 80,advance 80,100/100/0,"{""cash"": 100, ""tax"": 80, ""transit"": 0}","{""invoice"": 100, ""advance"": 80, ""bank bond"": 0, ""saver bond"": 0}",180/180/0,0
+outage,11:30,Funding final,books C,advance 80,cash 80,220/220/0,"{""bullion"": 220, ""advance"": 80}","{""cash"": 100, ""reserves"": 200}",300/300/0,0
+outage,11:30,Funding final,books B,,,200/200/0,"{""reserves"": 200, ""bank bond"": 0}","{""deposit"": 200, ""transit"": 0, ""supplier deposit"": 0}",200/200/0,0
+outage,11:30,Funding final,books S,,,100/0/100,"{""invoice"": 100, ""supplier deposit"": 0}",{},100/0/100,0
+outage,11:30,Funding final,books H,,,200/80/120,"{""deposit"": 200, ""saver bond"": 0}","{""tax"": 80}",200/80/120,0
+outage,11:58,"Reserves transferred, bank holds funds for Treasury",books T,transit 100,cash 100,180/180/0,"{""cash"": 0, ""tax"": 80, ""transit"": 100}","{""invoice"": 100, ""advance"": 80, ""bank bond"": 0, ""saver bond"": 0}",180/180/0,0
+outage,11:58,"Reserves transferred, bank holds funds for Treasury",books C,cash 100,reserves 100,300/300/0,"{""bullion"": 220, ""advance"": 80}","{""cash"": 0, ""reserves"": 300}",300/300/0,0
+outage,11:58,"Reserves transferred, bank holds funds for Treasury",books B,reserves 100,transit 100,200/200/0,"{""reserves"": 300, ""bank bond"": 0}","{""deposit"": 200, ""transit"": 100, ""supplier deposit"": 0}",300/300/0,0
+outage,11:58,"Reserves transferred, bank holds funds for Treasury",books S,,,100/0/100,"{""invoice"": 100, ""supplier deposit"": 0}",{},100/0/100,0
+outage,11:58,"Reserves transferred, bank holds funds for Treasury",books H,,,200/80/120,"{""deposit"": 200, ""saver bond"": 0}","{""tax"": 80}",200/80/120,0
+outage,12:00,Deadline,books T,,,180/180/0,"{""cash"": 0, ""tax"": 80, ""transit"": 100}","{""invoice"": 100, ""advance"": 80, ""bank bond"": 0, ""saver bond"": 0}",180/180/0,0
+outage,12:00,Deadline,books C,,,300/300/0,"{""bullion"": 220, ""advance"": 80}","{""cash"": 0, ""reserves"": 300}",300/300/0,0
+outage,12:00,Deadline,books B,,,300/300/0,"{""reserves"": 300, ""bank bond"": 0}","{""deposit"": 200, ""transit"": 100, ""supplier deposit"": 0}",300/300/0,0
+outage,12:00,Deadline,books S,,,100/0/100,"{""invoice"": 100, ""supplier deposit"": 0}",{},100/0/100,0
+outage,12:00,Deadline,books H,,,200/80/120,"{""deposit"": 200, ""saver bond"": 0}","{""tax"": 80}",200/80/120,0
+outage,09:00,Recognized balances,public P,,,300/300/0,"{""bullion"": 220, ""tax"": 80, ""transit"": 0}","{""reserves"": 200, ""invoice"": 100, ""bank bond"": 0, ""saver bond"": 0}",300/300/0,0
+outage,09:00,Recognized balances,public B,,,200/200/0,"{""reserves"": 200, ""bank bond"": 0}","{""deposit"": 200, ""transit"": 0, ""supplier deposit"": 0}",200/200/0,0
+outage,09:00,Recognized balances,public S,,,100/0/100,"{""invoice"": 100, ""supplier deposit"": 0}",{},100/0/100,0
+outage,09:00,Recognized balances,public H,,,200/80/120,"{""deposit"": 200, ""saver bond"": 0}","{""tax"": 80}",200/80/120,0
+outage,11:30,Funding final,public P,,,300/300/0,"{""bullion"": 220, ""tax"": 80, ""transit"": 0}","{""reserves"": 200, ""invoice"": 100, ""bank bond"": 0, ""saver bond"": 0}",300/300/0,0
+outage,11:30,Funding final,public B,,,200/200/0,"{""reserves"": 200, ""bank bond"": 0}","{""deposit"": 200, ""transit"": 0, ""supplier deposit"": 0}",200/200/0,0
+outage,11:30,Funding final,public S,,,100/0/100,"{""invoice"": 100, ""supplier deposit"": 0}",{},100/0/100,0
+outage,11:30,Funding final,public H,,,200/80/120,"{""deposit"": 200, ""saver bond"": 0}","{""tax"": 80}",200/80/120,0
+outage,11:58,"Reserves transferred, bank holds funds for Treasury",public P,transit 100,reserves 100,300/300/0,"{""bullion"": 220, ""tax"": 80, ""transit"": 100}","{""reserves"": 300, ""invoice"": 100, ""bank bond"": 0, ""saver bond"": 0}",400/400/0,0
+outage,11:58,"Reserves transferred, bank holds funds for Treasury",public B,reserves 100,transit 100,200/200/0,"{""reserves"": 300, ""bank bond"": 0}","{""deposit"": 200, ""transit"": 100, ""supplier deposit"": 0}",300/300/0,0
+outage,11:58,"Reserves transferred, bank holds funds for Treasury",public S,,,100/0/100,"{""invoice"": 100, ""supplier deposit"": 0}",{},100/0/100,0
+outage,11:58,"Reserves transferred, bank holds funds for Treasury",public H,,,200/80/120,"{""deposit"": 200, ""saver bond"": 0}","{""tax"": 80}",200/80/120,0
+outage,12:00,Deadline,public P,,,400/400/0,"{""bullion"": 220, ""tax"": 80, ""transit"": 100}","{""reserves"": 300, ""invoice"": 100, ""bank bond"": 0, ""saver bond"": 0}",400/400/0,0
+outage,12:00,Deadline,public B,,,300/300/0,"{""reserves"": 300, ""bank bond"": 0}","{""deposit"": 200, ""transit"": 100, ""supplier deposit"": 0}",300/300/0,0
+outage,12:00,Deadline,public S,,,100/0/100,"{""invoice"": 100, ""supplier deposit"": 0}",{},100/0/100,0
+outage,12:00,Deadline,public H,,,200/80/120,"{""deposit"": 200, ""saver bond"": 0}","{""tax"": 80}",200/80/120,0

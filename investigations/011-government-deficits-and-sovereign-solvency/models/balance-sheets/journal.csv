@@ -1,0 +1,116 @@
+case,step,holder,issuer,instrument,change
+Household,primary,Treasury,Central bank,TGA,30
+Household,primary,Household,Treasury,bond,30
+Household,primary,Bank,Central bank,reserves,-30
+Household,primary,Household,Bank,deposit,-30
+Household,purchase,Treasury,Central bank,TGA,-50
+Household,purchase,Bank,Central bank,reserves,50
+Household,purchase,Firm,Bank,deposit,50
+Household,tax,Treasury,Central bank,TGA,10
+Household,tax,Bank,Central bank,reserves,-10
+Household,tax,Household,Bank,deposit,-10
+Household,coupon,Treasury,Central bank,TGA,-2
+Household,coupon,Bank,Central bank,reserves,2
+Household,coupon,Household,Bank,deposit,2
+Firm,primary,Treasury,Central bank,TGA,30
+Firm,primary,Firm,Treasury,bond,30
+Firm,primary,Bank,Central bank,reserves,-30
+Firm,primary,Firm,Bank,deposit,-30
+Firm,purchase,Treasury,Central bank,TGA,-50
+Firm,purchase,Bank,Central bank,reserves,50
+Firm,purchase,Firm,Bank,deposit,50
+Firm,tax,Treasury,Central bank,TGA,10
+Firm,tax,Bank,Central bank,reserves,-10
+Firm,tax,Household,Bank,deposit,-10
+Firm,coupon,Treasury,Central bank,TGA,-2
+Firm,coupon,Bank,Central bank,reserves,2
+Firm,coupon,Household,Bank,deposit,2
+Fund,primary,Treasury,Central bank,TGA,30
+Fund,primary,Fund,Treasury,bond,30
+Fund,primary,Bank,Central bank,reserves,-30
+Fund,primary,Fund,Bank,deposit,-30
+Fund,purchase,Treasury,Central bank,TGA,-50
+Fund,purchase,Bank,Central bank,reserves,50
+Fund,purchase,Firm,Bank,deposit,50
+Fund,tax,Treasury,Central bank,TGA,10
+Fund,tax,Bank,Central bank,reserves,-10
+Fund,tax,Household,Bank,deposit,-10
+Fund,coupon,Treasury,Central bank,TGA,-2
+Fund,coupon,Bank,Central bank,reserves,2
+Fund,coupon,Household,Bank,deposit,2
+Bank,primary,Treasury,Central bank,TGA,30
+Bank,primary,Bank,Treasury,bond,30
+Bank,primary,Bank,Central bank,reserves,-30
+Bank,purchase,Treasury,Central bank,TGA,-50
+Bank,purchase,Bank,Central bank,reserves,50
+Bank,purchase,Firm,Bank,deposit,50
+Bank,tax,Treasury,Central bank,TGA,10
+Bank,tax,Bank,Central bank,reserves,-10
+Bank,tax,Household,Bank,deposit,-10
+Bank,coupon,Treasury,Central bank,TGA,-2
+Bank,coupon,Bank,Central bank,reserves,2
+Bank,coupon,Household,Bank,deposit,2
+Overseas investor,primary,Treasury,Central bank,TGA,30
+Overseas investor,primary,Overseas investor,Treasury,bond,30
+Overseas investor,primary,Bank,Central bank,reserves,-30
+Overseas investor,primary,Overseas investor,Bank,deposit,-30
+Overseas investor,purchase,Treasury,Central bank,TGA,-50
+Overseas investor,purchase,Bank,Central bank,reserves,50
+Overseas investor,purchase,Firm,Bank,deposit,50
+Overseas investor,tax,Treasury,Central bank,TGA,10
+Overseas investor,tax,Bank,Central bank,reserves,-10
+Overseas investor,tax,Household,Bank,deposit,-10
+Overseas investor,coupon,Treasury,Central bank,TGA,-2
+Overseas investor,coupon,Bank,Central bank,reserves,2
+Overseas investor,coupon,Household,Bank,deposit,2
+Foreign authority,primary,Treasury,Central bank,TGA,30
+Foreign authority,primary,Foreign authority,Treasury,bond,30
+Foreign authority,primary,Foreign authority,Central bank,official balance,-30
+Foreign authority,purchase,Treasury,Central bank,TGA,-50
+Foreign authority,purchase,Bank,Central bank,reserves,50
+Foreign authority,purchase,Firm,Bank,deposit,50
+Foreign authority,tax,Treasury,Central bank,TGA,10
+Foreign authority,tax,Bank,Central bank,reserves,-10
+Foreign authority,tax,Household,Bank,deposit,-10
+Foreign authority,coupon,Treasury,Central bank,TGA,-2
+Foreign authority,coupon,Bank,Central bank,reserves,2
+Foreign authority,coupon,Household,Bank,deposit,2
+Central bank,primary,Treasury,Central bank,TGA,30
+Central bank,primary,Central bank,Treasury,bond,30
+Central bank,purchase,Treasury,Central bank,TGA,-50
+Central bank,purchase,Bank,Central bank,reserves,50
+Central bank,purchase,Firm,Bank,deposit,50
+Central bank,tax,Treasury,Central bank,TGA,10
+Central bank,tax,Bank,Central bank,reserves,-10
+Central bank,tax,Household,Bank,deposit,-10
+Central bank,coupon,Treasury,Central bank,TGA,-2
+Central bank,coupon,Bank,Central bank,reserves,2
+Central bank,coupon,Household,Bank,deposit,2
+roll,primary,Treasury,Central bank,TGA,30
+roll,primary,Fund,Treasury,bond,30
+roll,primary,Bank,Central bank,reserves,-30
+roll,primary,Fund,Bank,deposit,-30
+roll,redeem,Treasury,Central bank,TGA,-30
+roll,redeem,Bank,Central bank,reserves,30
+roll,redeem,Household,Bank,deposit,30
+roll,redeem,Household,Treasury,bond,-30
+OMO,secondary,Household,Treasury,bond,-20
+OMO,secondary,Central bank,Treasury,bond,20
+OMO,secondary,Bank,Central bank,reserves,20
+OMO,secondary,Household,Bank,deposit,20
+bank funding,loan,Central bank,Bank,advance,40
+bank funding,loan,Bank,Central bank,reserves,40
+bank funding,deposit creation,Bank,Firm,loan,40
+bank funding,deposit creation,Firm,Bank,deposit,40
+bank funding,primary,Treasury,Central bank,TGA,40
+bank funding,primary,Firm,Treasury,bond,40
+bank funding,primary,Bank,Central bank,reserves,-40
+bank funding,primary,Firm,Bank,deposit,-40
+money,advance,Central bank,Treasury,credit,60
+money,advance,Treasury,Central bank,TGA,60
+money,transfer,Treasury,Central bank,TGA,-100
+money,transfer,Bank,Central bank,reserves,100
+money,transfer,Household,Bank,deposit,100
+money,interest on reserves,Bank,Central bank,reserves,3
+earnings,internal coupon,Treasury,Central bank,TGA,-5
+earnings,remit,Treasury,Central bank,TGA,5

@@ -1,0 +1,2 @@
+# Price or shortage
+If all public payments are in the issued unit but producers depend on imported kits, doubling the exchange price from 1 to 2 halves kits bought with 100 unless importers raise funds. A foreign obligation to deliver 100 kits cannot be met by offering 50. Domestic invoices can still settle. [Delivery threshold](../../audits/institutional-audit.md) and [checks](../../verification/logs/results.log).

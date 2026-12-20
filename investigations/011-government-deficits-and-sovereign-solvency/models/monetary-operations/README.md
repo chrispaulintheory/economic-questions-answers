@@ -1,0 +1,2 @@
+# Monthly checks
+[Reconstruction](../../verification/tests/transactions.py) runs the contract paths through separate Treasury, monetary authority, commercial bank and private saver accounts, printing the central example. Starting central claim equals opening reserves as a balancing asset proxy. Treasury covers reserve interest and the bank passes it through. Sale discount booked as a face-value adjustment in net claims. TGA closes at zero. No extraordinary bridge was required in these paths. See the separate multi-holder [journal](../balance-sheets/journal.csv).

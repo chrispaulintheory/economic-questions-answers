@@ -1,0 +1,12 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+.lake/
+*.olean
+*.ilean
+node_modules/
+.env
+*.zip
+*.pdf
+*.epub

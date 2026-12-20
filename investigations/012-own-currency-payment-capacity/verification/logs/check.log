@@ -1,0 +1,4 @@
+A all 9261 triples 0..20
+invalid requests, duplicate funding, authorization, timing, fees, FX, real and future values OK
+B/C contexts, candidates, admissible, paid 576 36864 6912 352
+site fixtures {'A': 80, 'C': 12, 'D': 132, 'F': 1800}

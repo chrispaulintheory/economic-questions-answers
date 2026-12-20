@@ -1,0 +1,52 @@
+'Bills.beforeFirstMaturity' depends on axioms: [propext, Quot.sound]
+'Bills.overnightPrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bills.permanent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bills.bankBridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bills.firstDeadline' depends on axioms: [propext, Quot.sound]
+'Bills.competitivePar' depends on axioms: [propext, Quot.sound]
+'Bills.parChoice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bills.zeroFunding' depends on axioms: [propext, Quot.sound]
+'Bills.postings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bills.redemption' depends on axioms: [propext]
+'Bills.extendWindow' depends on axioms: [propext, Quot.sound]
+'Bills.turnover' depends on axioms: [propext, Quot.sound]
+'Bills.windowMono' depends on axioms: [propext, Quot.sound]
+'Bills.windowBound' depends on axioms: [propext, Quot.sound]
+'Bills.funded' depends on axioms: [propext, Quot.sound]
+'Bills.ledger' depends on axioms: [propext, Quot.sound]
+'Bills.cashTest' depends on axioms: [propext, Quot.sound]
+'Bills.zeroTotal' depends on axioms: [propext]
+'Bills.auctionTest' depends on axioms: [propext, Quot.sound]
+'Bills.noNewFunding' depends on axioms: [propext, Quot.sound]
+'Bills.boundedFailure' depends on axioms: [propext, Quot.sound]
+'Bills.rollRule' depends on axioms: [propext, Quot.sound]
+'Bills.billsOnly' depends on axioms: [propext, Quot.sound]
+'Bills.debtOutstanding' depends on axioms: [propext, Quot.sound]
+'Bills.failedRollover' depends on axioms: [propext, Quot.sound]
+'Bills.buyerIndependent' depends on axioms: [propext, Quot.sound]
+'Bills.noSecurities' depends on axioms: [propext, Quot.sound]
+'Bills.minimumDraw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FedPurchases.cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FedPurchases.zeroRetention' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FedPurchases.noPlacement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FedPurchases.exampleCases' depends on axioms: [propext, Classical.choice, Quot.sound]
+912796GX1 91 days, verified price 100.000000
+912796GY9 91 days, verified price 99.996208
+28-week cases with 7 active dates: 32768 feasible: 3956
+4-week cases including receipts: 8192
+40 weeks x 3 regimes, ending deposits: 100
+131 weeks x 3 regimes, ending deposits: 131
+27 weeks x 3 regimes, ending deposits: 0
+1040 weeks x 3 regimes, ending deposits: 19744
+bank week transfer mature issue draw stock reserves deposits
+0 100 0 100 0 100 0 100
+13 0 100 100 0 100 0 100
+26 0 100 100 0 100 0 100
+switch week transfer mature issue draw stock reserves deposits
+0 100 0 100 0 100 0 100
+13 0 100 0 100 0 100 100
+26 0 0 0 0 0 100 100
+signed posting identities: 7168
+28 theorems checked, foundations: ['Classical.choice', 'Quot.sound', 'propext']
+78125 one-date capacity combinations verified, 29371 feasible
+4 proofs, foundations: ['Classical.choice', 'Quot.sound', 'propext']

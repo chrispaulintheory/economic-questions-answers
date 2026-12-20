@@ -1,0 +1,16 @@
+#print axioms Price.exactTest
+#print axioms Price.gap
+#print axioms Price.localShift
+#print axioms Price.weakPrice
+#print axioms Price.quantity
+#print axioms Price.relationPrice
+#print axioms Price.relationStrict
+#print axioms Price.profitOrder
+#print axioms Price.conventional
+#print axioms Price.horizontal
+#print axioms Price.descending
+#print axioms Price.risingDemand
+#print axioms Price.profitIdentity
+#print axioms Price.linearBest
+#print axioms Price.allSigns
+#print axioms Price.cycle

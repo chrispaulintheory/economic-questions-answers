@@ -1,0 +1,12 @@
+36 exact affine cases through 80 including signed net balances
+5 percent real growth, stable half, 80 exact steps
+PV residual with variable rates for 0,1,5,60 dates
+tax gap, control, impaired asset OK
+nominal demand capacity output price 110 120 110 1
+nominal demand capacity output price 110 100 100 11/10
+nominal demand capacity output price 110 80 80 11/8
+closed demand saving propensity, income, balanced 1/5 670 520
+closed demand saving propensity, income, balanced 1/2 280 220
+closed demand saving propensity, income, balanced 1 150 120
+FX price 1 to 2, importer dollars 100, imported kits 100 50
+51005 attainable draw edge tests

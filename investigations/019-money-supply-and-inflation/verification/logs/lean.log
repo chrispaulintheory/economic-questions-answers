@@ -1,0 +1,13 @@
+Lean (version 4.31.0, x86_64-apple-darwin24.6.0, commit 68218e876d2a38b1985b8590fff244a83c321783, Release)
+'Money.up' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Money.down' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Money.flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Money.ratio' depends on axioms: [propext, Quot.sound]
+'Money.proportional' depends on axioms: [propext, Quot.sound]
+'Money.counter' does not depend on any axioms
+'Money.level' does not depend on any axioms
+'Money.continued' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Money.fast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Money.swap' depends on axioms: [propext, Quot.sound]
+'Money.same' depends on axioms: [propext, Quot.sound]
+'Money.divergence' does not depend on any axioms

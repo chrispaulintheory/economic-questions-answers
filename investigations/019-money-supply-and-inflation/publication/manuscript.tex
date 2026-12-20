@@ -1,0 +1,452 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,graphicx,setspace}
+\usepackage[round,authoryear]{natbib}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xurl}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\setlength{\parindent}{1.3em}
+\setlength{\parskip}{0pt}
+\setlength{\emergencystretch}{2em}
+\newtheorem{proposition}{Proposition}
+\newtheorem{example}{Example}
+\newcommand{\R}{\mathbb R}
+\newcommand{\dd}{\mathrm d}
+\title{Money Growth, Inflation and Bank Asset Substitution\\[4pt]
+\large Balance-sheet incidence, conditional neutrality and observational evidence}
+\author{}
+\date{}
+\begin{document}
+\maketitle
+\vspace{-2em}
+\begin{abstract}
+The inflationary implications of monetary expansion depend on the monetary aggregate, the operation generating it and the response of expenditure and output. This paper studies a specific counterfactual: after identical government payments have settled, a central bank exchanges zero-yield, thirteen-week Treasury bills held by banks for non-interest-bearing reserves. A stock-flow-consistent construction separates the financing of payments from additional fiscal expenditure and bank lending. A sufficient condition for identical price paths is that a common state transition depends on the two bank assets exclusively through their combined par value. Settlement and collateral constraints can break this equivalence in opposite directions. A separate auction model demonstrates observational equivalence between money-driven spending and accommodation of predetermined expenditure, even with constant measured velocity. Revised US annual data for 1960--2024 reject deterministic short-horizon money--consumer-price sign implications; nevertheless, lagged M2 improves a simple inflation forecast over the full evaluation window. International data show positive average broad-money growth relative to real output in 22 of 23 complete sustained high-inflation episodes and all 11 complete episodes lasting at least a decade. These descriptive results support a qualified long-horizon monetary relationship. They leave the causal effect of the specified portfolio substitution unidentified. Selected discrete mathematical propositions are machine-checked.
+\end{abstract}
+\noindent\textbf{Keywords:} money growth, inflation, bank reserves, monetary transmission, endogenous money
+
+\noindent\textbf{JEL classification:} E31, E41, E52
+\onehalfspacing
+\renewcommand{\topfraction}{0.88}
+\renewcommand{\bottomfraction}{0.78}
+\renewcommand{\textfraction}{0.10}
+\renewcommand{\floatpagefraction}{0.78}
+\section{Introduction}
+Increases in the stock of money occur through different financial transactions. A central bank purchase from a depository institution increases that institution's reserve balance. A purchase from a nonbank normally also increases the seller's deposit. A government transfer and a bank loan can produce the same immediate deposit increment, although their consequences for the recipient's liabilities and net financial position differ. The question considered here is how these differences affect the conditions under which monetary growth raises the general price level.
+
+A particularly informative comparison begins after the recipients of an identical stream of Treasury payments have been credited. Suppose short-term government debt is issued at par with thirteen weeks to maturity, overnight and bill yields are zero, and a central bank subsequently purchases the bills from banks. Can the substitution of reserves for bills change the path of goods prices when public expenditure, taxes and administered rates are common? This question has affinities with the literature on the irrelevance of open-market operations \citep{wallace1981,eggertsson2003}, and arises explicitly in policy proposals associated with modern monetary theory (MMT) \citep{mosler2010,mosler2024}. Payment settlement, instrument substitutability and actual demand for output must all be examined.
+
+This article develops three connected contributions. First, it constructs a dated, paired balance-sheet comparison in which short-bill placement, redemption and central-bank reinvestment are reconciled while household payments are held fixed. It provides an explicit sufficient condition on decision rules for price-path invariance, together with admissible examples in which settlement or collateral services reverse the sign of the effect. The condition is applicable to recursive transitions incorporating histories, inventories and delays. Its economic content lies in the restriction on asset services; the induction itself is elementary. Second, a budget-constrained trading model connects the balance-sheet experiment to spending and production, comparing identical monetary increments delivered through different operations. An observational-equivalence construction isolates the identification problem even when measured income velocity is stable. Third, a reproducible descriptive assessment examines both directions of the money--price relationship, including fixed-horizon US sign comparisons, an expanding-window forecast and international high-growth spells with incomplete observations retained.
+
+Several elements of the argument are established economics. The equation of exchange and its growth-rate decomposition have a long history; the possible dependence of monetary transmission on real capacity, money demand, institutional arrangements and expectations is well documented. Cross-country evidence that the long-run relationship is especially strong in high-inflation regimes also precedes this study \citep{degrauwe2005,borio2023}. The incremental contribution offered here is the integration of a dated institutional comparison with a recursive invariance restriction, explicit countermodels and a transparent finite-horizon empirical stress test. Priority for any of these individual constructions has not been established. The empirical component does not estimate the causal parameter of the proposed intervention.
+
+The analysis addresses five propositions separately: monetary growth sufficient for rising prices, monetary growth necessary for rising prices, the long-horizon relation, the effect of a specified intervention, and neutrality of the asset exchange. The first two unconditional propositions fail in the admitted model class. A precise conditional version of each survives. The long-horizon evidence is particularly relevant to assessing the strongest monetarist formulation.
+
+\section{Literature and analytical context}
+\subsection{The quantity theory and monetary demand}
+\citet[chaps. II--III and VIII--IX]{fisher1922} derived the exchange relation from payments for transactions, explicitly distinguishing circulating money and transferable bank deposits and their respective turnover rates. His argument about the normal proportional effect of doubling money presupposes corresponding behavior of deposits and little lasting change in turnover and trade. His discussion allows deviations during transition. Transaction volume includes trades intermediate to final production; the modern nominal-income equation changes the domain. A theorem with real GDP on the right-hand side therefore requires an exactly matched measure of nominal GDP and its implicit price index.
+
+\citet{friedman1956} treats the quantity theory primarily as a theory of demand for balances, relating holdings to wealth and alternative returns. Stability of a demand function permits velocity to vary as its arguments vary. In his later lecture \citep{friedman1970}, the stronger inflation proposition concerns a monetary quantity expanding more rapidly than real output over long horizons, with variable delays and short-run real effects. This is a considerably more demanding empirical target than a same-year positive correlation. An unanticipated supply innovation that leaves desired real balances and long-run productive possibilities unchanged can generate sustained nominal adjustment. The empirical question is whether these conditions, including the independence of supply innovations, actually hold.
+
+\citet{degrauwe2005} report a positive but nonproportional long-run money--inflation relation across approximately 160 countries, driven heavily by high-inflation observations. \citet{borio2023} similarly emphasize inflation-regime dependence and the forecasting information in money growth during the pandemic. These findings motivate the present emphasis on spells of persistent expansion or inflation and comparisons with lower-inflation blocks. A selected high-inflation episode is an informative test of a deterministic restriction, but its frequency cannot be read as an unconditional probability.
+
+\subsection{Asset substitution, endogenous credit and effective demand}
+Open-market irrelevance has an established theoretical pedigree. \citet{wallace1981} studies government portfolio changes compatible with a common fiscal policy in a competitive, perfect-foresight environment. His irrelevance result concerns equilibrium allocations and prices under restrictions that preserve feasible individual choices. In an intertemporal monetary model, \citet{eggertsson2003} show how exchanges at the zero bound can be ineffective conditional on unchanged expectations about policy, while credible future commitments can matter. The present transition restriction expresses a related sufficient condition at the level of a dated bank balance sheet and pricing process. It is weaker in its requirements on the functional form of adjustment, but it assumes a decision-relevant equivalence that a structural equilibrium model would need to derive. No generalization of either prior irrelevance theorem is claimed. The asset-pricing evidence of \citet{krishnamurthy2012} documents safety and liquidity services in demand for Treasury debt, reinforcing the need to specify the service attributes of the positions exchanged.
+
+Post-Keynesian analyses emphasize endogenous credit money and the role of bank accommodation. As reviewed by \citet{palley2013}, the horizontalist approach associated with Basil Moore locates monetary expansion in demand for bank credit; a structuralist formulation also allows balance sheets, funding costs and portfolio preferences to constrain accommodation. The stock-flow-consistent fiscal model of \citet{godley2007} exemplifies the integration of monetary accounting with behavior and production in Post-Keynesian analysis. The present ledger follows this broad tradition, concentrating on the explicitly timed asset exchange and alternative short-run spending closures. The institutional analysis of \citet{mcleay2014} explains the paired creation of loans and deposits, the destruction of deposits upon principal repayment and constraints on bank lending. The latter is a description of the UK financial system with implications for analogous deposit accounting, rather than a complete description of US banking. Reserve supply, credit supply and liability management may interact. The existence of endogenous deposits permits reverse causality from desired nominal purchases and working-capital needs to observed money balances.
+
+\citet[chap. 21]{keynes1936} distinguishes the links from money and liquidity preference to interest, investment, effective demand, output and costs. Heterogeneous capacity and different short-run supply elasticities allow rising prices before economy-wide full employment. The trading model below isolates the expenditure-to-output margin; it abstracts from many of these channels. Modern accounts of pandemic inflation also give an important role to supply disruptions, commodity prices, changing expenditure composition, wage adjustment and labor-market tightness \citep{bernanke2023}. In a distinct mechanism, \citet{lorenzoni2023} model inflation arising through incompatible distributive claims and asynchronous adjustment of prices. Rising nominal quotes in a monetary economy require a compatible spending or rationing closure if sales are to continue. Monetary accommodation can propagate an initiating nonmonetary shock.
+
+\subsection{MMT and issuer-price anchors}
+\citet{mosler2010} argues that reserves and short government securities can be extremely close substitutes and emphasizes term-structure and expectations effects in quantitative easing. His later proposal combines a short-maturity issuance regime with favorable bank credit terms \citep{mosler2024}. This motivates the specific institutional counterfactual. The substantive MMT argument is strongest when consolidated public liabilities offer the same decision-relevant services and fiscal flows are fixed. It is compatible with the proposition below under those conditions. The invariance of a consolidated liability total alone cannot establish these conditions for each holder.
+
+A further argument in \citet[slide 41]{mosler2012} relates the currency's value to the issuer's spending prices and lending terms. A standing public purchase offer can furnish a floor for an eligible, homogeneous good when sales can be redirected without cost. It allows higher privately paid prices under scarcity. A matching, credible and unlimited public sale offer at the same price supplies a ceiling. Productivity, markups, import costs and relative-price weights mediate transmission of a public wage or procurement price to a general price index. Thus an administered nominal anchor may be important without completely determining the aggregate. The comparison here is restricted to the specific portfolio claim and price-anchor mechanism, leaving other MMT propositions outside its scope.
+
+\section{Definitions and theoretical framework}
+Fix the currency, institutional boundary, transaction domain and time interval. Currency held by the public, reserve balances held at the central bank by eligible institutions, and bank deposits held by customers are distinct claims. The US monetary base includes currency in circulation (including bank vault cash) and reserve balances. M2 includes eligible deposits, currency and specified liquid saving instruments and retail money fund shares. Bills are Treasury liabilities with distinct maturity, holder and marketability characteristics. Including nonbank bills with deposits produces a different aggregate from M2. A sale at par can leave the combined financial claims of a nonbank seller unchanged while altering immediate deposit access. A loan raises gross claims and liabilities. Wealth includes nonfinancial assets and net liabilities, whereas expenditure is a flow.
+
+Let $M_t>0$ be the average stock in a period, $E_t>0$ nominal expenditure in a matching domain and $Y_t>0$ its real volume. Define
+\begin{equation}
+ V_t=E_t/M_t,\quad P_t=E_t/Y_t,\quad M_tV_t=P_tY_t. \label{eq:identity}
+\end{equation}
+Here $V_t$ is an income velocity when $E_t$ is nominal GDP and $Y_t$ is consistently measured real GDP. This is an identity under the definitions. Independent restrictions on the demand for money or the spending process supply behavioral content. With an arbitrary positive sequence of $(P_t,Y_t,M_t)$, the residual $P_tY_t/M_t$ always satisfies the identity.
+
+Inflation is $\pi_t=\log(P_t/P_{t-1})$ and acceleration is $\pi_t-\pi_{t-1}$. A level shift can have lasting purchasing-power effects with inflation subsequently zero. Sustained positive average inflation is distinct from positive inflation at every sufficiently late date. For interventions $A$ and $B$ on a common initial state, a causal comparison involves $\log(P_t^A/P_t^B)$; a rate effect is the change in that relative price across dates.
+
+Aggregating multiple goods requires a measurement rule. In a two-good example prices change from $(2,2)$ to $(4,1)$; initial and final baskets are $(3,1)$ and $(1,3)$. The Laspeyres index is $13/8$, whereas the Paasche index is $7/8$. The example needs no assumption about consumer optimality. CPI-U, PCE prices and the GDP deflator have different weights, coverage and formulas \citep{blscpi,beapce}. In particular, the PCE price index includes more expenditures made on behalf of consumers; the GDP deflator measures domestic production, including exports and excluding imports directly. Gains on existing financial assets are distinct from current production. In the theoretical models below there is a single good, so index aggregation is trivial. Empirical CPI evidence assesses a consumer-price relationship and cannot be inserted mechanically in \eqref{eq:identity} with real GDP.
+
+\section{Mathematical propositions}
+\subsection{Finite changes and the limiting restriction}
+\begin{proposition}[Exact sign and proportionality]\label{prop:finite}
+For any two observations satisfying \eqref{eq:identity}, with strictly positive factors, $P_1>P_0$ if and only if $M_1 V_1 Y_0>M_0 V_0 Y_1$. The analogous equivalences hold for equality and the reverse inequality. Furthermore, $P_1/P_0=M_1/M_0$ if and only if $V_1/V_0=Y_1/Y_0$.
+\end{proposition}
+\begin{proof}
+Write $G_X=X_1/X_0$. Dividing the two identities yields $G_P=G_MG_V/G_Y$. Since $Y_0,Y_1,M_0,M_1$ are positive, cross multiplication preserves inequalities, and $G_P=G_M$ is equivalent to $G_V=G_Y$.
+\end{proof}
+For ordinary growth rates $g_X=G_X-1$, the exact result is
+\[
+g_P=\frac{g_M+g_V+g_Mg_V-g_Y}{1+g_Y}.
+\]
+Log differences add exactly. Fixed positive output and velocity are jointly sufficient for proportionality, but their individual constancy is unnecessary. If output grows at least as fast as money and velocity is fixed, prices cannot rise. If output is nondecreasing and velocity is fixed, a price rise requires money growth. A falling output or increasing turnover supplies a counterexample to unconditional necessity. These deductions exclude zero denominators and unexecuted quotes.
+
+Define $\bar x_n=n^{-1}\sum_{t=1}^{n}\Delta\log X_t$ for each positive series.
+\begin{proposition}[Average growth]\label{prop:long}
+The difference between average log inflation and average excess money growth vanishes as $n\to\infty$ if and only if $\log(V_n/V_0)=o(n)$. If $0<L\le V_t\le U<\infty$ for every $t$, the absolute difference is bounded by $\log(U/L)/n$.
+\end{proposition}
+\begin{proof}
+Summing the log of \eqref{eq:identity} telescopes:
+\begin{equation}
+\bar p_n=\bar m_n-\bar y_n+n^{-1}\log(V_n/V_0).
+\label{eq:long}
+\end{equation}
+The stated equivalence and bound follow directly.
+\end{proof}
+If excess average growth tends to $d>0$ and the velocity condition holds, average inflation tends to $d$. If limiting average real output growth exists and is nonnegative, a positive limiting average inflation rate then requires a positive limiting average money growth rate. This does not imply convergence of annual inflation, nor positivity in every year. Alternating log inflation of three and minus one percentage points has a positive mean. Sublinear cumulative velocity change is necessary and sufficient for asymptotic equality of averages for the matched domain, and may be unnecessary for a particular sign. Bounds on the level of velocity are sufficient rather than indispensable. A constant stock, bounded velocity and real volume bounded away from zero preclude a positive lower limit of average inflation. Relaxing the latter restrictions can admit counterpaths, with important economic limitations.
+
+\subsection{A structural spending rule and nonidentification}
+Consider a unit mass of buyers with an aggregate budget $s_t M_t$, where $0<s_t\le1$. A fresh quantity $K_t>0$ of a divisible perishable good sells in a uniform-price auction. Buyers commit their bids before the price is observed; the issuer's monetary increment precedes bidding and sellers return receipts to the buyer sector afterward as income. Assume no other offset to buyers' balances. This is a market-clearing allocation rule.
+\begin{proposition}[Intervention effect in a clearing market]\label{prop:auction}
+The unique positive clearing price is $p_t=s_tM_t/K_t$. For two feasible interventions with the indicated common-price rule, $p_t^A>p_t^B$ if and only if $s_t^AM_t^AK_t^B>s_t^BM_t^BK_t^A$.
+\end{proposition}
+\begin{proof}
+Unit orders are $s_tM_t/p$, strictly decreasing from infinity to zero over positive prices. Setting them equal to $K_t$ gives a unique root. Positivity permits cross multiplication.
+\end{proof}
+The result holds before calculating retrospective velocity. An unexpected addition holding $s$ and $K$ fixed increases price proportionately. When $K$ expands proportionately, the same policy leaves price constant. The model does not establish convergence to the auction price under another adjustment mechanism.
+
+For example, start from $(M,K,s)=(20,10,1/2)$. A permanent step to $M=24$ at fixed capacity raises price from one to 1.2 once. With $a=1.1$, money growing as $20a^t$ and capacity as $10a^t$ yields flat prices for every $t$; capacity $10a^{2t}$ yields falling prices despite ongoing monetary expansion. At fixed money and $K_t=10/a^t$, price grows at ten percent per period. Capacity tends to zero, making this last example of limited relevance to a growing economy. A second fixed-money construction uses increasingly frequent intra-period settlement and income recycling: one dollar finances each of $2^t$ sales of $2^{-t}$ goods, hence $Y=1$, $E=P=2^t$. This requires unbounded turnover. A one-time reduction to eight units at fixed money raises price to 1.25; a subsequent loan of five dollars can replenish a desired cash buffer of twenty real units at that quote, while predetermined orders remain ten dollars. In that sequence the price increase precedes deposit creation.
+
+\begin{example}[Observational equivalence]\label{ex:equiv}
+Let $u_t=10+t$ and $K=10$. In economy A policy sets $M_t=2u_t$, with buyers bidding $M_t/2$. In economy B agents plan nominal purchases $u_t$, desire a buffer $2u_t$, and the issuer accommodates this demand. Buyers bid $\min\{u_t,M_t\}$. The two models share the entire observed path $M_t=2u_t$, $E_t=u_t$, $Y_t=10$, $p_t=u_t/10$ and $V_t=1/2$. A surprise addition taking balances to $4u_t$ with other conditions held fixed doubles bids in A and leaves bids unchanged in B.
+\end{example}
+No observation from the common path, including perfect proportionality or constant velocity, distinguishes these responses. The models require different behavioral rules off the observed path. Permanent additional buffers can be held idle in B. Both paths can be implemented with an accommodation rule or transfers in an idealized issuer regime. The construction is a logical identification failure, with no estimate of its prevalence. A comparison that varies balances independently of anticipated spending and holds policy signals constant would discriminate between the two rules.
+
+A base-period rise can also differ from a treatment effect. From the same initial example, if capacity expands to twelve, the untreated price is $5/6$ and a four-dollar addition at unchanged $s$ yields one. A positive effect accompanies zero observed inflation. Conversely, if capacity falls to eight, untreated price is $5/4$, but an addition accompanied by an increase in desired holding ($s=3/8$) yields $9/8$. Observed inflation is positive although the package's effect is negative. The offsetting behavioral change is essential to the latter example.
+
+\section{Institutional comparison and stock-flow-consistent experiments}
+\subsection{Settlement of identical government payments}
+Consider a hypothetical US regime that pays all authorized nominal dollar obligations on schedule, with zero overnight and reserve remuneration rates and only par thirteen-week bills for new issues. Legacy obligations, if present, are included in common payments. Assume sufficient authorization, a willing pooled banking sector, intraday credit, and timely settlement. The par bill price is an independent condition; a zero overnight quote does not itself guarantee it or any placement capacity.
+
+Take one hundred dollars of authorized transfers with no opening Treasury cash or taxes. A bank borrows reserves from the central bank, purchases a new bill, Treasury pays the recipient and the bank repays its bridge advance. The resulting asset and liability entries are displayed in Table~\ref{tab:sequence}. The recipient's deposit already exists when the later central-bank purchase occurs. The final operation exchanges two bank assets of equal book value and leaves customer deposits unchanged. When a household is instead the seller, the bank credits a deposit against receipt of reserves, and the household surrenders the bill. At par neither seller realizes a capital gain. A government transfer adds private net financial claims absent offsets; a bank loan raises deposits and private debt together. Consolidating the Treasury and central bank cancels the Treasury account and central-bank-held bills. Consolidating the entire private sector also cancels the deposit and loan relations within it; the individual budgets and settlement capabilities remain relevant.
+
+\begin{table}[htbp]
+\centering
+\caption{Illustrative settlement of a transfer and subsequent bank asset exchange}\label{tab:sequence}
+\small
+\begin{tabular}{lrrrrr}
+\toprule
+Stage & Treasury & Bank & Bank debt & Bank & Recipient\\
+ & cash & reserves & to Fed & bills & deposit\\
+\midrule
+Opening &0&0&0&0&0\\
+Bridge advance &0&100&100&0&0\\
+Primary issue &100&0&100&100&0\\
+Transfer settles &0&100&100&100&100\\
+Advance repaid &0&0&0&100&100\\
+Fed buys bill &0&100&0&0&100\\
+\bottomrule
+\end{tabular}
+\par\smallskip\footnotesize Notes: Dollar balances for the incremental positions. Treasury owes 100 bill principal after issuance. In the last row the Federal Reserve holds the bill and owes the reserves; the private bank owes the deposit. No second credit to Treasury occurs.
+\end{table}
+
+At each cutoff let $p$ denote other payments, $c$ available cash after receipts, $m$ maturing face, $r$ the part already held and actually exchanged by the central bank, $d$ attainable primary placement, $h$ outside retention capacity and $f$ post-placement purchase capacity of the central bank. Nonnegative, jointly executable capacities are assumed; all amounts can be divided into common whole-dollar units. A new sale $x$ must satisfy $x\le d$, $x\le h+f$ and $p+m\le c+r+x$.
+\begin{proposition}[Dated feasibility]\label{prop:cutoff}
+A plan satisfying these conditions with a valid exchange exists if and only if
+\[
+r\le m,\qquad p+m\le c+r+\min(d,h+f).
+\]
+\end{proposition}
+\begin{proof}
+Necessity follows from the sale bounds and the principal outstanding. For sufficiency take $x=\max(0,p+m-c-r)$, retain $\min(x,h)$ and resell the balance. The latter is at most $f$, and the initial sale is at most $d$. The timing and facility assumptions deliver settlement by the deadline.
+\end{proof}
+This inherited cash condition shows where the monetary comparison presumes payment feasibility. Central-bank exchange rolls principal but provides no additional Treasury cash for other payments. With full exchange and no private retention the fresh cash shortfall must be both placeable and purchasable.
+
+A preserved 41-week simulation pairs two paths starting with 80 in bank reserves, 280 in deposits and equal private wealth. Each week collects two, pays six and refinances all program maturities. Retention requires gross new placement of four, eight, twelve and sixteen at weeks 0, 13, 26 and 39. Full central-bank exchange requires fresh placement and resale of four per week; past principal is reinvested. At week 39 both paths have deposits of 440. The retention bank holds 160 program bills and 80 reserves, while the resale bank holds 240 reserves. Closing Treasury cash is zero. This computation tracks each maturity once.
+
+Existing US rules distinguish primary Treasury placement, open-market purchases under section 14(b) of the Federal Reserve Act, and rollovers of the Federal Reserve's maturing holdings \citep{fedact,nyfedroll}. Central-bank advances to banks are distinct from direct Treasury credit and subject to terms. The counterfactual presumes access to free bridge credit and sufficient par purchases, which do not follow from present institutional arrangements. The model uses no Treasury overdraft. A policy transition, debt management and legal availability of the particular facilities would require separate institutional research.
+
+\subsection{A sufficient condition for price-path invariance}
+\begin{proposition}[Conditional neutrality of the par bank swap]\label{prop:swap}
+At each date $t$, bank reserves and bills are $R_t,B_t\ge0$. A feasible purchase $x_t\in[0,B_t]$ changes them to $(R_t+x_t,B_t-x_t)$. Suppose the relevant nonportfolio state $z_0$ is common, and the two paths share a deterministic dated transition
+\[
+z_{t+1}=F_t(z_t,R_t+B_t,\epsilon_t)
+\]
+and price observation $P_t=H_t(z_t)$, with common shocks $\epsilon_t$ and the same combined asset input at each date. Then $P_t$ is common to both paths for every date.
+\end{proposition}
+\begin{proof}
+For all feasible $x_t$, $(R_t+x_t)+(B_t-x_t)=R_t+B_t$. By induction from the common initial state, the common transition receives identical arguments at each step. Hence the state paths coincide, as do their price observations.
+\end{proof}
+The state may include histories, expectations, inventories and contract terms. This sufficient condition requires equivalence in decision-relevant services, including funding and collateral possibilities, distribution of income, information and access to alternative assets. If a swap changes future fiscal policy or perceived risk, the common-transition restriction fails. Identical price outcomes can also arise from different states. At the outcome level with matched positive expenditure and volume, $P^A_t=P^B_t$ is equivalent to $E^A_tY^B_t=E^B_tY^A_t$. This outcome identity provides no ex ante restrictions.
+
+A simple violation retains eight units and eight dollars of baseline bids. Suppose a marginal four-dollar loan finances additional goods and can settle an external payment only with same-day free reserves. Selling a four-dollar bill permits the loan when the bill could not have settled in time. Prices under the clearing auction are one if retained and 1.50 if exchanged. If instead the bank requires that very bill as eligible collateral for a fully drawn four-dollar funding line, and reserves fail to qualify for that line, the price ordering reverses. The alternative constraint must actually bind; these are specified countermodels. Equal yield and equal par net wealth alone therefore do not imply neutrality or a signed effect. Table~\ref{tab:channels} gives additional separately varied rules.
+
+\begin{table}[htbp]
+\centering
+\caption{Hypothetical deviations from neutral bank asset substitution}\label{tab:channels}
+\small
+\begin{tabular}{p{0.60\linewidth}rr}
+\toprule
+Marginal decision rule & Bill retained & Reserve held\\
+\midrule
+Equal services, unchanged orders &1.00&1.00\\
+Bill alone eligible for four-dollar funding line &1.50&1.00\\
+Reserves alone meet payment cutoff for four-dollar loan &1.00&1.50\\
+One-dollar distributed interest advantage on bill &1.125&1.00\\
+Reserve inflow authorizes two-dollar draw &1.00&1.25\\
+Bill-based service releases two dollars of precautionary deposits &1.25&1.00\\
+\bottomrule
+\end{tabular}
+\par\smallskip\footnotesize Notes: Prices in dollars per unit. All examples start with eight units offered and eight dollars of baseline bids, adding the specified financed or released expenditure. Interest-income variation deliberately departs from the equal-yield regime; it is a separate comparison. The other rules are hypotheses about behavior and institutions.
+\end{table}
+
+\subsection{Separate eight-week trading experiment}
+The following stock-flow-consistent exercise compares operations which change financial positions in different ways. Initial balance sheets (Table~\ref{tab:opening}) are common across cases, with a funded Treasury account sufficient for eight weeks, no bill maturity during the exercise, no foreign sector and no interest or default. All magnitudes are illustrative dollars. Each week the producing firm pays wages of four to each of two households. Each pays one in tax and receives a rebate of one. New two-week loans are repaid at maturity. Each household bids four plus a specified fraction of qualifying new receipts. The rest can be retained, used to prepay legacy debt, or used to purchase a previously issued bill from the firm, which does not immediately respend the proceeds. Government purchases place orders directly and pay for delivery. All individual bids respect available balances.
+
+\begin{table}[htbp]
+\centering
+\caption{Initial sectoral balance sheets for the eight-week experiment}\label{tab:opening}
+\small
+\begin{tabular}{llllr}
+\toprule
+Sector & \multicolumn{2}{l}{Assets} & Liabilities & Net worth\\
+\midrule
+Treasury & \multicolumn{2}{l}{200 Fed cash} & 920 bills &$-720$\\
+Fed &\multicolumn{2}{l}{280 bills}&200 cash, 80 reserves&0\\
+Bank &80 reserves, 160 bills&80 loans&280 deposits&40\\
+Household A &120 deposits&160 bills&40 loan&240\\
+Household B &120 deposits&160 bills&40 loan&240\\
+Firm &40 deposits&160 bills&0&200\\
+\bottomrule
+\end{tabular}
+\par\smallskip\footnotesize Notes: No initial inventory in the baseline. Financial claims sum to zero across sectors. Private net financial claims total 720. Bank equity and firm net worth are residuals; ownership claims on other sectors' retained earnings are omitted.
+\end{table}
+
+Let $S_t=I_{t-1}+K_t$ be deliverable units, $I$ inventory and $K$ production capacity. Baseline $K=8$. For total nominal orders $D_t$, under downward rigidity the firm chooses the posted price
+\[
+p_t=\max\{p_{t-1},D_t/S_t\},\qquad Q_t=\min\{S_t,D_t/p_t\}.
+\]
+Alternative rules reset the price to $\max(1,D_t/S_t)$ or maintain a fixed quote of one. All buyers are allocated the same fraction of orders and unused bids are retained. Production is $\max(0,Q_t-I_{t-1})$, with inventory used first; new output enters the book at unit standard cost. Fixed weekly payroll applies even below capacity. The seller's adjustment rule is behavioral and is selected to represent different responses to excess orders, rather than derived from profit maximization.
+
+\begin{table}[htbp]
+\centering
+\caption{First-week outcomes under binding capacity and full use of new receipts}\label{tab:operations}
+\small
+\input{tables/operations.tex}
+\par\smallskip\footnotesize Notes: Base equals reserves because currency is absent. Private NFA excludes physical inventory. Spending refers to executed goods purchases. Bank and household asset purchases are at par. Source: preserved rational journal and model verification output.
+\end{table}
+
+The comparisons in Table~\ref{tab:operations} illustrate different incidence and use of balances. A bank purchase leaves deposits at 280; a household sale, transfer and loan each increase deposits by four. With full spending and fixed eight-unit capacity, their first-week goods prices coincide. Under a transfer and spare capacity of four, the seller provides twelve units at one dollar; with four units of existing inventory and capacity eight, deliveries are twelve and new output eight. A fixed-price contract rations four dollars of bids. If new funds are wholly saved or exchanged for a previously outstanding security, goods spending remains eight. Principal prepayment cancels four of deposits and loans. With the upward-only rule a single transfer raises the price to 1.50, and it remains there thereafter despite declining real sales. Repeating the same four-dollar transfer during the simulation leads to deposit growth each week but constant subsequent bids of twelve and zero subsequent inflation. These results are conditional on spending out of new receipts, available Treasury cash, the limited horizon and the selected pricing rules. They are neither calibrated forecasts nor a demonstration of indefinite fiscal financing.
+
+\section{Empirical methodology}
+The original investigation set an internal protocol before inspecting the stored numerical results. It was neither prospectively registered nor blinded to familiar historical events. The following analysis reuses its saved data, calculations and diagnostics. Its purpose is to examine the compatibility of historical observations with literal sign restrictions and qualified long-horizon associations, and to assess limited predictive information. There is no structural identification of an exogenous change in the money stock.
+
+\subsection{US measurement and tests}
+The data comprise revised monthly and quarterly US series for 1959--2024 from the Federal Reserve, Bureau of Labor Statistics, Bureau of Economic Analysis and US Treasury, distributed via FRED \citep{fred}. The frozen retrieval date is 20 December 2026. We construct calendar averages requiring all twelve monthly or four quarterly observations. GDP data are measured at annualized rates, so annual means preserve the annual flow units. The monthly Treasury balance is summed and converted to billions of dollars. No interpolation is used. Appendix~\ref{app:data} specifies the series. The implicit matched deflator is $100\overline{GDP}/\overline{GDPC1}$, while $V=\overline{GDP}/\overline{M2}$. The difference between the annual mean published deflator and the matched implicit index is at most 0.029 index points in this archive. The annual residual velocity is determined mechanically by the same quantities.
+
+The 2020 regulatory change removed the distinction between transaction and savings deposits for reserve requirement purposes. M1 was redefined to include savings deposits back to May 2020; the resulting classification change is not interpretable as new M2 \citep{fedh6}. Demand deposits in this study are a narrow proxy for transaction balances, not all deposits; the reserve balance series excludes historical vault cash from the reserve measure. Comparisons with the base therefore use official series rather than sums of seasonally inconsistent components.
+
+Write $m_t=100\Delta\log M_t$ and $\pi_t=100\Delta\log P_t$. For each monetary and price measure we count violations of $m_t>0\Rightarrow\pi_{t+j}>0$ and $\pi_{t+j}>0\Rightarrow m_t>0$, separately for $j=0,1,2$ annual lags. Available sample sizes are 65, 64 and 63 pairs. The claims are deterministic realized signs, not probabilistic or ceteris paribus predictions. A counterobservation falsifies the stated restriction for the specified data but leaves any causal interpretation open. Pearson correlations are descriptive. Adjacent annual ratios share an endpoint and observations can be serially dependent.
+
+For forecasting, fit expanding-sample regressions
+\begin{align}
+\pi_i&=a+b\pi_{i-1}+e_i,\\
+\pi_i&=a+b\pi_{i-1}+c m_{i-1}+e_i .
+\end{align}
+Here $\pi_i$ is CPI inflation and $m$ M2 growth. For each target year $t=1990,\ldots,2024$, the training set is 1961 through $t-1$, and the forecasts use the previous year's revised annual observations. The comparison is root mean squared forecast error (RMSE) in annual log points. The exercise uses a fixed parsimonious specification, provides no real-time data-vintage treatment and does not test statistical significance of loss differences. We report the overall period, the crisis years 2007--13 and the pandemic-era 2019--24, plus an exploratory pre-2020 window. The long-horizon diagnostic is end-to-end average log differences for successive ten-year intervals starting in 1960, with twenty-year windows as a sensitivity check. Only the matched implicit GDP price index is used for the exact decomposition.
+
+\subsection{International high-inflation episodes}
+World Development Indicators (WDI) supply annual broad money growth, consumer inflation and real GDP growth for 1960--2024 \citep{wdi}. Excluding aggregate regions leaves 217 eligible economy codes, of which 214 have at least some observations. The series archive contains 8,267 valid monetary, 8,980 CPI and 11,222 real growth entries. Entries below or equal to minus 100 percent are inadmissible for log factors and treated as missing.
+
+The primary screen selects maximal consecutive runs of at least five years in which ordinary annual CPI inflation is at least 25 percent in every year. A gap in the screening series breaks a run. Missing money or output observations do not delete the eligible run, although comparison of mean rates requires complete data for all three series. For each complete run $\mathcal T$, compute
+\[
+\overline g_X=\frac{100}{|\mathcal T|}\sum_{t\in\mathcal T}\log(1+g_{X,t}/100),
+\]
+where $g_{X,t}$ is the published ordinary percentage growth. Compare $\bar p$ with $\bar m-\bar y$ and report their sign, gaps and duration. The reverse screen selects broad-money growth at least 25 percent using the same duration and coverage criteria. These two conditional samples answer different questions. Threshold and minimum duration sensitivities, a screen based on sustained growth of $M/Y$, and fixed nonoverlapping five-year blocks are exploratory extensions of the original protocol. Country histories are unequal, episodes can occur within the same economy, and monetary quantities may use different currency definitions and measurement dates. CPI is not the domestic GDP deflator. The gaps in this exercise cannot be interpreted literally as residual income velocity growth.
+
+\section{Empirical results}
+\subsection{US short horizons and forecasts}
+Table~\ref{tab:us} and Figure~\ref{fig:us} juxtapose the 2007--13 and 2019--24 windows. In 2009, M2 expanded by 8.06 percent in ordinary annual changes while CPI decreased by 0.32 percent; the GDP deflator increased by 0.61 percent. The other four money measures also rose. In 2023 M2 contracted by 3.42 percent while CPI increased by 4.13 percent. These counterobservations defeat strict contemporaneous necessity and sufficiency for M2 and CPI as measured here. For M2/CPI, the counts of sufficiency and necessity violations at lags zero, one and two are respectively $(1,1)$, $(1,1)$ and $(1,0)$. Contemporary insufficiency occurs for all five monetary measures, and necessity violations number 29 for reserve balances, seven for the base, 16 for demand deposits and zero for currency. Annual GDPDEF increases throughout this sample, so limited sign failures with this index provide little discrimination.
+
+\begin{table}[htbp]
+\centering
+\caption{US annual monetary, output and price movements, selected years}\label{tab:us}
+\small
+\input{tables/us.tex}
+\par\smallskip\footnotesize Notes: Changes are 100 times log annual ratios (log points); annual averages are constructed from complete calendar observations. Source: frozen FRED agency observations and preserved annual table. Defl. denotes the matched implicit GDP deflator. Ordinary percentage changes cited in the text are computed separately.
+\end{table}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=.97\linewidth]{figures/us-crises.pdf}
+\caption{Annual US M2, nominal GDP and consumer-price growth in two crisis windows. Annual log points. Source: preserved annual.csv, agency series via FRED.}
+\label{fig:us}
+\end{figure}
+
+The Great Recession combined declining nominal demand and energy prices with expansion of the central bank balance sheet. The pandemic similarly began with surging money balances and a contraction of nominal output, but was followed by considerable CPI inflation. M2 rose 19.06 percent in ordinary rates in 2020 when consumer inflation was 1.25 percent. CPI growth was 7.99 percent in 2022 before declining. Precautionary balances and subsequent spending, loan drawdowns, fiscal support, supply constraints, energy and import costs, and anticipatory actions by monetary authorities can all contribute to these paths. Realized deflation in 2009 could coexist with a positive effect of accommodation relative to a more severe recession. Central-bank purchases during these episodes included longer securities and programs unlike the specified par short-bill exchange.
+
+The full-sample Pearson correlations for money and future CPI growth rise from 0.119 to 0.318 and 0.482 across the three lags. The augmented forecast has lower RMSE in the complete evaluation sample (1.221 versus 1.400) and in 2019--24, while performing slightly worse in 2007--13 (Table~\ref{tab:forecast}). The pre-2020 gain is very small. In 2022 the augmented model forecasts 5.73 log points while annual inflation was 7.69 log points. The predictive result is consistent with delayed monetary transmission and with money incorporating information about anticipated nominal demand or shocks. It is descriptive and conditional on the chosen models, annual aggregation and revised vintage.
+
+\begin{table}[htbp]
+\centering
+\caption{Expanding-window CPI forecast performance}\label{tab:forecast}
+\small
+\begin{tabular}{lrrr}
+\toprule
+Evaluation years & Forecasts & AR(1) RMSE & AR(1) plus lagged M2 RMSE\\
+\midrule
+1990--2024 &35&1.400&1.221\\
+2007--2013 &7&1.818&1.872\\
+2019--2024 &6&2.265&1.532\\
+1990--2019 &30&1.133&1.131\\
+\bottomrule
+\end{tabular}
+\par\smallskip\footnotesize Notes: RMSE in annual log points. Each target is held out of its own training window. Revised observations, no uncertainty tests. Periods overlap. Source: saved forecasts.csv and evidence.log.
+\end{table}
+
+The matched decomposition exhibits a close relation over 1960--70 (average M2 less output growth 2.635 and price growth 2.646 log points per year) and departures over 2010--20 (5.272 and 1.618 respectively), reflecting varying residual velocity. Twenty-year comparisons yield excess/price averages of 4.46/4.66 (1960--80), 2.36/3.07 (1980--2000) and 4.71/1.85 (2000--20). Different start and end dates matter. These finite-horizon observations illustrate the importance of Proposition~\ref{prop:long}'s restriction; they cannot establish any infinite limit.
+
+\subsection{Persistent inflation in the international sample}
+The primary CPI screen identifies 39 runs of which 23 have complete data (Table~\ref{tab:spells}; Figure~\ref{fig:spells}). In 22 complete runs, broad money grew faster than real GDP on average. All 11 complete runs of ten years or more satisfy the positive excess-growth criterion; six further decade-long runs lack complete data. Magnitude agreement is imperfect: in the primary complete sample, the median absolute gap is 8.28 annual log points and 14 cases lie within ten log points of the diagonal. The Brazilian episode of 1981--95 has mean excess growth of 176.50 log points per year against CPI inflation of 169.03. Peru in 1976--93 has respective values of 101.79 and 106.96; Turkey in 1977--2002, 48.68 and 46.39. These observations constitute substantial evidence for persistent co-movement under severe inflation.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=.83\linewidth]{figures/price-spells.pdf}
+\caption{Mean CPI inflation and excess broad-money growth in all 23 complete high-inflation runs. Runs require at least five consecutive years of CPI inflation at or above 25 percent. Both axes report annual log points. The diagonal marks equal average rates; ECU identifies Ecuador 1997--2001. Sixteen incomplete runs are omitted from the plot and retained in the counts. Source: preserved WDI price-spells.csv.}
+\label{fig:spells}
+\end{figure}
+
+\begin{table}[htbp]
+\centering
+\caption{International episode screens and coverage}\label{tab:spells}
+\small
+\begin{tabular}{llrrrr}
+\toprule
+Screen & Criteria & All & Complete & $\bar m-\bar y>0$ & $\bar p>0$\\
+\midrule
+CPI & $\ge25\%$, 5+ yrs &39&23&22&23\\
+CPI & $\ge25\%$, 10+ yrs &17&11&11&11\\
+CPI & $\ge20\%$, 5+ yrs &51&32&32&32\\
+CPI & $\ge50\%$, 5+ yrs &23&11&11&11\\
+Money & $\ge25\%$, 5+ yrs &80&56&56&56\\
+Money & $\ge25\%$, 10+ yrs &23&14&14&14\\
+Money & $\ge20\%$, 5+ yrs &117&84&84&84\\
+Money & $\ge50\%$, 5+ yrs &21&13&13&13\\
+\bottomrule
+\end{tabular}
+\par\smallskip\footnotesize Notes: The condition applies in every year of maximal consecutive runs; outcomes count complete runs only. Thresholds use ordinary annual growth, outcomes use average log growth. Source: preserved evidence.log. Sensitivity thresholds and longer durations are exploratory.
+\end{table}
+
+Ecuador 1997--2001 is the exception: mean CPI inflation is 39.78 log points, mean monetary growth minus 2.81 and real growth 1.56, giving excess growth minus 4.37. In 1999 the WDI entries imply ordinary broad-money growth of minus 50.81 percent and CPI inflation of 52.24 percent. However, \citet[pp. 23--24]{jacome2004} describes late-1999 nominal base growth above 100 percent, collapsing demand for sucres, dollarization of bank liabilities and official dollarization in 2000. Stock definitions, timing, currency substitution and conversion matter. The data challenge the literal WDI sign restriction, but do not establish contraction of a comparably defined stock of transactional money during that crisis.
+
+There are 16 incomplete primary price runs, including Venezuela 2013--24 and Lebanon 2020--24. Assigning all the incomplete runs to either outcome gives simple extremal bounds of 22 to 38 positive-excess episodes out of 39, conditional on the observed classifications. These bounds do not cover episodes omitted by missing CPI data. A change of threshold can merge or split runs; the absence of the exception in the 20 percent screen should be understood in that light.
+
+In the reverse primary screen, all 56 complete runs of 80 have positive average consumer inflation, although just 31 have average geometric inflation of at least 25 percent. An exploratory screen requiring annual $M/Y$ growth strictly above 25 percent for five or more consecutive years identifies 43 runs, 27 complete, all with positive mean CPI inflation. Requiring merely positive annual excess growth yields 410 eligible runs, 335 complete, of which 334 have positive mean CPI inflation. Burkina Faso 1986--90 is the exception with mean CPI growth of minus 0.44 log points. A weaker money growth threshold changes the economic question.
+
+Disjoint five-year blocks (1960--64 through 2020--24) offer a complementary descriptive comparison without first selecting runs. In 1,308 complete blocks, pooled regression of mean CPI inflation on mean excess money growth with an intercept yields slope 0.882 and correlation 0.915. In 86 blocks with geometric annual CPI inflation at least 25 percent the slope and correlation are 0.929 and 0.967, while in 952 blocks below 10 percent they are 0.220 and 0.464. Conditioning on realized inflation restricts variance and extreme episodes influence pooled moments. No regression has a structural or probability-sampling interpretation. These findings are consistent with earlier cross-country work \citep{degrauwe2005,borio2023}; they supply a different recent vintage, episode selection and reverse screen rather than independent discovery of regime dependence.
+
+\section{Discussion and competing explanations}
+\subsection{What balance sheets can explain}
+The conjecture that all monetary expansions are equivalent rests on a strong restriction on receiving agents' decisions and production. During the pandemic, \citet{castro2022} document several sources of deposit growth including transfers, credit-line drawdowns, asset purchases and saving. \citet{armantier2020} report that surveyed households allocated on average 29 percent of stimulus payments to consumption, 36 to saving and 35 to debt payment. These are self-reported allocations rather than an estimated marginal causal response relative to an untreated counterfactual. The different uses of deposits are nevertheless consistent with the channels examined in the stock-flow model. The distribution of claims and income can change the relationship between balances and bids.
+
+Keynesian supply responses under slack, monetary demand and portfolio reallocation, and endogenous credit creation can all participate in the same adjustment. A capacity or cost shock may trigger a price rise at existing money. Subsequent nominal credit provision or fiscal support can sustain expenditure at the higher price and allow the price process to continue. Conversely, excess liquidity can support spending that encounters a supply restriction. Measures of industrial capacity utilization concern part of the economy, and energy prices reflect both demand and supply. Household budget data, order and delivery observations, and independently identified shifts in liquidity or expected income would help distinguish these sequences.
+
+Distributional conflict provides another potential propagation channel. Consider a separate illustrative recursion with price quote $P_t=\mu w_t$ and next-period wage demand $w_{t+1}=\alpha P_t$, with constant positive $\mu,\alpha$. When $\mu\alpha>1$, quoted prices rise as rival claims are reset. If dollar orders are fixed at $E$, executed sales are bounded by $E/P_t$, requiring output compression, unexecuted quotes or further monetary recycling or accommodation to sustain volumes. The recursion is independent of the framework in \citet{lorenzoni2023}. It illustrates the importance of giving a cost or conflict model a feasible nominal budget closure.
+
+\subsection{Evidence bearing on causal mechanisms}
+Two existing empirical studies provide particularly relevant challenges to interpreting the historical patterns as portfolio irrelevance or the absence of a monetary effect. \citet{romer2004} construct US monetary-policy shocks for 1969--96 from narrative records of intended federal funds rate adjustments and regressions that remove systematic policy responses to internal forecasts and past information. Their June 2004 manuscript reports a delayed fall in finished-goods producer prices following a contraction, with a 100-basis-point shock associated with a 5.9 percent fall at 48 months and an approximate two-standard-error interval of minus 8.0 to minus 3.7 percent. The design requires conditioning on the relevant forecasts and absence of other channels of private information. It estimates a rate-policy innovation under a particular historical regime, making it distinct from a pure fixed-rate substitution.
+
+\citet{kandrac2017} use differential costs arising from FDIC assessment rules to instrument banks' accumulation of reserves during quantitative easing. Their estimates suggest increases in lending and a shift toward riskier lending following reserve accumulation. Differential funding access, clientele or other changes linked to assessment exposure could threaten the exclusion restriction. An increase in bank-level lending need not imply increased total credit, final-goods expenditure or a higher general price level. Nonetheless the findings provide an important reason to test, rather than presume, equivalence of bank portfolio services. The study does not isolate a swap of zero-yield thirteen-week bills for non-interest-bearing reserves at a permanent zero rate.
+
+\citet{bernanke2023} estimate a dynamic model of prices, wages and expectations, using US quarterly data and decomposing pandemic inflation. Their estimated early price shocks and later labor-market pressures allow an aggregate demand role. Shortage measurement, endogenous labor-market tightness, parameter stability and estimation of the pandemic shock component affect interpretation. The model-based decomposition is consistent with multiple initiating and propagating channels. None of these studies' coefficients are independently re-estimated in this paper.
+
+\subsection{Limitations and empirical implications}
+The theoretical model uses given spending rules, a stylized pricing rule, a single good, a pooled bank and a closed economy. It leaves unmodeled exchange rates, default, bank competition, ownership and distribution of corporate equity, market power, heterogeneous input costs, expectations formation and strategic policy responses. Its invariance theorem establishes a sufficient transition restriction without establishing its empirical validity or minimality. The shock comparison works even outside equilibrium but provides no equilibrium-selection mechanism where multiple transitions are admissible. Its counterexamples challenge unrestricted propositions in their declared domains; their practical incidence remains open.
+
+The empirical design uses revised annual data and simple models, with serial dependence, few crises, no vintage-aware forecasting, no formal tests of forecast loss differences, and no causal instrument for monetary growth in the new analyses. The spells use published growth rates rather than a harmonized monetary stock history. Exchange-rate changes, redenomination, currency substitution, measurement differences and missing-not-at-random histories could materially affect the results. Country-block dependence and variation in inflation regimes preclude simple independent-observation inference. Higher-frequency prediction and causal identification remain substantive empirical extensions.
+
+One discriminating test would compare plausibly exogenous variation in bank allocations of same-maturity security purchases at matched prices and terms, with common fiscal receipts and policy guidance. Measuring collateral haircuts, loan supply to the same borrowers, settlement shortfalls and aggregate borrower credit could identify whether reserve substitution has the postulated intermediate effect. Expenditure, goods output, delays and prices must also be linked to the financing changes, with geographical and banking spillovers addressed. In a separate experiment, randomized timing of transfers within recipient strata could help distinguish retention, debt repayment, asset purchases and goods spending, although transfer-related wealth changes would require an asset-swap or lending comparison to identify the role of liquidity. A reconstruction of Ecuador's currency-denominated deposits and cash at appropriate exchange rates, as well as missing historical spells, would sharpen the long-run stress test. These designs are proposed future work.
+
+\section{Implications for monetary theory and policy}
+The condition for higher prices in the clearing model is an increase in funded nominal bids relative to deliverable output compared with the untreated path. Intervention design, incidence and price-adjustment behavior are consequently necessary inputs to policy analysis. An unchanged policy rate does not guarantee that different government liabilities deliver equivalent liquidity and collateral services. Conversely, an increment in bank reserves does not directly credit households when the seller is a bank. Policy assessment should establish which financial constraints change and how spending decisions respond.
+
+The long-run restriction offers a different form of discipline. In a matched expenditure domain, when cumulative log velocity change is sublinear in time, persistent average price growth tracks excess monetary growth asymptotically. The empirical co-movement in severe inflation episodes strongly motivates attention to monetary and fiscal accommodation, expectations and productive capacity. The relation does not alone determine which policy initiated inflation or how much of any particular shock can be offset without real costs. For forecasting, the time-varying association suggests examining money alongside other indicators; the simple exercise here cannot establish superiority to current forecasting practice. No estimate supports a recommendation about adoption of the hypothetical permanent zero-rate regime.
+
+\section{Conclusion}
+An increase in a monetary stock is neither universally sufficient nor universally necessary for a higher general goods-price level. Proportionality and long-run average restrictions can hold under explicit conditions and are central to the interpretation of monetary evidence. The separation of the price level, inflation rate and counterfactual rate effect resolves materially different claims. The specified bank swap preserves recipients' original deposits. If fiscal payments and all relevant asset services are equivalent, the entire price path is invariant in the recursive model. Settlement and collateral examples yield either sign when this equivalence fails. The matched institutional comparison is a conditional proposition whose empirical applicability remains unresolved.
+
+Annual US historical evidence rejects literal contemporaneous and some fixed-lag sign restrictions. International complete episodes nonetheless exhibit substantial co-movement of persistent high inflation and broad monetary growth in excess of real output. Forecast improvements in selected windows are compatible with monetary transmission but also with endogenous money and common shocks. The exceptional Ecuadorian series and substantial missing-country information warrant continued scrutiny. Historical co-movement, accounting identities and formal mathematical verification cannot on their own identify the causal effect of an independently varied monetary operation.
+
+\section*{Data and code availability}
+The frozen inputs, intermediate data, replication scripts, primary-source register, research protocol and verification reports accompany Investigation 019. The source and figure-generation instructions in the publication directory identify exact paths, series, dates and dependencies. All aggregate inputs and derived tables used in this paper are present locally. Third-party empirical studies are cited from their own reports; their microdata and estimation code are not included. A persistent public repository, release identifier and redistribution-rights review are required prior to journal submission.
+
+\section*{AI assistance disclosure}
+Under the project owner's research question and manuscript-development instructions, OpenAI Codex (GPT-6; 20 December 2026) assisted with the underlying investigation, including literature exploration, programming, mathematical and Lean proof development, data analysis, and internal adversarial checks. Codex also assisted substantially in researching additional literature, drafting and revising this manuscript, generating tabular and graphical presentations from preserved results, and checking compilation. Mathematical and numerical verification records are available with the research artifacts. Generative AI is not an author. The human author's independent review of the complete manuscript, references, data, code and disclosure, and confirmation of responsibility for the submitted work, remain pending.
+
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+\appendix
+\section{Formal verification and reproducibility}\label{app:proof}
+The Lean source \texttt{verification/lean/Money.lean} independently implements positive natural-number observations with the exact constraint $mv=py$. It was verified with Lean 4.31.0, commit \texttt{68218e876d2a38b1985b8590fff244a83c321783}, importing Std only. The record contains actual compilation, dependency and axiom reports. Table~\ref{tab:lean} maps them to the paper. The finite comparisons on positive reals, the log limit and the auction rule are proved analytically above. The Lean example sequences have unbounded time indices but do not constitute a machine proof of real-analysis limits. The state-transition result uses an arbitrary state type with natural-number asset input and price observation; the prose proof uses general nonnegative real balances and feasible exact subtraction. No empirical proposition is formally verified.
+
+\begin{table}[htbp]
+\centering
+\caption{Audit of formalized results}\label{tab:lean}
+\small
+\begin{tabular}{p{.37\linewidth}p{.53\linewidth}}
+\toprule
+Lean declarations (namespace Money) & Verified content\\
+\midrule
+\texttt{up, down, flat} & Strict price comparisons and equality in positive matched books\\
+\texttt{ratio, proportional} & Proportionality and a fixed-factor specialization\\
+\texttt{counter} & Explicit positive witnesses to non-necessity and non-sufficiency\\
+\texttt{level, continued, fast} & Step, continued expansion and increasing turnover paths\\
+\texttt{swap, same} & Sum invariance and arbitrary discrete recursive comparison\\
+\texttt{divergence} & Threshold-based observation differs at identical combined asset value\\
+\bottomrule
+\end{tabular}
+\par\smallskip\footnotesize Notes: All twelve declarations have successful Lean diagnostics in the preserved log; transitive axiom reports contain only subsets of \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}. The declarations \texttt{counter}, \texttt{level} and \texttt{divergence} have empty axiom reports. No additional economic axiom is present. The exact statement of \texttt{same} assumes a common transition, with equal shocks incorporable into its date/state inputs.
+\end{table}
+
+The inherited proofs of the short-bill model and purchase cutoff appear in the adjacent Investigation 014, \texttt{Bills.lean} and \texttt{FedPurchases.lean}. Their 32 declarations were rechecked in Investigation 019, including the constructive cutoff. The research manifest records the external Formal Economics checkout at \texttt{0747db1a64949b3b1d744fa76eb46898fca7d518}; the upstream Mathlib revision was \texttt{fabf563a7c95a166b8d7b6efca11c8b4dc9d911f}. No applicable upstream price or portfolio theorem was imported. The original repository audit records candidate index and optimization results and why their statements do not establish monetary transmission.
+
+The existing Python replay used exact rational arithmetic for 117,649 finite factor combinations and for each posting in 2,088 eight-week paths, with 657,720 fields compared to a separate JavaScript implementation to absolute tolerance $10^{-9}$. The program verified cross-sector balance and budget constraints event by event. Empirical log and episode comparisons used floating point, with independent product checks to $10^{-7}$ on episode means, and the OLS residual moments were checked to $10^{-8}$. No stochastic simulation is used. Earlier log files preserve a repaired variable-name collision in the independent empirical replay and a fixture-read timing issue that was resolved before the final verification. These historical results were reused; the manuscript preparation did not rerun the full research computation.
+
+\section{Data definitions and episode inventory}\label{app:data}
+\begin{table}[htbp]
+\centering
+\caption{US series retained in the source archive}\label{tab:series}
+\small
+\begin{tabular}{lll}
+\toprule
+FRED code & Quantity & Frequency and units\\
+\midrule
+CURRSL & Currency component of M1 & Monthly, SA, USD bn\\
+BOGMBBM & Reserve balances & Monthly, NSA, USD bn\\
+BOGMBASE & Monetary base & Monthly, NSA, USD bn\\
+DEMDEPSL & Demand deposits & Monthly, SA, USD bn\\
+M2SL & M2 & Monthly, SA, USD bn\\
+GDP & Nominal GDP & Quarterly, SAAR, USD bn\\
+GDPC1 & Real GDP & Quarterly, SAAR, chained 2017 USD bn\\
+GDPDEF & GDP implicit price deflator & Quarterly, SA, 2017=100\\
+CPIAUCSL & CPI-U & Monthly, SA, 1982--84=100\\
+PCEPI & PCE price index & Monthly, SA, 2017=100\\
+CPIENGSL & CPI energy & Monthly, SA, 1982--84=100\\
+TCU & Total industry utilization & Monthly, SA, percent\\
+MTSDS133FMS & Federal cash balance & Monthly, NSA, USD mn\\
+\bottomrule
+\end{tabular}
+\par\smallskip\footnotesize Notes: SA seasonally adjusted; NSA not seasonally adjusted; SAAR seasonally adjusted annual rate. Capacity begins 1967; full Treasury years begin 1981. Publication vintage and original retrieval-response hashes are preserved in vintage.json.
+\end{table}
+
+The WDI codes are FM.LBL.BMNY.ZG (broad money growth), FP.CPI.TOTL.ZG (annual consumer inflation) and NY.GDP.MKTP.KD.ZG (annual real GDP growth). Table~\ref{tab:allspells} enumerates every primary price run from the preserved table; dashes indicate missing comparison inputs. The reported WDI source vintage is 16 December 2026, downloaded on 20 December 2026. The reverse-screen and block observations are in the accompanying CSV files.
+
+\clearpage
+\begin{table}[!ht]
+\centering
+\caption{All qualifying price spells, including incomplete cases}\label{tab:allspells}
+\small
+\input{tables/spells.tex}
+\par\smallskip\footnotesize Notes: $m-y$ and $p$ are annual mean log points; the screening threshold applies to ordinary annual percent changes. Missing values are indicated by dashes. ISO economy codes correspond to source observations.
+\end{table}
+
+\end{document}

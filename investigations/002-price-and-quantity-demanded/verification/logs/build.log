@@ -1,0 +1,190 @@
++ lake env lean --version
+Lean (version 4.31.0, arm64-apple-darwin24.6.0, commit 68218e876d2a38b1985b8590fff244a83c321783, Release)
++ lake build Rubinstein.Lecture03.Correspondences Rubinstein.Lecture05.LawOfDemand Rubinstein.Lecture06.HicksianProperties Exams.MIT14121.DeadweightLoss Exams.MIT14121.RepresentativeConsumer Rubinstein.Lecture05.DemandFunction Rubinstein.Lecture05.RationalizableDemand Rubinstein.Lecture05.WalrasLaw Exams.MIT14121.DemandElasticity Exams.MIT14121.QuasiLinearDemand Exams.MIT14121.LinearLeontief
+⚠ [2355/2677] Replayed Rubinstein.Lecture05.ConsumerProblem
+warning: book/lean/Rubinstein/Lecture05/ConsumerProblem.lean:558:21: Variable name `hp` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: book/lean/Rubinstein/Lecture05/ConsumerProblem.lean:558:49: Variable name `hw` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: book/lean/Rubinstein/Lecture05/ConsumerProblem.lean:582:21: Variable name `hp` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: book/lean/Rubinstein/Lecture05/ConsumerProblem.lean:582:49: Variable name `hw` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [2356/2677] Replayed Rubinstein.Lecture05.LawOfDemand
+warning: book/lean/Rubinstein/Lecture05/LawOfDemand.lean:172:5: Variable name `hdemand` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: book/lean/Rubinstein/Lecture05/LawOfDemand.lean:174:5: Variable name `hhomog` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [2359/2677] Replayed Rubinstein.Lecture06.HicksianProperties
+warning: book/lean/Rubinstein/Lecture06/HicksianProperties.lean:158:21: Variable name `hp` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: book/lean/Rubinstein/Lecture06/HicksianProperties.lean:212:21: Variable name `hp` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: book/lean/Rubinstein/Lecture06/HicksianProperties.lean:212:58: Variable name `hp'` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [2626/2677] Replayed Exams.MIT14121.DeadweightLoss
+warning: exams/lean/Exams/MIT14121/DeadweightLoss.lean:440:13: Variable name `hw` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/DeadweightLoss.lean:441:28: Variable name `hp0` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/DeadweightLoss.lean:442:13: Variable name `ht` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/DeadweightLoss.lean:443:14: Variable name `hu0` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/DeadweightLoss.lean:444:5: Variable name `hu0z` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/DeadweightLoss.lean:582:13: Variable name `hw` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/DeadweightLoss.lean:583:28: Variable name `hp0` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/DeadweightLoss.lean:584:13: Variable name `ht` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/DeadweightLoss.lean:586:5: Variable name `hX` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/DeadweightLoss.lean:588:5: Variable name `hXz` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [2670/2677] Built Exams.MIT14121.QuasiLinearDemand (5.7s)
+✔ [2671/2677] Built Rubinstein.Lecture03.Correspondences (6.5s)
+⚠ [2672/2677] Built Rubinstein.Lecture05.WalrasLaw (7.3s)
+warning: book/lean/Rubinstein/Lecture05/WalrasLaw.lean:151:49: Variable name `hw` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [2673/2677] Built Exams.MIT14121.CESIndirectUtility (7.3s)
+⚠ [2674/2677] Built Exams.MIT14121.DemandElasticity (7.6s)
+warning: exams/lean/Exams/MIT14121/DemandElasticity.lean:196:5: Variable name `hP` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/DemandElasticity.lean:198:5: Variable name `hdiff` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/DemandElasticity.lean:257:5: Variable name `hdiff` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/DemandElasticity.lean:350:37: Variable name `hP` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/DemandElasticity.lean:351:7: Variable name `hdown` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/DemandElasticity.lean:352:7: Variable name `hdiff` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/DemandElasticity.lean:353:7: Variable name `hpos` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [2675/2677] Built Rubinstein.Lecture05.DemandFunction (8.2s)
+warning: book/lean/Rubinstein/Lecture05/DemandFunction.lean:141:100: This line exceeds the 100 character limit, please shorten it!
+You can use "string gaps" to format long strings: within a string quotation, using a '\' at the end of a line allows you to continue the string on the following line, removing all intervening whitespace.
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: book/lean/Rubinstein/Lecture05/DemandFunction.lean:585:33: Variable name `hwstar` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [2676/2677] Built Rubinstein.Lecture05.RationalizableDemand (2.9s)
+warning: book/lean/Rubinstein/Lecture05/RationalizableDemand.lean:293:48: Variable name `hmono` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: book/lean/Rubinstein/Lecture05/RationalizableDemand.lean:295:5: Variable name `hdemand` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: book/lean/Rubinstein/Lecture05/RationalizableDemand.lean:297:5: Variable name `hhomog` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: book/lean/Rubinstein/Lecture05/RationalizableDemand.lean:338:5: Variable name `hdemand` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: book/lean/Rubinstein/Lecture05/RationalizableDemand.lean:340:5: Variable name `hhomog` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: book/lean/Rubinstein/Lecture05/RationalizableDemand.lean:346:27: Variable name `hb` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [2677/2677] Built Exams.MIT14121.LinearLeontief (3.1s)
+Build completed successfully (2677 jobs).

@@ -1,0 +1,18 @@
+974abaab85be171d1f21eda02964ad65eeac2564
+Lean (version 4.31.0, x86_64-apple-darwin24.6.0, commit 68218e876d2a38b1985b8590fff244a83c321783, Release)
+../../SovereignPaymentCapacity.lean
+'SovereignPaymentCapacity.sequence' depends on axioms: [propext, Quot.sound]
+../011-government-deficits-and-sovereign-solvency/verification/lean/Forecast.lean
+'Horizon.capped' depends on axioms: [propext, Quot.sound]
+'Horizon.below' depends on axioms: [propext, Quot.sound]
+'Horizon.sharp' does not depend on any axioms
+'Horizon.grows' depends on axioms: [propext, Quot.sound]
+'Horizon.horizon' does not depend on any axioms
+'Horizon.threshold' depends on axioms: [propext, Quot.sound]
+'Horizon.switches' depends on axioms: [propext, Quot.sound]
+'Horizon.sequence' depends on axioms: [propext, Quot.sound]
+'Horizon.growing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Horizon.unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Horizon.balance' depends on axioms: [propext]
+'Horizon.terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Horizon.realGap' depends on axioms: [propext, Quot.sound]

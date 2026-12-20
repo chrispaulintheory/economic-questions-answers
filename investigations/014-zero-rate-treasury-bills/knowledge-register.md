@@ -1,0 +1,30 @@
+# 014 · Knowledge and open questions
+
+Revision 1 · 19 December 2026 · All entries introduced here. See [interpretation and conclusions](investigation.md), [ASM-014-1 through 9](audits/assumptions.md), [source IDs](sources.md), [Lean statements](verification/lean/Bills.lean) and [verification](verification/logs/lean.log). Unless specified, mathematical entries are conditional results in a weekly nominal dollar model and their US-wide applicability remains unresolved.
+
+| ID | Classification, proposition and plain meaning | Dependencies, test and limits |
+|---|---|---|
+| DEF-014-1 | Definition and semantic ambiguity. Independent of market sales means a permitted payment strategy exists even if every new sale is zero. Independent of long bonds allows bill sales. | DEF-012-1/2, U1. Neither implies independence from public credit or permission to spend. |
+| DEF-014-2 | Definition. Par 13-week issue s[t] contributes s[t] cash and exactly s[t] principal due at t+13. | ASM-014-3, U7. Distinct from an overnight quote and from a coupon-free discounted sale. |
+| ID-014-1 | Accounting identity, formally verified. Cash plus cumulative non-model-bill payments equals initial cash plus receipts, outstanding new bills and cumulative advances. A pure sale changes the asset mix of the private sector. | ASM-014-1–3, 9. turnover, ledger and postings. Net worth statement uses the transfer-only journal. No behavioral effect inferred. |
+| THM-014-A | Formally verified conditional truth. Without direct advances, a plan exists iff P(n) ≤ o+R(n)+W(n) for all n. W sums at most the last 13 gross issue caps. | ID-014-1, ASM-014-1–4. auctionTest, cashTest, noNewFunding. Requires jointly attainable caps. |
+| THM-014-B | Formally verified conditional truth. With no receipts, opening cash or Treasury advances, issuing p[t]+m[t] at par covers any p forever. A free bank loan can be returned that day. Outstanding face equals cumulative p. | ASM-014-1–6, 8–9. permanent, bankBridge, billsOnly, debtOutstanding. Assumes award and settlement capacity. No result on private willingness or terminal retirement. |
+| THM-014-C | Formally verified conditional truth. With immediate Treasury credit, the positive shortfall at each date is sufficient for every realized sale path, including none. | ASM-014-1–3, 7–8. buyerIndependent, noSecurities, minimumDraw. Extends 011 and THM-012-A/B to scheduled maturities. U3 cautions against US extrapolation. |
+| THM-014-D | Formally verified conditional truth. Equal costless outside options pin overnight repayment to principal. A willing frictionless buyer and no positive arbitrage profit under certain redemption pin the issue price to face. | ASM-014-5–6. overnightPrice, competitivePar, parChoice. Quote bounds are assumptions. No volume is guaranteed. |
+| CEX-014-A | Mathematical counterexample, formally verified. A single 100 sale funds one transfer but fails at t=13 without renewal or replacement. Delay the first sale and t=0 can fail. | THM-014-A, failedRollover and firstDeadline. Challenges sufficiency of maturity and rate alone within a closed menu. No US frequency estimate. |
+| CEX-014-B | Mathematical counterexample, formally verified. Persistent unit payments, no receipts and any fixed weekly cap b defeat any finite opening o by n=o+13b+1. | THM-014-A, boundedFailure. Does not apply to an expanding cap or an additional credit line. |
+| CEX-014-C | Mathematical counterexample, formally verified. Face 100, zero financing cost, holding cost 1, no offset. 99 breaks even and 100 loses money. | THM-014-D, zeroFunding. Stipulated cost, no calibration. |
+| EMP-014-1 | Documentary finding. Mosler discusses alternative Treasury credit and limited new issuance in 2021. His 2024 proposal specifies bank credit at zero and a three-month maximum. | M1–2. Reported proposal only. No attribution of the investigator's equations to Mosler. |
+| EMP-014-2 | Institutional finding. Normal US cash management separates Treasury and bank balances. Treasury bill borrowing, dealer bidding, bank loans and direct Treasury credit have distinct rules. | U1–7. No exhaustive opinion about emergency powers. |
+| EMP-014-3 | Empirical finding and computationally verified example. Two 91-day US auction prices were 100 and 99.996208 per 100 on 13 and 19 October 2015. | E1–2, [price check](verification/logs/check.log). Target band 0–0.25%. No point-peg experiment. |
+
+## Unresolved questions
+
+- **Q-014-1** How much could settle at par under the proposed facilities? Test ASM-014-4–6 with bidder-level demand, balance-sheet capacity and pricing of collateral benefits. Bids under current facilities may change when the regime changes.
+- **Q-014-2** Which dated obligations and settlement rules bind in a US transition? Extend Q-012-3 with old principal, coupons, intraday cash, gross issue capacity and legal headroom before and after each maturity. Determine which authorities must change.
+- **Q-014-3** With the same nominal payments, which outcomes differ when banks hold bills versus reserves? Check collateral access, liquidity, distributions, inflation and exchange rates under a credible identification design. The accounting invariance in ID-014-1 leaves these effects open.
+
+## Follow-up · 19 December 2026
+
+- **THM-014-E** Formally verified conditional truth. With full par exchange of Fed-held maturities covering all maturing face, no new private retention is required if both primary settlement and Fed resale capacity cover the additional cash shortfall. No primary placement leaves only available cash for new payments. [Proof and assumptions](fed-purchases.md) extend ASM-014-1–6 to jointly executable quantities at one cutoff. This qualifies CEX-014-A, which allowed no Fed exchange. Actual quantities remain open under Q-014-1.
+- **EMP-014-4** Documentary finding. The New York Fed describes noncompetitive exchange of its own maturities. The 1947 FOMC record documents a separate wartime rate commitment on bills. [Sources and scope](fed-purchases.md). Neither is an unlimited present-day subscription for new funding.

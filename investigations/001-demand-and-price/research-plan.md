@@ -1,0 +1,3 @@
+# 001 · Research design · 2026-12-17
+
+Test both directions of the argument. First identify what the existing library calls demand, supply and pricing. Separate observations from schedules. Try to prove a price order under clearing, then vary one premise at a time. Search especially for a lower optimal price with unchanged costs and a strict gain in demand everywhere. Check the global domain, compare dynamic responses and look for empirical designs that isolate demand. Preserve distinct levels of support in the registers, reproduce examples independently in the teaching site and archive the results.

@@ -1,0 +1,23 @@
+Lean (version 4.31.0, x86_64-apple-darwin24.6.0, commit 68218e876d2a38b1985b8590fff244a83c321783, Release)
+../../SovereignPaymentCapacity.lean
+'Horizon.sequence' depends on axioms: [propext, Quot.sound]
+../012-own-currency-payment-capacity/verification/lean/Capacity.lean
+'Capacity.cutoff' depends on axioms: [propext, Quot.sound]
+'Capacity.leastFunds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Capacity.edges' depends on axioms: [propext, Quot.sound]
+'Capacity.issues' does not depend on any axioms
+'Capacity.route' depends on axioms: [propext, Quot.sound]
+'Capacity.noAccess' depends on axioms: [propext, Quot.sound]
+'Capacity.institutional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Capacity.blocked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Capacity.timing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Capacity.lostDecision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Capacity.books' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Capacity.posting' depends on axioms: [propext, Quot.sound]
+'Capacity.competing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Capacity.foresight' does not depend on any axioms
+../012-own-currency-payment-capacity/verification/lean/Journal.lean
+'Journal.allEntries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Journal.consolidated' depends on axioms: [propext, Quot.sound]
+'Journal.noCommonLimit' does not depend on any axioms
+'Journal.rollover' depends on axioms: [propext, Classical.choice, Quot.sound]

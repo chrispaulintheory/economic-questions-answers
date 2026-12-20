@@ -1,0 +1,55 @@
++ python3 --version
+Python 3.14.6
++ node --version
+v16.13.0
++ python3 verification/python/accounts.py
+tax 5 snapshots {'cash': 0, 'reserves': 220, 'deposit': 120, 'tax': 0, 'invoice': 0, 'advance': 0, 'bank bond': 0, 'saver bond': 0, 'transit': 0, 'supplier deposit': 100}
+bank 5 snapshots {'cash': 0, 'reserves': 220, 'deposit': 200, 'tax': 80, 'invoice': 0, 'advance': 0, 'bank bond': 80, 'saver bond': 0, 'transit': 0, 'supplier deposit': 100}
+saver 5 snapshots {'cash': 0, 'reserves': 220, 'deposit': 120, 'tax': 80, 'invoice': 0, 'advance': 0, 'bank bond': 0, 'saver bond': 80, 'transit': 0, 'supplier deposit': 100}
+advance 5 snapshots {'cash': 0, 'reserves': 300, 'deposit': 200, 'tax': 80, 'invoice': 0, 'advance': 80, 'bank bond': 0, 'saver bond': 0, 'transit': 0, 'supplier deposit': 100}
+none 3 snapshots {'cash': 20, 'reserves': 200, 'deposit': 200, 'tax': 80, 'invoice': 100, 'advance': 0, 'bank bond': 0, 'saver bond': 0, 'transit': 0, 'supplier deposit': 0}
+late 4 snapshots {'cash': 100, 'reserves': 120, 'deposit': 200, 'tax': 80, 'invoice': 100, 'advance': 0, 'bank bond': 80, 'saver bond': 0, 'transit': 0, 'supplier deposit': 0}
+partial 4 snapshots {'cash': 99, 'reserves': 121, 'deposit': 200, 'tax': 80, 'invoice': 100, 'advance': 0, 'bank bond': 79, 'saver bond': 0, 'transit': 0, 'supplier deposit': 0}
+outage 4 snapshots {'cash': 0, 'reserves': 300, 'deposit': 200, 'tax': 80, 'invoice': 100, 'advance': 80, 'bank bond': 0, 'saver bond': 0, 'transit': 100, 'supplier deposit': 0}
++ python3 verification/python/check.py
+A all 9261 triples 0..20
+invalid requests, duplicate funding, authorization, timing, fees, FX, real and future values OK
+B/C contexts, candidates, admissible, paid 576 36864 6912 352
+site fixtures {'A': 80, 'C': 12, 'D': 132, 'F': 1800}
++ python3 verification/tests/supplement.py
+Pair G 100 0 deposits [60, 0] cash 40 remaining [0, 60]
+Pair G 100 1 deposits [0, 60] cash 40 remaining [60, 0]
+Pair G 120 0 deposits [60, 60] cash 0 remaining [0, 0]
+Pair G 120 1 deposits [60, 60] cash 0 remaining [0, 0]
+All journal changes match Journal.entries. Forecast and debt examples OK
++ node verification/tests/site.cjs
+A 80 exact fixture comparisons
+C 12 exact fixture comparisons
+D 132 exact fixture comparisons
+F 1800 exact fixture comparisons
+B/E all 8 traces, both boundaries, reserve and supplier controls OK
++ '[' -n '' ']'
++ lean --version
+Lean (version 4.31.0, x86_64-apple-darwin24.6.0, commit 68218e876d2a38b1985b8590fff244a83c321783, Release)
++ lean -DwarningAsError=true verification/lean/Capacity.lean
+'Capacity.cutoff' depends on axioms: [propext, Quot.sound]
+'Capacity.leastFunds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Capacity.edges' depends on axioms: [propext, Quot.sound]
+'Capacity.issues' does not depend on any axioms
+'Capacity.route' depends on axioms: [propext, Quot.sound]
+'Capacity.noAccess' depends on axioms: [propext, Quot.sound]
+'Capacity.institutional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Capacity.blocked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Capacity.timing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Capacity.lostDecision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Capacity.books' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Capacity.posting' depends on axioms: [propext, Quot.sound]
+'Capacity.competing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Capacity.foresight' does not depend on any axioms
++ lean -DwarningAsError=true verification/lean/Journal.lean
+'Journal.allEntries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Journal.consolidated' depends on axioms: [propext, Quot.sound]
+'Journal.noCommonLimit' does not depend on any axioms
+'Journal.rollover' depends on axioms: [propext, Classical.choice, Quot.sound]
++ set +x
+Replay passed

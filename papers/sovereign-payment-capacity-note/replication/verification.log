@@ -1,0 +1,38 @@
+Lean (version 4.31.0, x86_64-apple-darwin24.6.0, commit 68218e876d2a38b1985b8590fff244a83c321783, Release)
+'SovereignPaymentCapacity.sequence' depends on axioms: [propext, Quot.sound]
+'Liquidity.draws' depends on axioms: [propext, Quot.sound]
+'Liquidity.prefixes' depends on axioms: [propext, Quot.sound]
+'Liquidity.total_mono' depends on axioms: [propext, Quot.sound]
+'Liquidity.minimum' depends on axioms: [propext, Quot.sound]
+'Liquidity.bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Liquidity.decisive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Liquidity.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Liquidity.once' depends on axioms: [propext, Quot.sound]
+'Liquidity.splitDates' depends on axioms: [propext, Classical.choice, Quot.sound]
+daily.csv same as saved: True
+yields.csv same as saved: True
+withdrawal share, negative closes, median positive, max positive, min distance to zero (USD m) 1/10 0 None 0.0 565.8
+withdrawal share, negative closes, median positive, max positive, min distance to zero (USD m) 1/4 9 5949.75 13605.0 427.25
+withdrawal share, negative closes, median positive, max positive, min distance to zero (USD m) 1/2 28 20691.25 41887.5 384.5
+withdrawal share, negative closes, median positive, max positive, min distance to zero (USD m) 3/4 44 36855.625 72658.25 789.25
+withdrawal share, negative closes, median positive, max positive, min distance to zero (USD m) 1 56 56840.5 110096.0 1218.0
+Table 2. Percent, dates, median, maximum in billions [(10, 0, 'n.a.', '0.00'), (25, 9, '5.95', '13.61'), (50, 28, '20.69', '41.89'), (75, 44, '36.86', '72.66'), (100, 56, '56.84', '110.10')]
+Peak day 2011-03-31
+Days negative by weekday, Monday = 0 [(0, 4), (1, 3), (2, 2), (3, 44), (4, 3)]
+At cap 0 number of day-end deficits exceeding cap 56
+At cap 25000 number of day-end deficits exceeding cap 45
+At cap 50000 number of day-end deficits exceeding cap 32
+At cap 100000 number of day-end deficits exceeding cap 3
+At cap 110096 number of day-end deficits exceeding cap 0
+With redemptions also excluded, negative close count (different contracts) 1
+December 15, Fed account. Residual using reported totals, USD m 1
+December 15, no debt receipts. Endpoint via closing, via flows, deficit upper bound -86257 -86256 136196
+Dec 13 subtotal non-SOMA estimated settlement amount ($), naive closing residual ($m) 20996806381.11390600 85628.193618886094
+Dec 13 cover ratio 3.533650674688155852374003511
+Treasury ten-year proxy, N, minimum, maximum 1000 (Decimal('1.37'), '2016-07-05') (Decimal('3.04'), '2013-12-31')
+Independent schedule and maturity checks 108000
+No sale gaps, sale gaps, minimums [0, 80, 0] [-60, 20, 5] 80 20
+No sale gaps, sale gaps, minimums [0, 80, 80] [-60, 20, 85] 80 85
+No sale gaps, sale gaps, minimums [0, 80, 77] [-60, 20, 82] 80 82
+No sale gaps, sale gaps, minimums [0, 80, -10] [-60, 20, -5] 80 20
+All checks passed

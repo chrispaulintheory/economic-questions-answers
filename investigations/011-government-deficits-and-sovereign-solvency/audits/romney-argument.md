@@ -1,0 +1,21 @@
+# Which argument did Romney make?
+
+**The documented case concerns spending, borrowing, failure to balance the budget and the risk of needing rescue.** Under the proposed no-borrowing test, I found no step in Romney's documented argument that explains how the federal government would lose the ability to pay its dollar bills.
+
+## What the sources establish
+
+* **4 November 2011.** In [Remarks at the Americans for Prosperity Conference, Washington, D.C.](https://www.presidency.ucsb.edu/documents/remarks-the-americans-for-prosperity-conference-washington-dc), the paragraph beginning “Over the last 33 months” links Obama's spending and borrowing, the share of spending financed through borrowing, and the prospect of following Greece, Italy and Spain. Romney adds “But there is no nation big enough to bail us out.” He later describes his budget experience in Massachusetts and business. This is direct documentary evidence for the borrowing and bailout analogy. The comparison alone establishes no common financial constraint.
+* **27 November.** The [campaign's WMUR excerpt](https://www.presidency.ucsb.edu/documents/romney-campaign-press-release-romney-president-obama-not-leading-spending) explicitly connects failure to balance the budget with movement toward Greece.
+* **19 December.** The [reported passage](https://moslereconomics.com/2011/12/21/romney-us-could-face-financial-crisis-like-greece-italy-if-obama-is-reelected/) supplies the condition, horizon and strength of the warning. It separately mentions unemployment and business investment moving abroad. Choosing where to build a factory differs from refusing to buy Treasury securities. The report does not establish which causes which. The complete exchange remains unverified. [Attribution limits](../forecast/original-claim-and-criteria.md) still apply.
+
+The November 4 source was identified during follow-up on 19 December 2026 UTC, after the [original judgment](../forecast/ex-ante-verdict.md). It sharpens attribution without modifying the dated record. These sources document a public argument. They cannot uniquely identify the speaker's private reasoning.
+
+## The narrow test
+
+A borrowing crisis would require the United States to need outside lenders on terms it could no longer obtain or afford. That is an inference needed to make the analogy work, **not** a verified quotation or an assertion that Romney explicitly declared bond sales indispensable. His forecast concerned continuation of the then-current course.
+
+Assume no new public securities, zero interest on reserves, floating dollars, no conversion promise, and a Treasury and central bank willing and able to settle all valid dollar obligations directly. Existing coupons and principal still come due. When a $100 bond matures, credit $100 through the holder's bank and cancel the bond. That exchanges assets at redemption. A separate $10 net fiscal payment adds $10 of net financial assets outside government. Neither transaction needs a new buyer. A resale at a discount between private investors cannot raise the fixed coupon the Treasury promised.
+
+There is no new borrowing rate for lenders to force up and no rollover that can fail. The stated assumptions remove the need for a foreign dollar bailout due to failed borrowing. This defeats the inference from deficits alone to that outcome. It tests whether dependence on lenders is inherent. The historical United States did sell bonds, so its actual exposure requires the [separate dated assessment](../forecast/ex-ante-verdict.md). The contemporary case reviewed here did not establish why borrowing costs or access were very likely to deteriorate enough by January 2017.
+
+**Scope correction.** My earlier discussion supplied alternative stories about import costs and bank losses. They supply no evidence for Romney's stated argument. The earlier money simulations also paid interest on reserves. The follow-up [accounting checks](../verification/logs/no-issues-check.log) verify the exact zero setting. The [additional stress calculations](../verification/python/no_issues.py) are preserved separately for reproducibility and excluded from the attribution and risk verdict. The original scenario weights on the response of prices to balances are unestimated, and an assumed reaction cannot establish its likelihood.

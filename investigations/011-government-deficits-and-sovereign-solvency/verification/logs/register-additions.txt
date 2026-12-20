@@ -1,0 +1,51 @@
+../../knowledge/assumptions.md
+
+## 011 · Fiscal deficits and sovereign crisis risk · 19 December 2026
+
+ASM-011-1 through 18 separate funding access, maturity, fiscal, portfolio, bank, output and exchange assumptions. The behavioral coefficients are stress inputs.
+
+[Investigation record](../investigations/011-government-deficits-and-sovereign-solvency/knowledge-register.md) · [Details](../investigations/011-government-deficits-and-sovereign-solvency/assumptions-register.md) · [Sources and limits](../investigations/011-government-deficits-and-sovereign-solvency/sources.md)
+
+../../knowledge/counterexamples.md
+
+## 011 · Fiscal deficits and sovereign crisis risk · 19 December 2026
+
+CEX-011-A through G separate persistent deficits from default, balance from financial stability and dollar payment from real purchasing power.
+
+[Investigation record](../investigations/011-government-deficits-and-sovereign-solvency/knowledge-register.md) · [Details](../investigations/011-government-deficits-and-sovereign-solvency/audits/mathematical-audit.md) · [Sources and limits](../investigations/011-government-deficits-and-sovereign-solvency/sources.md)
+
+../../knowledge/definitions.md
+
+## 011 · Fiscal deficits and sovereign crisis risk · 19 December 2026
+
+DEF-011-1 and 2 distinguish term-market exit, costly refinancing, payment failure and wider distress, and distinguish tax shortfalls from total deficits.
+
+[Investigation record](../investigations/011-government-deficits-and-sovereign-solvency/knowledge-register.md) · [Details](../investigations/011-government-deficits-and-sovereign-solvency/forecast/original-claim-and-criteria.md) · [Sources and limits](../investigations/011-government-deficits-and-sovereign-solvency/sources.md)
+
+../../knowledge/empirical-findings.md
+
+## 011 · Fiscal deficits and sovereign crisis risk · 19 December 2026
+
+EMP-011-1 through 5 separate the reported forecast, 2011 evidence and subsequent US outcomes. Very high risk was insufficiently supported. The nonoccurrence cannot calibrate that judgment.
+
+[Investigation record](../investigations/011-government-deficits-and-sovereign-solvency/knowledge-register.md) · [Details](../investigations/011-government-deficits-and-sovereign-solvency/case-studies/historical-forecast-evaluation.md) · [Sources and limits](../investigations/011-government-deficits-and-sovereign-solvency/sources.md)
+
+../../knowledge/open-questions.md
+
+## 011 · Fiscal deficits and sovereign crisis risk · 19 December 2026
+
+Q-011-1 through 8 and HYP-011-1 through 3 address attribution, pricing, collateral, monetary demand, incidence and identification.
+
+[Investigation record](../investigations/011-government-deficits-and-sovereign-solvency/knowledge-register.md) · [Details](../investigations/011-government-deficits-and-sovereign-solvency/unresolved-questions.md) · [Sources and limits](../investigations/011-government-deficits-and-sovereign-solvency/sources.md)
+
+../../knowledge/theorems.md
+
+## 011 · Fiscal deficits and sovereign crisis risk · 19 December 2026
+
+THM-011-A through F and ID-011-1/2 cover repricing bounds, continuing payments, attainable cash, debt dynamics, present value and amplification. The register distinguishes formal and written proofs.
+
+[Investigation record](../investigations/011-government-deficits-and-sovereign-solvency/knowledge-register.md) · [Details](../investigations/011-government-deficits-and-sovereign-solvency/verification/lean/README.md) · [Sources and limits](../investigations/011-government-deficits-and-sovereign-solvency/sources.md)
+
+../../knowledge/empirical-findings.md
+
+EMP-011-6 • [November 4, 2011 speech and limits of attribution](../investigations/011-government-deficits-and-sovereign-solvency/audits/romney-argument.md). Romney linked continued spending and borrowing to the European comparison and the prospect of an unavailable bailout. The exact December mechanism remains incompletely documented.

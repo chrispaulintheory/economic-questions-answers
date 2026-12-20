@@ -1,0 +1,94 @@
+110 x 61 months. No new issues, no reserve interest. All principal and coupon checks passed.
+spec extension f | net coupons principal closingH closingB peakPrice first6 peakDollarFall first20
+original_zero 0 0 1139.6521 745.3073 5943.8759 8696.197 2772.6071 2.0677 - 0.2184 -
+original_zero 0 0.1 988.8228 745.3073 5943.8759 8545.3677 2772.6071 3.7422 - 4.084 -
+original_zero 0 0.25 889.2529 745.3073 5943.8759 8445.7978 2772.6071 6.2233 2015-10-19 9.4327 -
+original_zero 0 0.5 736.3188 745.3073 5943.8759 8292.8638 2772.6071 10.2768 2013-07-19 17.2957 -
+original_zero 0 1 304.726 745.3073 5943.8759 7861.2709 2772.6071 17.5276 2012-12-19 29.0757 2013-09-19
+original_zero 1 0 2478.0718 745.3073 5943.8759 10034.6167 2772.6071 2.0677 - 0.2184 -
+original_zero 1 0.1 2321.2827 745.3073 5943.8759 9877.8276 2772.6071 3.9919 - 4.6519 -
+original_zero 1 0.25 2211.8937 745.3073 5943.8759 9768.4387 2772.6071 6.852 2015-01-19 10.7436 -
+original_zero 1 0.5 2033.6437 745.3073 5943.8759 9590.1887 2772.6071 11.5254 2013-06-19 19.5623 -
+original_zero 1 1 1535.9716 745.3073 5943.8759 9092.5165 2772.6071 19.8777 2012-12-19 32.448 2013-08-19
+runoff 0 0 1173.224 745.3073 5943.8759 8729.7689 2772.6071 2.0201 - 0.0 -
+runoff 0 0.1 1105.1769 745.3073 5943.8759 8661.7218 2772.6071 2.3209 - 0.7149 -
+runoff 0 0.25 1005.6055 745.3073 5943.8759 8562.1505 2772.6071 2.7559 - 1.7382 -
+runoff 0 0.5 846.2082 745.3073 5943.8759 8402.7532 2772.6071 3.4456 - 3.3353 -
+runoff 0 1 551.2432 745.3073 5943.8759 8107.7882 2772.6071 4.7259 - 6.2219 -
+runoff 1 0 2512.1706 745.3073 5943.8759 10068.7155 2772.6071 2.0201 - 0.0 -
+runoff 1 0.1 2416.6785 745.3073 5943.8759 9973.2234 2772.6071 2.5585 - 1.2729 -
+runoff 1 0.25 2276.4728 745.3073 5943.8759 9833.0178 2772.6071 3.2891 - 2.9574 -
+runoff 1 0.5 2050.7791 745.3073 5943.8759 9607.3241 2772.6071 4.3255 - 5.2714 -
+runoff 1 1 1628.5915 745.3073 5943.8759 9185.1365 2772.6071 6.1116 2015-03-19 9.1357 -
+no_stock 0 0 427.9167 0.0 0.0 2040.5857 0.0 2.0201 - 0.0 -
+no_stock 0 0.1 386.5018 0.0 0.0 1999.1708 0.0 2.2028 - 0.4392 -
+no_stock 0 0.25 326.0619 0.0 0.0 1938.7309 0.0 2.4716 - 1.0813 -
+no_stock 0 0.5 229.7306 0.0 0.0 1842.3996 0.0 2.9074 - 2.1111 -
+no_stock 0 1 52.8427 0.0 0.0 1665.5117 0.0 3.7373 - 4.0361 -
+no_stock 1 0 1766.8633 0.0 0.0 3379.5323 0.0 2.0201 - 0.0 -
+no_stock 1 0.1 1698.2578 0.0 0.0 3310.9268 0.0 2.3906 - 0.8771 -
+no_stock 1 0.25 1597.5831 0.0 0.0 3210.2521 0.0 2.8942 - 2.0471 -
+no_stock 1 0.5 1435.6594 0.0 0.0 3048.3284 0.0 3.6225 - 3.7092 -
+no_stock 1 1 1133.2081 0.0 0.0 2745.8771 0.0 4.9351 - 6.6385 -
+quarter_swap 1 1 980.5955 745.3073 5943.8759 8537.1405 2772.6071 8.5632 2013-09-19 14.0557 -
+full_swap 0 0 1173.224 745.3073 5943.8759 8729.7689 2772.6071 2.0201 - 0.0 -
+full_swap 0 0.1 825.2267 745.3073 5943.8759 8381.7716 2772.6071 3.6327 - 3.7302 -
+full_swap 0 0.25 314.4408 745.3073 5943.8759 7870.9858 2772.6071 5.733 - 8.3202 -
+full_swap 0 0.5 -506.7538 745.3073 5943.8759 7049.7912 2772.6071 8.9052 2013-07-19 14.6971 -
+full_swap 0 1 -2035.9955 745.3073 5943.8759 5520.5494 2772.6071 14.4085 2012-12-19 24.4229 2013-10-19
+full_swap 1 0 2512.1706 745.3073 5943.8759 10068.7155 2772.6071 2.0201 - 0.0 -
+full_swap 1 0.1 2133.9748 745.3073 5943.8759 9690.5197 2772.6071 3.8689 - 4.2693 -
+full_swap 1 0.25 1578.2938 745.3073 5943.8759 9134.8387 2772.6071 6.2079 2015-05-19 9.2784 -
+full_swap 1 0.5 683.4949 745.3073 5943.8759 8240.0398 2772.6071 9.6087 2013-06-19 16.0151 -
+full_swap 1 1 -987.6733 745.3073 5943.8759 6568.8716 2772.6071 15.4569 2012-12-19 26.0661 2013-09-19
+weaker_pass 1 1 2013.9497 745.3073 5943.8759 9570.4947 2772.6071 4.9209 - 9.5598 -
+fx_only 1 1 2621.2736 745.3073 5943.8759 10177.8185 2772.6071 2.8369 - 11.4332 -
+fixed_expect 1 1 1879.7056 745.3073 5943.8759 9436.2506 2772.6071 5.0234 - 8.1792 -
+exports 1 1 1126.0035 745.3073 5943.8759 8682.5485 2772.6071 5.6603 - 8.2091 -
+fixed_tax 1 1 2706.474 745.3073 5943.8759 10263.0189 2772.6071 7.4537 2014-10-19 11.8697 -
+large_buffer 1 1 2110.7207 745.3073 5943.8759 9667.2656 2772.6071 4.7467 - 6.2042 -
+first f on 0:.01:2 grid and month for 6% price, 20% dollar fall runoff 0 (1.54, '2014-09-19') None
+first f on 0:.01:2 grid and month for 6% price, 20% dollar fall runoff 1 (0.97, '2015-08-19') None
+first f on 0:.01:2 grid and month for 6% price, 20% dollar fall no_stock 0 None None
+first f on 0:.01:2 grid and month for 6% price, 20% dollar fall no_stock 1 (1.46, '2015-03-19') None
+first f on 0:.01:2 grid and month for 6% price, 20% dollar fall quarter_swap 0 (0.74, '2014-12-19') None
+first f on 0:.01:2 grid and month for 6% price, 20% dollar fall quarter_swap 1 (0.56, '2015-08-19') (1.65, '2014-12-19')
+first f on 0:.01:2 grid and month for 6% price, 20% dollar fall full_swap 0 (0.27, '2015-10-19') (0.76, '2014-11-19')
+first f on 0:.01:2 grid and month for 6% price, 20% dollar fall full_swap 1 (0.24, '2015-12-19') (0.68, '2015-03-19')
+first f on 0:.01:2 grid and month for 6% price, 20% dollar fall weaker_pass 0 None None
+first f on 0:.01:2 grid and month for 6% price, 20% dollar fall weaker_pass 1 (1.47, '2015-09-19') None
+first f on 0:.01:2 grid and month for 6% price, 20% dollar fall fx_only 0 None None
+first f on 0:.01:2 grid and month for 6% price, 20% dollar fall fx_only 1 None (1.77, '2017-01-19')
+first f on 0:.01:2 grid and month for 6% price, 20% dollar fall fixed_expect 0 None None
+first f on 0:.01:2 grid and month for 6% price, 20% dollar fall fixed_expect 1 (1.4, '2015-07-19') None
+first f on 0:.01:2 grid and month for 6% price, 20% dollar fall exports 0 (1.72, '2014-06-19') None
+first f on 0:.01:2 grid and month for 6% price, 20% dollar fall exports 1 (1.13, '2015-02-19') None
+first f on 0:.01:2 grid and month for 6% price, 20% dollar fall fixed_tax 0 (1.36, '2015-02-19') None
+first f on 0:.01:2 grid and month for 6% price, 20% dollar fall fixed_tax 1 (0.72, '2016-12-19') (1.96, '2017-01-19')
+first f on 0:.01:2 grid and month for 6% price, 20% dollar fall large_buffer 0 None None
+first f on 0:.01:2 grid and month for 6% price, 20% dollar fall large_buffer 1 (1.65, '2015-11-19') None
+FY16 expansion (%), first round at 1/3 (%), spend multiplier for price screen (0/2% slack)
+2.1664050235478807 0.7221350078492935 1.8101733447002026 2.769565217391307
+Treasury share of Feb 2011 tri-party collateral (%) 32.72201066260472
+Unhedged imported cost increase at 20% dollar fall, pass-through 100/20%, firm buffer, bank exposure boundary
+3.75 0.75 3 0.625
+Liquidity restored by full payout on 100 par posted against 98. Post-repayment cash 2
+w tax f peakInputCostPct firstGapFull firstGapLow 0 0 0.5 3.45 - -
+w tax f peakInputCostPct firstGapFull firstGapLow 0 0 1 6.635 - -
+w tax f peakInputCostPct firstGapFull firstGapLow 0 0 1.5 9.644 - -
+w tax f peakInputCostPct firstGapFull firstGapLow 0 1 0.5 5.565 - -
+w tax f peakInputCostPct firstGapFull firstGapLow 0 1 1 10.054 - -
+w tax f peakInputCostPct firstGapFull firstGapLow 0 1 1.5 14.124 - -
+w tax f peakInputCostPct firstGapFull firstGapLow 0.25 0 0.5 6.882 - -
+w tax f peakInputCostPct firstGapFull firstGapLow 0.25 0 1 13.015 - -
+w tax f peakInputCostPct firstGapFull firstGapLow 0.25 0 1.5 18.77 - -
+w tax f peakInputCostPct firstGapFull firstGapLow 0.25 1 0.5 8.932 - -
+w tax f peakInputCostPct firstGapFull firstGapLow 0.25 1 1 16.354 - -
+w tax f peakInputCostPct firstGapFull firstGapLow 0.25 1 1.5 23.078 2014-03-19 -
+w tax f peakInputCostPct firstGapFull firstGapLow 1 0 0.5 17.229 - -
+w tax f peakInputCostPct firstGapFull firstGapLow 1 0 1 32.315 2013-06-19 -
+w tax f peakInputCostPct firstGapFull firstGapLow 1 0 1.5 46.691 2013-02-19 -
+w tax f peakInputCostPct firstGapFull firstGapLow 1 1 0.5 19.069 - -
+w tax f peakInputCostPct firstGapFull firstGapLow 1 1 1 35.256 2013-05-19 -
+w tax f peakInputCostPct firstGapFull firstGapLow 1 1 1.5 50.491 2013-01-19 -
+All zero-rate follow-up checks passed

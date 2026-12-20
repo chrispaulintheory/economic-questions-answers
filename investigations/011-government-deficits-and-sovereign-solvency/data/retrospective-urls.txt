@@ -1,0 +1,10 @@
+macro https://api.worldbank.org/v2/country/USA/indicator/NY.GDP.MKTP.KD.ZG?date=2011:2016&format=json
+bank https://banks.data.fdic.gov/api/failures?filters=FAILDATE:%5B2013-01-20%20TO%202017-01-19%5D&limit=250
+au https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/od/auctions_query?filter=auction_date:gte:2011-12-19,auction_date:lt:2017-01-20,security_type:eq:Note&page%5Bsize%5D=1000
+debt https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v2/accounting/od/debt_to_penny?filter=record_date:gte:2011-12-19,record_date:lte:2017-01-20&page%5Bsize%5D=2000
+fed https://www.federalreserve.gov/datadownload/Output.aspx?rel=H10&filetype=zip
+prices https://api.bls.gov/publicAPI/v2/timeseries/data/CUUR0000SA0?startyear=2011&endyear=2016
+unemp https://api.bls.gov/publicAPI/v2/timeseries/data/LNS14000000?startyear=2011&endyear=2016
+jobs https://api.bls.gov/publicAPI/v2/timeseries/data/CES0000000001?startyear=2011&endyear=2016
+net2 https://bidenwhitehouse.archives.gov/wp-content/uploads/2024/03/hist03z2_fy2025.xlsx
+his2 https://bidenwhitehouse.archives.gov/wp-content/uploads/2024/03/hist01z1_fy2025.xlsx

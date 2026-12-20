@@ -1,0 +1,8 @@
+tax 5 snapshots {'cash': 0, 'reserves': 220, 'deposit': 120, 'tax': 0, 'invoice': 0, 'advance': 0, 'bank bond': 0, 'saver bond': 0, 'transit': 0, 'supplier deposit': 100}
+bank 5 snapshots {'cash': 0, 'reserves': 220, 'deposit': 200, 'tax': 80, 'invoice': 0, 'advance': 0, 'bank bond': 80, 'saver bond': 0, 'transit': 0, 'supplier deposit': 100}
+saver 5 snapshots {'cash': 0, 'reserves': 220, 'deposit': 120, 'tax': 80, 'invoice': 0, 'advance': 0, 'bank bond': 0, 'saver bond': 80, 'transit': 0, 'supplier deposit': 100}
+advance 5 snapshots {'cash': 0, 'reserves': 300, 'deposit': 200, 'tax': 80, 'invoice': 0, 'advance': 80, 'bank bond': 0, 'saver bond': 0, 'transit': 0, 'supplier deposit': 100}
+none 3 snapshots {'cash': 20, 'reserves': 200, 'deposit': 200, 'tax': 80, 'invoice': 100, 'advance': 0, 'bank bond': 0, 'saver bond': 0, 'transit': 0, 'supplier deposit': 0}
+late 4 snapshots {'cash': 100, 'reserves': 120, 'deposit': 200, 'tax': 80, 'invoice': 100, 'advance': 0, 'bank bond': 80, 'saver bond': 0, 'transit': 0, 'supplier deposit': 0}
+partial 4 snapshots {'cash': 99, 'reserves': 121, 'deposit': 200, 'tax': 80, 'invoice': 100, 'advance': 0, 'bank bond': 79, 'saver bond': 0, 'transit': 0, 'supplier deposit': 0}
+outage 4 snapshots {'cash': 0, 'reserves': 300, 'deposit': 200, 'tax': 80, 'invoice': 100, 'advance': 80, 'bank bond': 0, 'saver bond': 0, 'transit': 100, 'supplier deposit': 0}

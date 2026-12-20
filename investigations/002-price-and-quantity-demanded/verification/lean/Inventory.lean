@@ -1,0 +1,277 @@
+import Rubinstein.Lecture01.Preferences
+import Rubinstein.Lecture01.Indifference
+import Rubinstein.Lecture02.ContourContinuity
+import Rubinstein.Lecture02.Utility
+import Rubinstein.Lecture03.Choice
+import Rubinstein.Lecture03.Correspondences
+import Rubinstein.Lecture03.Satisficing
+import Rubinstein.Lecture04.Monotonicity
+import Rubinstein.Lecture04.Continuity
+import Rubinstein.Lecture04.Convexity
+import Rubinstein.Lecture04.UtilityRepresentation
+import Rubinstein.Lecture04.Differentiability
+import Rubinstein.Lecture04.Homothetic
+import Rubinstein.Lecture04.QuasiLinear
+import Rubinstein.Lecture05.ConsumerProblem
+import Rubinstein.Lecture05.DifferentiableConsumerProblem
+import Rubinstein.Lecture05.WalrasLaw
+import Rubinstein.Lecture05.DemandFunction
+import Rubinstein.Lecture05.RationalizableDemand
+import Rubinstein.Lecture05.LawOfDemand
+import Rubinstein.Lecture06.IndirectPreferences
+import Rubinstein.Lecture06.BudgetSetPreferences
+import Rubinstein.Lecture06.RoysIdentity
+import Rubinstein.Lecture06.PrimeDualConsumer
+import Rubinstein.Lecture06.HicksianProperties
+import Exams.MIT14121.CESDemand
+import Exams.MIT14121.CESIndirectUtility
+import Exams.MIT14121.LinearLeontief
+import Exams.MIT14121.CESLimits
+import Exams.MIT14121.ElasticityOfSubstitution
+import Exams.MIT14121.FisherDemand
+import Exams.MIT14121.QuasiLinearDemand
+import Exams.MIT14121.QuasiLinearHicksianDemand
+import Exams.MIT14121.MaxAddMinUtility
+import Exams.MIT14121.MaxAddMinDemand
+import Exams.MIT14121.UtilityFromExpenditure
+import Exams.MIT14121.RecoveredUtility
+import Exams.MIT14121.RepresentativeConsumer
+import Exams.MIT14121.DeadweightLoss
+import Exams.MIT14121.DeadweightLossSign
+import Exams.MIT14121.Substitutes
+import Exams.MIT14121.SubstitutesExistence
+import Exams.MIT14121.DeprivationPayment
+import Exams.MIT14121.GeometricMeanExpenditure
+import Exams.MIT14121.GeometricMeanHicksianDemand
+import Exams.MIT14121.GeometricMeanCompensatingVariation
+import Exams.MIT14121.GeometricMeanPriceIndexes
+import Exams.MIT14121.GeometricMeanCostOfLiving
+import Exams.MIT14121.IncreasingDifferences
+import Exams.MIT14121.DemandElasticity
+import Exams.MIT14121.MonopolyOutput
+import Exams.MIT14121.FeedingPopulation
+
+#print axioms Rubinstein.Lecture01.WeakPreference
+#print axioms Rubinstein.Lecture01.WeakPreference.Indiff
+#print axioms Rubinstein.Lecture01.WeakPreference.Strict
+#print axioms Rubinstein.Lecture01.WeakPreference.upperContour
+#print axioms Rubinstein.Lecture02.Represents
+#print axioms Rubinstein.Lecture02.IsUtilityFunction
+#print axioms Rubinstein.Lecture02.HasUtilityRepresentation
+#print axioms Rubinstein.Lecture02.represents_comp_strictMono
+#print axioms Rubinstein.Lecture03.ChoiceFunction
+#print axioms Rubinstein.Lecture01.WeakPreference.IsBestIn
+#print axioms Rubinstein.Lecture03.inducedChoiceFunction
+#print axioms Rubinstein.Lecture03.ChoiceFunction.IsRationalizable
+#print axioms Rubinstein.Lecture03.ChoiceFunction.SatisfiesConditionAlpha
+#print axioms Rubinstein.Lecture03.inducedChoiceFunction_satisfiesConditionAlpha
+#print axioms Rubinstein.Lecture03.revealedRel
+#print axioms Rubinstein.Lecture03.rationalizable_of_conditionAlpha_of_small_subsets
+#print axioms Rubinstein.Lecture03.strictRevealedRel
+#print axioms Rubinstein.Lecture03.rationalizable_of_conditionAlpha_of_union_closed
+#print axioms Rubinstein.Lecture03.ChoiceCorrespondence
+#print axioms Rubinstein.Lecture03.inducedChoiceCorrespondence
+#print axioms Rubinstein.Lecture03.ChoiceCorrespondence.SatisfiesWA
+#print axioms Rubinstein.Lecture03.ChoiceCorrespondence.SatisfiesConditionAlpha
+#print axioms Rubinstein.Lecture03.ChoiceCorrespondence.SatisfiesConditionBeta
+#print axioms Rubinstein.Lecture03.conditionAlpha_conditionBeta_iff_satisfiesWA
+#print axioms Rubinstein.Lecture03.ChoiceCorrespondence.IsRationalizable
+#print axioms Rubinstein.Lecture03.revealedRelCorr
+#print axioms Rubinstein.Lecture03.rationalizable_of_conditionAlpha_conditionBeta_of_small_subsets
+#print axioms Rubinstein.Lecture03.satisficingSet
+#print axioms Rubinstein.Lecture03.IsSatisficingChoice
+#print axioms Rubinstein.Lecture03.satisficingChoiceFunction
+#print axioms Rubinstein.Lecture03.satisficingChoiceFunction_satisfiesConditionAlpha
+#print axioms Rubinstein.Lecture03.satisficingChoiceFunction_isRationalizable
+#print axioms Rubinstein.Lecture04.nonnegOrthant
+#print axioms Rubinstein.Lecture01.WeakPreference.IsMonotone
+#print axioms Rubinstein.Lecture01.WeakPreference.IsStronglyMonotone
+#print axioms Rubinstein.Lecture01.WeakPreference.IsNonsatiatedAt
+#print axioms Rubinstein.Lecture01.WeakPreference.IsContinuous
+#print axioms Rubinstein.Lecture04.isContinuous_of_continuous_utility
+#print axioms Rubinstein.Lecture01.WeakPreference.IsConvex1
+#print axioms Rubinstein.Lecture01.WeakPreference.IsConvex2
+#print axioms Rubinstein.Lecture01.WeakPreference.IsConvex3
+#print axioms Rubinstein.Lecture01.WeakPreference.isConvex_tfae
+#print axioms Rubinstein.Lecture01.WeakPreference.IsStrictlyConvex
+#print axioms Rubinstein.Lecture04.IsQuasiconcaveOnOrthant
+#print axioms Rubinstein.Lecture04.isConvex1_iff_quasiconcave_of_represents
+#print axioms Rubinstein.Lecture04.exists_continuous_utility_representation
+#print axioms Rubinstein.Lecture01.WeakPreference.IsImprovement
+#print axioms Rubinstein.Lecture01.WeakPreference.IsImprovementDirection
+#print axioms Rubinstein.Lecture01.WeakPreference.IsDifferentiableAt
+#print axioms Rubinstein.Lecture01.WeakPreference.IsDifferentiable
+#print axioms Rubinstein.Lecture04.HasGradientField
+#print axioms Rubinstein.Lecture04.IsDifferentiableUtility
+#print axioms Rubinstein.Lecture04.aux_residue_nonorigin_witness
+#print axioms Rubinstein.Lecture04.isDifferentiable_of_represents_differentiable_stronglyIncreasing_quasiconcave
+#print axioms Rubinstein.Lecture01.WeakPreference.IsHomothetic
+#print axioms Rubinstein.Lecture04.exists_continuous_homogeneous_utility_representation
+#print axioms Rubinstein.Lecture01.WeakPreference.IsQuasiLinear
+#print axioms Rubinstein.Lecture04.exists_quasiLinear_utility_representation
+#print axioms Rubinstein.Lecture01.WeakPreference.IsQuasiLinearAll
+#print axioms Rubinstein.Lecture04.exists_positiveLinear_utility_representation
+#print axioms Rubinstein.Lecture05.budgetSet
+#print axioms Rubinstein.Lecture05.isCompact_budgetSet
+#print axioms Rubinstein.Lecture05.nonempty_budgetSet
+#print axioms Rubinstein.Lecture05.exists_isBestIn_budgetSet_of_isContinuous
+#print axioms Rubinstein.Lecture05.IsConvexSet
+#print axioms Rubinstein.Lecture05.isConvexSet_budgetSet
+#print axioms Rubinstein.Lecture05.isConvexSet_setOf_isBestIn_of_isConvex1
+#print axioms Rubinstein.Lecture05.isConvexSet_setOf_isBestIn_budgetSet_of_isConvex1
+#print axioms Rubinstein.Lecture05.eq_of_isBestIn_budgetSet_of_isStrictlyConvex
+#print axioms Rubinstein.Lecture05.value_div_price_le_of_isBestIn_budgetSet_of_pos
+#print axioms Rubinstein.Lecture05.value_mul_price_eq_of_isBestIn_budgetSet_of_pos_pos
+#print axioms Rubinstein.Lecture05.isBestIn_budgetSet_of_value_div_price_le
+#print axioms Rubinstein.Lecture05.walras_law
+#print axioms Rubinstein.Lecture05.demand_continuous_of_isContinuous
+#print axioms Rubinstein.Lecture05.demandCorrespondence
+#print axioms Rubinstein.Lecture05.demandCorrespondence_closedGraph_of_isContinuous
+#print axioms Rubinstein.Lecture01.WeakPreference.ConsistentWithMaximizing
+#print axioms Rubinstein.Lecture01.WeakPreference.Rationalizes
+#print axioms Rubinstein.Lecture05.rel_of_eq_demand_of_mem_budgetSet
+#print axioms Rubinstein.Lecture05.strict_of_eq_demand_of_cost_lt_wealth
+#print axioms Rubinstein.Lecture05.compensated_law_of_demand
+#print axioms Rubinstein.Lecture06.indirectPreference
+#print axioms Rubinstein.Lecture06.indirectPreference_isPreferenceRelation
+#print axioms Rubinstein.Lecture06.indirectUtility
+#print axioms Rubinstein.Lecture06.indirectUtility_represents_indirectPreference
+#print axioms Rubinstein.Lecture06.choose_eq_of_strict_indirectPreference_diff_singleton
+#print axioms Rubinstein.Lecture06.budgetIndirectPreference
+#print axioms Rubinstein.Lecture06.budgetIndirectPreference_scale_indiff
+#print axioms Rubinstein.Lecture06.budgetIndirectPreference_of_price_le
+#print axioms Rubinstein.Lecture06.strict_budgetIndirectPreference_of_wealth_lt
+#print axioms Rubinstein.Lecture06.strict_budgetIndirectPreference_locallyPreserved
+#print axioms Rubinstein.Lecture06.budgetIndirectPreference_quasiconvex
+#print axioms Rubinstein.Lecture06.roy_hyperplane_supporting
+#print axioms Rubinstein.Lecture06.HasIndirectGradientField
+#print axioms Rubinstein.Lecture06.roy_identity
+#print axioms Rubinstein.Lecture06.demand
+#print axioms Rubinstein.Lecture06.demand_isBestIn
+#print axioms Rubinstein.Lecture06.demand_unique
+#print axioms Rubinstein.Lecture06.IsDualSolution
+#print axioms Rubinstein.Lecture06.hicksianDemand
+#print axioms Rubinstein.Lecture06.hicksianDemand_isDualSolution
+#print axioms Rubinstein.Lecture06.hicksianDemand_unique
+#print axioms Rubinstein.Lecture06.expenditure
+#print axioms Rubinstein.Lecture06.isBestIn_budgetSet_iff_isDualSolution_self
+#print axioms Rubinstein.Lecture06.hicksianDemand_scale_invariant
+#print axioms Rubinstein.Lecture06.expenditure_scale_linear
+#print axioms Rubinstein.Lecture06.expenditure_le_cost_hicksianDemand
+#print axioms Rubinstein.Lecture06.hicksianDemand_law_of_demand
+#print axioms Rubinstein.Lecture06.hicksianDemand_coord_le_of_price_increase
+#print axioms Rubinstein.Lecture06.expenditure_le_of_price_le
+#print axioms Rubinstein.Lecture06.hicksianDemand_indiff
+#print axioms Rubinstein.Lecture06.hicksianDemand_continuous_of_isContinuous
+#print axioms Rubinstein.Lecture06.expenditure_continuous_of_isContinuous
+#print axioms Rubinstein.Lecture06.expenditure_concave
+#print axioms Rubinstein.Lecture06.expenditure_hyperplane_supporting
+#print axioms Exams.MIT14121.PS3.walrasianDemand
+#print axioms Exams.MIT14121.PS3.cesUtility
+#print axioms Exams.MIT14121.PS3.cesDemand
+#print axioms Exams.MIT14121.PS3.mem_walrasianDemand_cesUtility_iff_mem_cesDemand
+#print axioms Exams.MIT14121.PS3.IsUMPValue
+#print axioms Exams.MIT14121.PS3.cesIndirectUtility
+#print axioms Exams.MIT14121.PS3.isUMPValue_cesUtility_iff_eq_cesIndirectUtility
+#print axioms Exams.MIT14121.PS3.mem_walrasianDemand_cesUtility_one_iff_mem_cesDemand_one
+#print axioms Exams.MIT14121.PS3.isUMPValue_cesUtility_one_iff_eq_cesIndirectUtility_one
+#print axioms Exams.MIT14121.PS3.leontiefUtility
+#print axioms Exams.MIT14121.PS3.leontiefDemand
+#print axioms Exams.MIT14121.PS3.leontiefIndirectUtility
+#print axioms Exams.MIT14121.PS3.mem_walrasianDemand_leontiefUtility_iff_mem_leontiefDemand
+#print axioms Exams.MIT14121.PS3.isUMPValue_leontiefUtility_iff_eq_leontiefIndirectUtility
+#print axioms Exams.MIT14121.PS3.ces_approaches_linear_and_leontief
+#print axioms Exams.MIT14121.PS3.IsElasticityOfSubstitution
+#print axioms Exams.MIT14121.PS3.isElasticityOfSubstitution_cesUtility
+#print axioms Exams.MIT14121.PS3.isElasticityOfSubstitution_cesUtility_book
+#print axioms Exams.MIT14121.PS3.fisherDemand1
+#print axioms Exams.MIT14121.PS3.fisherDemand2
+#print axioms Exams.MIT14121.PS3.IsLocallyNonsatiated
+#print axioms Exams.MIT14121.PS3.walrasResidual
+#print axioms Exams.MIT14121.PS3.mem_image_walrasianDemand_iff_eq_walrasResidual
+#print axioms Exams.MIT14121.PS3.fisherDemand_homogeneous_degree_zero
+#print axioms Exams.MIT14121.PS3.FisherRestrictions
+#print axioms Exams.MIT14121.PS3.exists_utility_fisherDemand_iff_fisherRestrictions
+#print axioms Exams.MIT14121.PS3.consumptionSet
+#print axioms Exams.MIT14121.PS3.IsStrictlyConvex
+#print axioms Exams.MIT14121.PS3.IsQuasiLinearInFirstGood
+#print axioms Exams.MIT14121.PS3.budgetSet
+#print axioms Exams.MIT14121.PS3.IsMarshallianDemand
+#print axioms Exams.MIT14121.PS3.eq_of_isMarshallianDemand
+#print axioms Exams.MIT14121.PS3.isMarshallianDemand_shiftFirst
+#print axioms Exams.MIT14121.PS3.marshallianDemand_otherGoods_independent_of_wealth
+#print axioms Exams.MIT14121.PS3.IsHicksianDemand
+#print axioms Exams.MIT14121.PS3.isMarshallianDemand_of_isHicksianDemand
+#print axioms Exams.MIT14121.PS3.hicksianDemand_otherGoods_independent_of_targetUtility
+#print axioms Exams.MIT14121.PS3.maxAddMinUtility
+#print axioms Exams.MIT14121.PS3.maxAddMinIndifferenceCurve
+#print axioms Exams.MIT14121.PS3.indifferent_iff_mem_maxAddMinIndifferenceCurve
+#print axioms Exams.MIT14121.PS3.hicksianDemandCorrespondence
+#print axioms Exams.MIT14121.PS3.maxAddMinMarshallianDemand
+#print axioms Exams.MIT14121.PS3.maxAddMinHicksianDemand
+#print axioms Exams.MIT14121.PS3.mem_walrasianDemand_maxAddMinUtility_iff_mem_maxAddMinMarshallianDemand
+#print axioms Exams.MIT14121.PS3.mem_hicksianDemandCorrespondence_maxAddMinUtility_iff_mem_maxAddMinHicksianDemand
+#print axioms Exams.MIT14121.PS4.IsIdentityOnAxes
+#print axioms Exams.MIT14121.PS4.isIdentityOnAxes_of_expenditure_eq
+#print axioms Exams.MIT14121.PS4.firstGoodRange
+#print axioms Exams.MIT14121.PS4.exists_utility_eq_iff_mem_firstGoodRange_of_expenditure_eq
+#print axioms Exams.MIT14121.PS4.sqrtSumSquared
+#print axioms Exams.MIT14121.PS4.continuous_strictMono_quasiconcave_expenditure_eq_iff_eq_sqrtSumSquared
+#print axioms Exams.MIT14121.PS4.aggregateDemand
+#print axioms Exams.MIT14121.PS4.exists_utilities_fixedShares_not_exists_positiveRepresentativeConsumer
+#print axioms Exams.MIT14121.PS5.IsHicksianDemand
+#print axioms Exams.MIT14121.PS5.deadweightLoss
+#print axioms Exams.MIT14121.PS5.IsDeadweightLossDerivative
+#print axioms Exams.MIT14121.PS5.aux_dwl_antitoneOn_hicksian
+#print axioms Exams.MIT14121.PS5.hasDerivAt_deadweightLoss_iff
+#print axioms Exams.MIT14121.PS5.IsTaxDeadweightLossDerivative
+#print axioms Exams.MIT14121.PS5.hasDerivAt_taxDeadweightLoss_iff
+#print axioms Exams.MIT14121.PS5.deadweightLoss_deriv_zero_and_pos
+#print axioms Exams.MIT14121.PS5.taxDeadweightLoss_deriv_zero
+#print axioms Exams.MIT14121.PS5.deadweightLoss_measures_deriv_book
+#print axioms Exams.MIT14121.PS5.AreSubstitutes
+#print axioms Exams.MIT14121.PS5.not_forall_areSubstitutes_symm
+#print axioms Exams.MIT14121.PS5.exists_areSubstitutes_and_not_areSubstitutes
+#print axioms Exams.MIT14121.PS5.exists_ne_areSubstitutes
+#print axioms Exams.MIT14121.PS5.exists_ne_areSubstitutes_book
+#print axioms Exams.MIT14121.PS5.IsDeprivationPaymentAtLevel
+#print axioms Exams.MIT14121.PS5.IsDeprivationPaymentAtWealth
+#print axioms Exams.MIT14121.PS5.not_forall_deprivationPaymentAtLevel_le_of_areSubstitutes
+#print axioms Exams.MIT14121.PS5.not_forall_deprivationPaymentAtWealth_le_of_areSubstitutes
+#print axioms Exams.MIT14121.PS5.not_forall_deprivationPaymentAtLevel_ge_of_areSubstitutes
+#print axioms Exams.MIT14121.PS5.not_forall_deprivationPaymentAtWealth_ge_of_areSubstitutes
+#print axioms Exams.MIT14121.PS5.IsGeometricMeanExpenditure
+#print axioms Exams.MIT14121.PS5.isLeast_expenditure_iff_isGeometricMeanExpenditure
+#print axioms Exams.MIT14121.PS5.IsGeometricMeanHicksianDemand
+#print axioms Exams.MIT14121.PS5.isHicksianDemand_iff_isGeometricMeanHicksianDemand
+#print axioms Exams.MIT14121.PS5.IsNegFourHundred
+#print axioms Exams.MIT14121.PS5.compensatingVariation_iff_isNegFourHundred
+#print axioms Exams.MIT14121.PS5.IsLaspeyresPriceIndex
+#print axioms Exams.MIT14121.PS5.IsPaaschePriceIndex
+#print axioms Exams.MIT14121.PS5.IsFiveHalvesAndEightFifths
+#print axioms Exams.MIT14121.PS5.priceIndexes_iff_isFiveHalvesAndEightFifths
+#print axioms Exams.MIT14121.PS5.IsCostOfLivingAdjustment
+#print axioms Exams.MIT14121.PS5.IsAbovePaascheAndBelowLaspeyres
+#print axioms Exams.MIT14121.PS5.paasche_lt_costOfLivingAdjustment_lt_laspeyres
+#print axioms Exams.MIT14121.PS6.increasingDifferences_comp_fst
+#print axioms Exams.MIT14121.PS6.increasingDifferences_comp_sub_iff_concaveOn
+#print axioms Exams.MIT14121.PS6.aux_deriv_nonpos_of_antitoneOn
+#print axioms Exams.MIT14121.PS6.antitone_abs_elasticity_iff_increasingDifferences_log
+#print axioms Exams.MIT14121.PS6.HasIncreasingDifferencesLog
+#print axioms Exams.MIT14121.PS6.greatest_maximizer_le_of_hasIncreasingDifferencesLog
+#print axioms Exams.MIT14121.PS6.hasIncreasingDifferencesLog_iff_antitone_abs_elasticity
+#print axioms Exams.MIT14121.PS6.concaveOn_profit_of_concaveOn_demand
+#print axioms Exams.MIT14121.PS6.not_exists_hasIncreasingDifferencesLog_not_concaveOn_demand_not_greatest_maximizer_le
+#print axioms Exams.MIT14121.PS6.aux_expDemand_antitoneOn
+#print axioms Exams.MIT14121.PS6.not_forall_concaveOn_demand_of_greatest_maximizer_le
+#print axioms Exams.MIT14121.PS5.monopolyOutput_antitoneOn_unitCost
+#print axioms Exams.MIT14121.PS2.expectedFine_lt_meterCost_of_bothGroupsNonempty
+#print axioms Exams.MIT14121.PS2.expectedFine_lt_meterCost_of_bothGroupsNonempty_of_strictConcave
+#print axioms Exams.MIT14121.PS2.expectedFine_lt_meterCost_of_bothGroupsNonempty_of_strictParker
+#print axioms Exams.MIT14121.PS2.meterFeederSet
+#print axioms Exams.MIT14121.PS2.IsFeederSetGrowingInFine
+#print axioms Exams.MIT14121.PS2.feederSet_growing_in_fine
+#print axioms Exams.MIT14121.PS2.IsFeederSetShrinkingInMeterCost
+#print axioms Exams.MIT14121.PS2.feederSet_shrinking_in_meterCost
+#print axioms Exams.MIT14121.PS2.IsFeederSetMovingWithDetectionProbabilityByFineSign
+#print axioms Exams.MIT14121.PS2.feederSet_moving_with_detectionProbability_by_fineSign

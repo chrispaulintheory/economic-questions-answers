@@ -1,0 +1,20 @@
+A 80 exact fixture comparisons
+C 12 exact fixture comparisons
+node:assert:123
+  throw new AssertionError(obj);
+  ^
+
+AssertionError [ERR_ASSERTION]: ["D",[1,1,0]]
+    at Object.<anonymous> (/Users/chris/economic-questions-answers/investigations/012-own-currency-payment-capacity/verification/tests/site.cjs:4:43)
+    at Module._compile (node:internal/modules/cjs/loader:1101:14)
+    at Object.Module._extensions..js (node:internal/modules/cjs/loader:1153:10)
+    at Module.load (node:internal/modules/cjs/loader:981:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:822:12)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:81:12)
+    at node:internal/main/run_main_module:17:47 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: [ 1, 0 ],
+  expected: [ null, 100 ],
+  operator: 'deepStrictEqual'
+}

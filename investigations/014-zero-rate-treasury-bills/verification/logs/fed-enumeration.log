@@ -1,0 +1,2 @@
+78125 one-date capacity combinations verified, 29371 feasible
+4 proofs, foundations: ['Classical.choice', 'Quot.sound', 'propext']

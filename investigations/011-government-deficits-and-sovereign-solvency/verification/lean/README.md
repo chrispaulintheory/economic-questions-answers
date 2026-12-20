@@ -1,0 +1,16 @@
+# Formal translation and dependency map
+
+[All statements, binders and proofs](Forecast.lean) · [axiom output](../logs/lean.log) · [corresponding mathematical arguments](../../audits/mathematical-audit.md). Lean 4.31.0, Std only, no Mathlib or upstream imports. Run from investigation root with lean -DwarningAsError=true verification/lean/Forecast.lean. All quantities natural unless a proposition. These are independent formalizations, including a fresh proof of 012's attainable cap result. The [012 replay](../logs/prior.log) independently checks its stronger transaction-system treatment in the existing project.
+
+|Question and declarations|Translation, prerequisites and exclusions|
+|---|---|
+|Can repricing outrun maturities? principal, cost, capped, below, sharp|Book is the list of already repriced face and nonnegative additional coupon pairs, cost in face times bp. List induction bounds it by total times cap. below uses transitivity. sharp gives equality on two lines and failure after one breach. No assumptions about placement likelihood or estimation. Fixed face is the scope, not a statement that deficits are fixed.|
+|Does amplification imply a crossing now? loop, grows, horizon|Scalar integer response a≥1, positive forcing u, starts zero. Strict increase by arithmetic. Comparing 5 and 6 iterations witnesses timing and lower gain. Not a proof of stability for the economic simulator.|
+|How does issue power change a user? funds, threshold, switches|Existential attainable draw up to a cap. Exact iff. Concrete switches use proceeds and foreign units separately. Laws and price formation are inputs outside Lean.|
+|Can a cooperating issuer keep paying? closing, Executes, sequence|For any ordered natural bills and bid proceeds at any start, add the shortfall, debit the bill and recurse on remaining cash. Induction for all finite lengths with the same rule. Assumes every advance can be credited and payment final. Includes all zero bids. No strategic robustness if powers lapse.|
+|Must deficits stop or ratios rise? debt, income, growing, unbounded|2^t, twice that income. Positive gap equal to prior principal, double issue meets redemption plus transfer. Half ratio encoded without division. t below face proves unbounded. The uniform zero closing rule combines with sequence. Real feasibility and the milder 5% path are written arguments.|
+|Does public balance exclude distress? BankOK, balance|For any nondeficit budget, there exist initially adequate private assets falling below claims. Loss 20 against equity 10. No stochastic cause or automatic systemic scale.|
+|Does accounting remove the terminal term? terminal|Positive initial b, zero rate, constant natural deficit d, nonzero terminal and recurrence for all n, including d=1 without primary surpluses. General discounted result by hand.|
+|Does paying guarantee purchasing power? realGap|100 drawable and affordable quantity lower at 2 than at 1. Price change stipulated, not an inflation theory.|
+
+Standard foundations where printed are propositional extensionality, quotient soundness and classical choice. No extra economic axioms. Quantitative trajectories, chronology, calibration, historical absence and causal claims have no Lean certification.

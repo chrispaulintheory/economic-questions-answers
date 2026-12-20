@@ -1,0 +1,40 @@
+Household primary TGA 70 reserves 370 private+foreign NFA 300
+Household purchase TGA 20 reserves 420 private+foreign NFA 350
+Household tax TGA 30 reserves 410 private+foreign NFA 340
+Household coupon TGA 28 reserves 412 private+foreign NFA 342
+Firm primary TGA 70 reserves 370 private+foreign NFA 300
+Firm purchase TGA 20 reserves 420 private+foreign NFA 350
+Firm tax TGA 30 reserves 410 private+foreign NFA 340
+Firm coupon TGA 28 reserves 412 private+foreign NFA 342
+Fund primary TGA 70 reserves 370 private+foreign NFA 300
+Fund purchase TGA 20 reserves 420 private+foreign NFA 350
+Fund tax TGA 30 reserves 410 private+foreign NFA 340
+Fund coupon TGA 28 reserves 412 private+foreign NFA 342
+Bank primary TGA 70 reserves 370 private+foreign NFA 300
+Bank purchase TGA 20 reserves 420 private+foreign NFA 350
+Bank tax TGA 30 reserves 410 private+foreign NFA 340
+Bank coupon TGA 28 reserves 412 private+foreign NFA 342
+Overseas investor primary TGA 70 reserves 370 private+foreign NFA 300
+Overseas investor purchase TGA 20 reserves 420 private+foreign NFA 350
+Overseas investor tax TGA 30 reserves 410 private+foreign NFA 340
+Overseas investor coupon TGA 28 reserves 412 private+foreign NFA 342
+Foreign authority primary TGA 70 reserves 400 private+foreign NFA 300
+Foreign authority purchase TGA 20 reserves 450 private+foreign NFA 350
+Foreign authority tax TGA 30 reserves 440 private+foreign NFA 340
+Foreign authority coupon TGA 28 reserves 442 private+foreign NFA 342
+Central bank primary TGA 70 reserves 400 private+foreign NFA 300
+Central bank purchase TGA 20 reserves 450 private+foreign NFA 350
+Central bank tax TGA 30 reserves 440 private+foreign NFA 340
+Central bank coupon TGA 28 reserves 442 private+foreign NFA 342
+roll primary TGA 70 reserves 370 private+foreign NFA 300
+roll redeem TGA 40 reserves 400 private+foreign NFA 300
+OMO secondary TGA 40 reserves 420 private+foreign NFA 300
+bank funding loan TGA 40 reserves 440 private+foreign NFA 300
+bank funding deposit creation TGA 40 reserves 440 private+foreign NFA 300
+bank funding primary TGA 80 reserves 400 private+foreign NFA 300
+money advance TGA 100 reserves 400 private+foreign NFA 300
+money transfer TGA 0 reserves 500 private+foreign NFA 400
+money interest on reserves TGA 0 reserves 503 private+foreign NFA 403
+earnings internal coupon TGA 35 reserves 400 private+foreign NFA 300
+earnings remit TGA 40 reserves 400 private+foreign NFA 300
+12 transaction branches, sector stocks verified

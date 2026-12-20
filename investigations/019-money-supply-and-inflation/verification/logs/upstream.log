@@ -1,0 +1,272 @@
+/Users/chris/formal-economics
+https://github.com/formal-economics/formal-economics.git
+0747db1a64949b3b1d744fa76eb46898fca7d518
+leanprover/lean4:v4.31.0
+{"version": "1.2.0",
+ "packagesDir": ".lake/packages",
+ "packages":
+ [{"url": "https://github.com/leanprover-community/mathlib4",
+   "type": "git",
+   "subDir": null,
+   "scope": "leanprover-community",
+   "rev": "fabf563a7c95a166b8d7b6efca11c8b4dc9d911f",
+   "name": "mathlib",
+   "manifestFile": "lake-manifest.json",
+   "inputRev": "v4.31.0",
+   "inherited": false,
+name = "FormalEconomics"
+version = "0.1.0"
+keywords = ["math"]
+defaultTargets = ["Rubinstein", "Exams", "Papers"]
+
+[leanOptions]
+pp.unicode.fun = true # pretty-prints `fun a ↦ b`
+relaxedAutoImplicit = false
+weak.linter.mathlibStandardSet = true
+# This is not a Mathlib-upstream project, so don't require the Mathlib
+# copyright/Apache-license file header on every file (linter.style.header).
+# The rest of the standard style linters stay on.
+weak.linter.style.header = false
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.31.0"
+
+[[lean_lib]]
+name = "Rubinstein"
+srcDir = "book/lean"
+
+# Formalizations of externally authored problem sets.
+# Sources live beside the proofs: `exams/pdf/` holds the problem sheets, `exams/lean/`
+# the Lean. Separate from `Rubinstein`: these are not book items and are not
+# registered in `ledger/book-reference/`.
+[[lean_lib]]
+name = "Exams"
+srcDir = "exams/lean"
+
+# Formalizations of published research papers (`papers/README.md`). The PDFs live in
+# `papers/pdf/` (local only, never committed), the Lean in `papers/lean/`. Separate from
+# `Rubinstein`: these are not book items, and they are registered in
+# `ledger/paper-reference/`, not `ledger/book-reference/`.
+[[lean_lib]]
+name = "Papers"
+srcDir = "papers/lean"
+money supply|quantity theory|inflation|price index|velocity of money|nominal money|monetary base|central bank|treasury bill
+exams/lean/Exams/MIT14121/GeometricMeanCostOfLiving.lean
+exams/lean/Exams/MIT14121/GeometricMeanPriceIndexes.lean
+ledger/exam-reference/MIT14121-PS5.md
+money|prices?|index number|exchange|production|equilibrium|dynamic|counterexample
+.claude/agents/audit-judge.md
+.claude/agents/auditor.md
+.claude/agents/lecture-orchestrator.md
+.claude/agents/planner.md
+.claude/agents/playbook-curator.md
+.claude/agents/problem-set-orchestrator.md
+.claude/agents/problem-supervisor.md
+.claude/agents/problem-triage.md
+.claude/agents/prover.md
+.claude/agents/recheck-ledger.md
+.claude/agents/recheck-orchestrator.md
+.claude/agents/recheck-signature.md
+.claude/agents/recheck-supervisor.md
+.claude/agents/statement-smith.md
+.claude/agents/witness-constructor.md
+CLAUDE.md
+book/lean/Rubinstein/Lecture02/Continuity.lean
+book/lean/Rubinstein/Lecture02/Lexicographic.lean
+book/lean/Rubinstein/Lecture04/Convexity.lean
+book/lean/Rubinstein/Lecture04/Differentiability.lean
+book/lean/Rubinstein/Lecture04/NoConcaveRepresentation.lean
+book/lean/Rubinstein/Lecture04/PsiConvexity.lean
+book/lean/Rubinstein/Lecture05/ConsumerProblem.lean
+book/lean/Rubinstein/Lecture05/DemandFunction.lean
+book/lean/Rubinstein/Lecture05/DifferentiableConsumerProblem.lean
+book/lean/Rubinstein/Lecture05/LawOfDemand.lean
+book/lean/Rubinstein/Lecture05/RationalizableDemand.lean
+book/lean/Rubinstein/Lecture05/WalrasLaw.lean
+book/lean/Rubinstein/Lecture06/BudgetSetPreferences.lean
+book/lean/Rubinstein/Lecture06/DerivedTechnology.lean
+book/lean/Rubinstein/Lecture06/HicksianProperties.lean
+book/lean/Rubinstein/Lecture06/PrimeDualConsumer.lean
+book/lean/Rubinstein/Lecture06/ProducerBehavior.lean
+book/lean/Rubinstein/Lecture06/ProfitProperties.lean
+book/lean/Rubinstein/Lecture06/ReturnsMaximizer.lean
+book/lean/Rubinstein/Lecture06/RoysIdentity.lean
+book/lean/Rubinstein/Lecture06/SupplyFunction.lean
+book/lean/Rubinstein/Lecture06/SupplyProperties.lean
+book/lean/Rubinstein/Lecture06/Technology.lean
+book/lean/Rubinstein/Lecture07/SubjectiveExpectedUtility.lean
+book/lean/Rubinstein/Lecture08/InvarianceToWealth.lean
+book/lean/Rubinstein/Lecture08/MonetaryLotteries.lean
+book/lean/Rubinstein/Lecture08/MoreRiskAverse.lean
+book/lean/Rubinstein/Lecture09/RelatedIssues.lean
+book/lean/Rubinstein/Lecture09/RelatedIssuesRefutations.lean
+book/lean/Rubinstein/Lecture09/RelatedIssuesRefutationsDJL.lean
+docs/reading-a-result.md
+exams/lean/Exams.lean
+exams/lean/Exams/MIT14121/Betweenness.lean
+exams/lean/Exams/MIT14121/CESDemand.lean
+exams/lean/Exams/MIT14121/CESIndirectUtility.lean
+exams/lean/Exams/MIT14121/CESLimits.lean
+exams/lean/Exams/MIT14121/DeadweightLoss.lean
+exams/lean/Exams/MIT14121/DeadweightLossSign.lean
+exams/lean/Exams/MIT14121/DemandElasticity.lean
+exams/lean/Exams/MIT14121/DeprivationPayment.lean
+exams/lean/Exams/MIT14121/ElasticityLinearLeontiefCobbDouglas.lean
+exams/lean/Exams/MIT14121/ElasticityOfSubstitution.lean
+exams/lean/Exams/MIT14121/FeedingPopulation.lean
+exams/lean/Exams/MIT14121/FisherDemand.lean
+exams/lean/Exams/MIT14121/GeometricMeanCompensatingVariation.lean
+exams/lean/Exams/MIT14121/GeometricMeanCostOfLiving.lean
+exams/lean/Exams/MIT14121/GeometricMeanExpenditure.lean
+exams/lean/Exams/MIT14121/GeometricMeanHicksianDemand.lean
+exams/lean/Exams/MIT14121/GeometricMeanPriceIndexes.lean
+exams/lean/Exams/MIT14121/IndifferenceCurve.lean
+exams/lean/Exams/MIT14121/Insurance.lean
+exams/lean/Exams/MIT14121/LinearLeontief.lean
+exams/lean/Exams/MIT14121/MaxAddMinDemand.lean
+exams/lean/Exams/MIT14121/MonopolyOutput.lean
+exams/lean/Exams/MIT14121/QuasiLinearDemand.lean
+exams/lean/Exams/MIT14121/QuasiLinearExpenditure.lean
+exams/lean/Exams/MIT14121/QuasiLinearHicksianDemand.lean
+exams/lean/Exams/MIT14121/QuasiLinearIndirectUtility.lean
+exams/lean/Exams/MIT14121/RecoveredUtility.lean
+exams/lean/Exams/MIT14121/RepresentativeConsumer.lean
+exams/lean/Exams/MIT14121/Substitutes.lean
+exams/lean/Exams/MIT14121/SubstitutesExistence.lean
+exams/lean/Exams/MIT14121/UtilityFromExpenditure.lean
+ledger/STATUS.md
+ledger/audit-log.md
+ledger/book-reference/Lecture02.md
+ledger/book-reference/Lecture04.md
+ledger/book-reference/Lecture05.md
+ledger/book-reference/Lecture06.md
+ledger/book-reference/Lecture08.md
+ledger/book-reference/Lecture09.md
+ledger/book-reference/_format.md
+ledger/exam-reference/MIT14121-PS2.md
+ledger/exam-reference/MIT14121-PS3.md
+ledger/exam-reference/MIT14121-PS4.md
+ledger/exam-reference/MIT14121-PS5.md
+ledger/exam-reference/MIT14121-PS6.md
+ledger/paper-reference/Holmstrom1979.md
+ledger/paper-reference/KahnemanTversky1979.md
+ledger/paper-reference/KamenicaGentzkow2011.md
+ledger/paper-reference/RichterRubinstein2019.md
+notes/construction-library.md
+notes/parallel-workflow.md
+notes/problem-workflow.md
+notes/workflow.md
+papers/lean/Papers.lean
+papers/lean/Papers/Holmstrom1979/RestrictedContractClass.lean
+papers/lean/Papers/KahnemanTversky1979/ChoiceProblems.lean
+papers/lean/Papers/KahnemanTversky1979/Editing.lean
+papers/lean/Papers/KahnemanTversky1979/EditingPhase.lean
+papers/lean/Papers/KahnemanTversky1979/Evaluation.lean
+papers/lean/Papers/KahnemanTversky1979/IsolationEffect.lean
+papers/lean/Papers/KahnemanTversky1979/ProbabilisticInsurance.lean
+papers/lean/Papers/KahnemanTversky1979/Purchase.lean
+papers/lean/Papers/KahnemanTversky1979/Representations.lean
+papers/lean/Papers/KahnemanTversky1979/RiskAttitudes.lean
+papers/lean/Papers/KahnemanTversky1979/RiskAversion.lean
+papers/lean/Papers/KahnemanTversky1979/SequentialFormulation.lean
+papers/lean/Papers/KahnemanTversky1979/ShiftOfReference.lean
+papers/lean/Papers/KahnemanTversky1979/Subcertainty.lean
+papers/lean/Papers/KahnemanTversky1979/Subproportionality.lean
+papers/lean/Papers/KahnemanTversky1979/SubstitutionAxiom.lean
+papers/lean/Papers/KahnemanTversky1979/SubstitutionViolations.lean
+papers/lean/Papers/KahnemanTversky1979/ValueFunction.lean
+papers/lean/Papers/KamenicaGentzkow2011/Alignment.lean
+papers/lean/Papers/KamenicaGentzkow2011/BestAttainable.lean
+papers/lean/Papers/KamenicaGentzkow2011/ConcaveClosure.lean
+papers/lean/Papers/KamenicaGentzkow2011/Constructions.lean
+papers/lean/Papers/KamenicaGentzkow2011/Disclosure.lean
+papers/lean/Papers/KamenicaGentzkow2011/Discreteness.lean
+papers/lean/Papers/KamenicaGentzkow2011/Equilibrium.lean
+papers/lean/Papers/KamenicaGentzkow2011/ExpectedState.lean
+papers/lean/Papers/KamenicaGentzkow2011/InducedBeliefs.lean
+papers/lean/Papers/KamenicaGentzkow2011/InducedDominance.lean
+papers/lean/Papers/KamenicaGentzkow2011/OptimalSignals.lean
+papers/lean/Papers/KamenicaGentzkow2011/OptimalValue.lean
+papers/lean/Papers/KamenicaGentzkow2011/Posteriors.lean
+papers/lean/Papers/KamenicaGentzkow2011/SenderBenefit.lean
+papers/lean/Papers/KamenicaGentzkow2011/Value.lean
+known issue|sorry|admit|open problem
+.claude/agents/audit-judge.md
+.claude/agents/auditor.md
+.claude/agents/lecture-orchestrator.md
+.claude/agents/planner.md
+.claude/agents/playbook-curator.md
+.claude/agents/problem-set-orchestrator.md
+.claude/agents/problem-supervisor.md
+.claude/agents/prover.md
+.claude/agents/recheck-ledger.md
+.claude/agents/recheck-proof.md
+.claude/agents/recheck-signature.md
+.claude/agents/recheck-supervisor.md
+.claude/agents/research-scout.md
+.claude/agents/reviewer.md
+.claude/agents/scout.md
+.claude/agents/statement-smith.md
+.claude/agents/surveyor.md
+.claude/agents/witness-constructor.md
+CLAUDE.md
+README.md
+book/lean/Rubinstein/Lecture02/Lexicographic.lean
+book/lean/Rubinstein/Lecture03/Choice.lean
+book/lean/Rubinstein/Lecture03/Correspondences.lean
+book/lean/Rubinstein/Lecture03/ExtendedChoice.lean
+book/lean/Rubinstein/Lecture04/AlgebraicLinearOrdering.lean
+book/lean/Rubinstein/Lecture04/Differentiability.lean
+book/lean/Rubinstein/Lecture04/LambdaConvexity.lean
+book/lean/Rubinstein/Lecture04/PsiConvexityInterior.lean
+book/lean/Rubinstein/Lecture04/QuasiLinear.lean
+book/lean/Rubinstein/Lecture04/SinglePeaked.lean
+book/lean/Rubinstein/Lecture06/DerivedTechnology.lean
+book/lean/Rubinstein/Lecture06/ReturnsMaximizer.lean
+book/lean/Rubinstein/Lecture06/Technology.lean
+book/lean/Rubinstein/Lecture07/Lotteries.lean
+book/lean/Rubinstein/Lecture08/InvarianceToWealth.lean
+book/lean/Rubinstein/Lecture08/RiskAversion.lean
+book/lean/Rubinstein/Lecture09/Independence.lean
+docs/reading-a-result.md
+exams/lean/Exams/MIT14121/DeadweightLossSign.lean
+exams/lean/Exams/MIT14121/ElasticityOfSubstitution.lean
+exams/lean/Exams/MIT14121/FeedingPopulation.lean
+exams/lean/Exams/MIT14121/Insurance.lean
+exams/lean/Exams/MIT14121/RepresentativeConsumer.lean
+exams/lean/Exams/MIT14121/SubstitutesExistence.lean
+exams/lean/Exams/README.md
+ledger/STATUS.md
+ledger/audit-log.md
+ledger/book-reference/Lecture03.md
+ledger/book-reference/Lecture04.md
+ledger/book-reference/Lecture05.md
+ledger/book-reference/Lecture06.md
+ledger/book-reference/Lecture07.md
+ledger/book-reference/Lecture08.md
+ledger/book-reference/Lecture09.md
+ledger/book-reference/_format.md
+ledger/exam-reference/MIT14121-PS3.md
+ledger/exam-reference/MIT14121-PS4.md
+ledger/exam-reference/MIT14121-PS5.md
+ledger/paper-reference/Holmstrom1979.md
+ledger/paper-reference/KahnemanTversky1979.md
+ledger/paper-reference/RichterRubinstein2019.md
+notes/construction-library.md
+notes/escalation-panel.md
+notes/parallel-workflow.md
+notes/problem-workflow.md
+notes/proof-playbook.md
+notes/workflow.md
+papers/lean/Papers/Holmstrom1979/AdditionalSignalCertaintyEquivalent.lean
+papers/lean/Papers/Holmstrom1979/CertaintyEquivalentRule.lean
+papers/lean/Papers/Holmstrom1979/DichotomousContract.lean
+papers/lean/Papers/Holmstrom1979/NonseparableValueOfInformation.lean
+papers/lean/Papers/Holmstrom1979/ValueOfAdditionalSignal.lean
+papers/lean/Papers/KahnemanTversky1979/Purchase.lean
+papers/lean/Papers/KahnemanTversky1979/ValueFunction.lean
+papers/lean/Papers/KahnemanTversky1979/WeightingFunction.lean
+papers/lean/Papers/README.md

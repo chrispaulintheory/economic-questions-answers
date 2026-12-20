@@ -1,0 +1,831 @@
+++ awk '/^import / {print $2}' /private/tmp/fe002-r2/investigations/002-price-and-quantity-demanded/verification/lean/Inventory.lean
++ lake build Rubinstein.Lecture01.Preferences Rubinstein.Lecture01.Indifference Rubinstein.Lecture02.ContourContinuity Rubinstein.Lecture02.Utility Rubinstein.Lecture03.Choice Rubinstein.Lecture03.Correspondences Rubinstein.Lecture03.Satisficing Rubinstein.Lecture04.Monotonicity Rubinstein.Lecture04.Continuity Rubinstein.Lecture04.Convexity Rubinstein.Lecture04.UtilityRepresentation Rubinstein.Lecture04.Differentiability Rubinstein.Lecture04.Homothetic Rubinstein.Lecture04.QuasiLinear Rubinstein.Lecture05.ConsumerProblem Rubinstein.Lecture05.DifferentiableConsumerProblem Rubinstein.Lecture05.WalrasLaw Rubinstein.Lecture05.DemandFunction Rubinstein.Lecture05.RationalizableDemand Rubinstein.Lecture05.LawOfDemand Rubinstein.Lecture06.IndirectPreferences Rubinstein.Lecture06.BudgetSetPreferences Rubinstein.Lecture06.RoysIdentity Rubinstein.Lecture06.PrimeDualConsumer Rubinstein.Lecture06.HicksianProperties Exams.MIT14121.CESDemand Exams.MIT14121.CESIndirectUtility Exams.MIT14121.LinearLeontief Exams.MIT14121.CESLimits Exams.MIT14121.ElasticityOfSubstitution Exams.MIT14121.FisherDemand Exams.MIT14121.QuasiLinearDemand Exams.MIT14121.QuasiLinearHicksianDemand Exams.MIT14121.MaxAddMinUtility Exams.MIT14121.MaxAddMinDemand Exams.MIT14121.UtilityFromExpenditure Exams.MIT14121.RecoveredUtility Exams.MIT14121.RepresentativeConsumer Exams.MIT14121.DeadweightLoss Exams.MIT14121.DeadweightLossSign Exams.MIT14121.Substitutes Exams.MIT14121.SubstitutesExistence Exams.MIT14121.DeprivationPayment Exams.MIT14121.GeometricMeanExpenditure Exams.MIT14121.GeometricMeanHicksianDemand Exams.MIT14121.GeometricMeanCompensatingVariation Exams.MIT14121.GeometricMeanPriceIndexes Exams.MIT14121.GeometricMeanCostOfLiving Exams.MIT14121.IncreasingDifferences Exams.MIT14121.DemandElasticity Exams.MIT14121.MonopolyOutput Exams.MIT14121.FeedingPopulation
+⚠ [1670/1867] Replayed Rubinstein.Lecture04.Differentiability
+warning: book/lean/Rubinstein/Lecture04/Differentiability.lean:1051:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: book/lean/Rubinstein/Lecture04/Differentiability.lean:1279:8: declaration uses `sorry`
+⚠ [2362/2444] Replayed Rubinstein.Lecture05.ConsumerProblem
+warning: book/lean/Rubinstein/Lecture05/ConsumerProblem.lean:558:21: Variable name `hp` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: book/lean/Rubinstein/Lecture05/ConsumerProblem.lean:558:49: Variable name `hw` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: book/lean/Rubinstein/Lecture05/ConsumerProblem.lean:582:21: Variable name `hp` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: book/lean/Rubinstein/Lecture05/ConsumerProblem.lean:582:49: Variable name `hw` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [2363/2444] Replayed Rubinstein.Lecture05.DifferentiableConsumerProblem
+warning: book/lean/Rubinstein/Lecture05/DifferentiableConsumerProblem.lean:175:49: Variable name `hw` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [2364/2444] Replayed Rubinstein.Lecture05.WalrasLaw
+warning: book/lean/Rubinstein/Lecture05/WalrasLaw.lean:151:49: Variable name `hw` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [2365/2444] Replayed Rubinstein.Lecture05.DemandFunction
+warning: book/lean/Rubinstein/Lecture05/DemandFunction.lean:141:100: This line exceeds the 100 character limit, please shorten it!
+You can use "string gaps" to format long strings: within a string quotation, using a '\' at the end of a line allows you to continue the string on the following line, removing all intervening whitespace.
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: book/lean/Rubinstein/Lecture05/DemandFunction.lean:585:33: Variable name `hwstar` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [2366/2444] Replayed Rubinstein.Lecture05.RationalizableDemand
+warning: book/lean/Rubinstein/Lecture05/RationalizableDemand.lean:293:48: Variable name `hmono` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: book/lean/Rubinstein/Lecture05/RationalizableDemand.lean:295:5: Variable name `hdemand` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: book/lean/Rubinstein/Lecture05/RationalizableDemand.lean:297:5: Variable name `hhomog` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: book/lean/Rubinstein/Lecture05/RationalizableDemand.lean:338:5: Variable name `hdemand` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: book/lean/Rubinstein/Lecture05/RationalizableDemand.lean:340:5: Variable name `hhomog` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: book/lean/Rubinstein/Lecture05/RationalizableDemand.lean:346:27: Variable name `hb` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [2367/2444] Replayed Rubinstein.Lecture05.LawOfDemand
+warning: book/lean/Rubinstein/Lecture05/LawOfDemand.lean:172:5: Variable name `hdemand` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: book/lean/Rubinstein/Lecture05/LawOfDemand.lean:174:5: Variable name `hhomog` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [2373/2444] Replayed Rubinstein.Lecture06.HicksianProperties
+warning: book/lean/Rubinstein/Lecture06/HicksianProperties.lean:158:21: Variable name `hp` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: book/lean/Rubinstein/Lecture06/HicksianProperties.lean:212:21: Variable name `hp` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: book/lean/Rubinstein/Lecture06/HicksianProperties.lean:212:58: Variable name `hp'` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [2538/2726] Replayed Exams.MIT14121.ElasticityOfSubstitution
+warning: exams/lean/Exams/MIT14121/ElasticityOfSubstitution.lean:183:8: declaration uses `sorry`
+⚠ [2539/2726] Replayed Exams.MIT14121.FisherDemand
+warning: exams/lean/Exams/MIT14121/FisherDemand.lean:111:71: Variable name `hα` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/FisherDemand.lean:112:5: Variable name `hβ` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/FisherDemand.lean:112:18: Variable name `hγ` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/FisherDemand.lean:112:31: Variable name `hδ` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/FisherDemand.lean:114:49: Variable name `hw` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/FisherDemand.lean:154:60: Variable name `hα` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/FisherDemand.lean:154:73: Variable name `hβ` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/FisherDemand.lean:155:5: Variable name `hγ` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/FisherDemand.lean:155:18: Variable name `hδ` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [2546/2726] Replayed Exams.MIT14121.MaxAddMinUtility
+warning: exams/lean/Exams/MIT14121/MaxAddMinUtility.lean:73:78: Variable name `ha1` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [2548/2726] Replayed Exams.MIT14121.UtilityFromExpenditure
+warning: exams/lean/Exams/MIT14121/UtilityFromExpenditure.lean:222:5: Variable name `hqc` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/UtilityFromExpenditure.lean:256:5: Variable name `hqc` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [2549/2726] Replayed Exams.MIT14121.IndifferenceCurve
+warning: exams/lean/Exams/MIT14121/IndifferenceCurve.lean:33:5: Variable name `hcont` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/IndifferenceCurve.lean:33:28: Variable name `hinc` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/IndifferenceCurve.lean:34:5: Variable name `hqc` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/IndifferenceCurve.lean:40:17: Variable name `hx₁` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/IndifferenceCurve.lean:193:5: Variable name `hcont` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/IndifferenceCurve.lean:193:28: Variable name `hinc` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/IndifferenceCurve.lean:194:5: Variable name `hqc` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/IndifferenceCurve.lean:200:17: Variable name `hx₁` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [2711/2726] Replayed Exams.MIT14121.DeadweightLoss
+warning: exams/lean/Exams/MIT14121/DeadweightLoss.lean:440:13: Variable name `hw` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/DeadweightLoss.lean:441:28: Variable name `hp0` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/DeadweightLoss.lean:442:13: Variable name `ht` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/DeadweightLoss.lean:443:14: Variable name `hu0` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/DeadweightLoss.lean:444:5: Variable name `hu0z` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/DeadweightLoss.lean:582:13: Variable name `hw` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/DeadweightLoss.lean:583:28: Variable name `hp0` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/DeadweightLoss.lean:584:13: Variable name `ht` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/DeadweightLoss.lean:586:5: Variable name `hX` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/DeadweightLoss.lean:588:5: Variable name `hXz` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [2712/2726] Replayed Exams.MIT14121.DeadweightLossSign
+warning: exams/lean/Exams/MIT14121/DeadweightLossSign.lean:107:13: Variable name `hw` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/DeadweightLossSign.lean:152:8: declaration uses `sorry`
+⚠ [2714/2726] Replayed Exams.MIT14121.SubstitutesExistence
+warning: exams/lean/Exams/MIT14121/SubstitutesExistence.lean:189:8: declaration uses `sorry`
+⚠ [2723/2726] Replayed Exams.MIT14121.DemandElasticity
+warning: exams/lean/Exams/MIT14121/DemandElasticity.lean:196:5: Variable name `hP` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/DemandElasticity.lean:198:5: Variable name `hdiff` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/DemandElasticity.lean:257:5: Variable name `hdiff` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/DemandElasticity.lean:350:37: Variable name `hP` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/DemandElasticity.lean:351:7: Variable name `hdown` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/DemandElasticity.lean:352:7: Variable name `hdiff` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/DemandElasticity.lean:353:7: Variable name `hpos` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [2725/2726] Replayed Exams.MIT14121.MeterFeeding
+warning: exams/lean/Exams/MIT14121/MeterFeeding.lean:116:17: Variable name `hsmooth` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/MeterFeeding.lean:117:5: Variable name `hmono` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/MeterFeeding.lean:117:28: Variable name `hconc` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/MeterFeeding.lean:118:20: Variable name `hp0` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/MeterFeeding.lean:118:34: Variable name `hp1` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/MeterFeeding.lean:172:5: Variable name `hmono` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/MeterFeeding.lean:172:28: Variable name `hconc` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/MeterFeeding.lean:173:20: Variable name `hp0` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/MeterFeeding.lean:173:34: Variable name `hp1` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/MeterFeeding.lean:339:17: Variable name `hsmooth` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/MeterFeeding.lean:340:5: Variable name `hmono` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/MeterFeeding.lean:340:28: Variable name `hconc` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/MeterFeeding.lean:341:17: Variable name `hp0` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/MeterFeeding.lean:341:31: Variable name `hp1` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/MeterFeeding.lean:344:5: Variable name `hparker` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [2726/2726] Replayed Exams.MIT14121.FeedingPopulation
+warning: exams/lean/Exams/MIT14121/FeedingPopulation.lean:42:8: declaration uses `sorry`
+warning: exams/lean/Exams/MIT14121/FeedingPopulation.lean:152:17: Variable name `hsmooth` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/FeedingPopulation.lean:153:28: Variable name `hconc` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/FeedingPopulation.lean:156:5: Variable name `hdec` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/FeedingPopulation.lean:210:17: Variable name `hsmooth` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/FeedingPopulation.lean:213:5: Variable name `hdec` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/FeedingPopulation.lean:214:5: Variable name `hfeeder` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/FeedingPopulation.lean:272:17: Variable name `hsmooth` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/FeedingPopulation.lean:273:28: Variable name `hconc` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/FeedingPopulation.lean:274:29: Variable name `hp1` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/FeedingPopulation.lean:313:17: Variable name `hsmooth` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/FeedingPopulation.lean:314:28: Variable name `hconc` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/FeedingPopulation.lean:315:15: Variable name `hp0` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/FeedingPopulation.lean:315:29: Variable name `hp1` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/FeedingPopulation.lean:383:17: Variable name `hsmooth` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: exams/lean/Exams/MIT14121/FeedingPopulation.lean:384:28: Variable name `hconc` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Build completed successfully (2726 jobs).
++ lake env lean /private/tmp/fe002-r2/investigations/002-price-and-quantity-demanded/verification/lean/Inventory.lean
+'Rubinstein.Lecture01.WeakPreference' does not depend on any axioms
+'Rubinstein.Lecture01.WeakPreference.Indiff' does not depend on any axioms
+'Rubinstein.Lecture01.WeakPreference.Strict' does not depend on any axioms
+'Rubinstein.Lecture01.WeakPreference.upperContour' does not depend on any axioms
+'Rubinstein.Lecture02.Represents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubinstein.Lecture02.IsUtilityFunction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubinstein.Lecture02.HasUtilityRepresentation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubinstein.Lecture02.represents_comp_strictMono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubinstein.Lecture03.ChoiceFunction' does not depend on any axioms
+'Rubinstein.Lecture01.WeakPreference.IsBestIn' does not depend on any axioms
+'Rubinstein.Lecture03.inducedChoiceFunction' depends on axioms: [Classical.choice]
+'Rubinstein.Lecture03.ChoiceFunction.IsRationalizable' depends on axioms: [Classical.choice]
+'Rubinstein.Lecture03.ChoiceFunction.SatisfiesConditionAlpha' depends on axioms: [propext, Quot.sound]
+'Rubinstein.Lecture03.inducedChoiceFunction_satisfiesConditionAlpha' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Rubinstein.Lecture03.revealedRel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubinstein.Lecture03.rationalizable_of_conditionAlpha_of_small_subsets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Rubinstein.Lecture03.strictRevealedRel' does not depend on any axioms
+'Rubinstein.Lecture03.rationalizable_of_conditionAlpha_of_union_closed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Rubinstein.Lecture03.ChoiceCorrespondence' does not depend on any axioms
+'Rubinstein.Lecture03.inducedChoiceCorrespondence' does not depend on any axioms
+'Rubinstein.Lecture03.ChoiceCorrespondence.SatisfiesWA' does not depend on any axioms
+'Rubinstein.Lecture03.ChoiceCorrespondence.SatisfiesConditionAlpha' depends on axioms: [propext, Quot.sound]
+'Rubinstein.Lecture03.ChoiceCorrespondence.SatisfiesConditionBeta' depends on axioms: [propext, Quot.sound]
+'Rubinstein.Lecture03.conditionAlpha_conditionBeta_iff_satisfiesWA' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Rubinstein.Lecture03.ChoiceCorrespondence.IsRationalizable' does not depend on any axioms
+'Rubinstein.Lecture03.revealedRelCorr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubinstein.Lecture03.rationalizable_of_conditionAlpha_conditionBeta_of_small_subsets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Rubinstein.Lecture03.satisficingSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubinstein.Lecture03.IsSatisficingChoice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubinstein.Lecture03.satisficingChoiceFunction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubinstein.Lecture03.satisficingChoiceFunction_satisfiesConditionAlpha' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Rubinstein.Lecture03.satisficingChoiceFunction_isRationalizable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Rubinstein.Lecture04.nonnegOrthant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubinstein.Lecture01.WeakPreference.IsMonotone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubinstein.Lecture01.WeakPreference.IsStronglyMonotone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubinstein.Lecture01.WeakPreference.IsNonsatiatedAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubinstein.Lecture01.WeakPreference.IsContinuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubinstein.Lecture04.isContinuous_of_continuous_utility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubinstein.Lecture01.WeakPreference.IsConvex1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubinstein.Lecture01.WeakPreference.IsConvex2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubinstein.Lecture01.WeakPreference.IsConvex3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubinstein.Lecture01.WeakPreference.isConvex_tfae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubinstein.Lecture01.WeakPreference.IsStrictlyConvex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubinstein.Lecture04.IsQuasiconcaveOnOrthant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubinstein.Lecture04.isConvex1_iff_quasiconcave_of_represents' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Rubinstein.Lecture04.exists_continuous_utility_representation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Rubinstein.Lecture01.WeakPreference.IsImprovement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubinstein.Lecture01.WeakPreference.IsImprovementDirection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubinstein.Lecture01.WeakPreference.IsDifferentiableAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubinstein.Lecture01.WeakPreference.IsDifferentiable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubinstein.Lecture04.HasGradientField' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubinstein.Lecture04.IsDifferentiableUtility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubinstein.Lecture04.aux_residue_nonorigin_witness' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Rubinstein.Lecture04.isDifferentiable_of_represents_differentiable_stronglyIncreasing_quasiconcave' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'Rubinstein.Lecture01.WeakPreference.IsHomothetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubinstein.Lecture04.exists_continuous_homogeneous_utility_representation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Rubinstein.Lecture01.WeakPreference.IsQuasiLinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubinstein.Lecture04.exists_quasiLinear_utility_representation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Rubinstein.Lecture01.WeakPreference.IsQuasiLinearAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubinstein.Lecture04.exists_positiveLinear_utility_representation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Rubinstein.Lecture05.budgetSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubinstein.Lecture05.isCompact_budgetSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubinstein.Lecture05.nonempty_budgetSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubinstein.Lecture05.exists_isBestIn_budgetSet_of_isContinuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Rubinstein.Lecture05.IsConvexSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubinstein.Lecture05.isConvexSet_budgetSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubinstein.Lecture05.isConvexSet_setOf_isBestIn_of_isConvex1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Rubinstein.Lecture05.isConvexSet_setOf_isBestIn_budgetSet_of_isConvex1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Rubinstein.Lecture05.eq_of_isBestIn_budgetSet_of_isStrictlyConvex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Rubinstein.Lecture05.value_div_price_le_of_isBestIn_budgetSet_of_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Rubinstein.Lecture05.value_mul_price_eq_of_isBestIn_budgetSet_of_pos_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Rubinstein.Lecture05.isBestIn_budgetSet_of_value_div_price_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Rubinstein.Lecture05.walras_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubinstein.Lecture05.demand_continuous_of_isContinuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubinstein.Lecture05.demandCorrespondence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubinstein.Lecture05.demandCorrespondence_closedGraph_of_isContinuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Rubinstein.Lecture01.WeakPreference.ConsistentWithMaximizing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Rubinstein.Lecture01.WeakPreference.Rationalizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubinstein.Lecture05.rel_of_eq_demand_of_mem_budgetSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubinstein.Lecture05.strict_of_eq_demand_of_cost_lt_wealth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubinstein.Lecture05.compensated_law_of_demand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubinstein.Lecture06.indirectPreference' depends on axioms: [Classical.choice]
+'Rubinstein.Lecture06.indirectPreference_isPreferenceRelation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Rubinstein.Lecture06.indirectUtility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubinstein.Lecture06.indirectUtility_represents_indirectPreference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Rubinstein.Lecture06.choose_eq_of_strict_indirectPreference_diff_singleton' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Rubinstein.Lecture06.budgetIndirectPreference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubinstein.Lecture06.budgetIndirectPreference_scale_indiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubinstein.Lecture06.budgetIndirectPreference_of_price_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubinstein.Lecture06.strict_budgetIndirectPreference_of_wealth_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Rubinstein.Lecture06.strict_budgetIndirectPreference_locallyPreserved' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Rubinstein.Lecture06.budgetIndirectPreference_quasiconvex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubinstein.Lecture06.roy_hyperplane_supporting' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubinstein.Lecture06.HasIndirectGradientField' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubinstein.Lecture06.roy_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubinstein.Lecture06.demand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubinstein.Lecture06.demand_isBestIn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubinstein.Lecture06.demand_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubinstein.Lecture06.IsDualSolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubinstein.Lecture06.hicksianDemand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubinstein.Lecture06.hicksianDemand_isDualSolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubinstein.Lecture06.hicksianDemand_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubinstein.Lecture06.expenditure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubinstein.Lecture06.isBestIn_budgetSet_iff_isDualSolution_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Rubinstein.Lecture06.hicksianDemand_scale_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubinstein.Lecture06.expenditure_scale_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubinstein.Lecture06.expenditure_le_cost_hicksianDemand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubinstein.Lecture06.hicksianDemand_law_of_demand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubinstein.Lecture06.hicksianDemand_coord_le_of_price_increase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Rubinstein.Lecture06.expenditure_le_of_price_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubinstein.Lecture06.hicksianDemand_indiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubinstein.Lecture06.hicksianDemand_continuous_of_isContinuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Rubinstein.Lecture06.expenditure_continuous_of_isContinuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubinstein.Lecture06.expenditure_concave' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rubinstein.Lecture06.expenditure_hyperplane_supporting' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exams.MIT14121.PS3.walrasianDemand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exams.MIT14121.PS3.cesUtility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exams.MIT14121.PS3.cesDemand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exams.MIT14121.PS3.mem_walrasianDemand_cesUtility_iff_mem_cesDemand' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Exams.MIT14121.PS3.IsUMPValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exams.MIT14121.PS3.cesIndirectUtility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exams.MIT14121.PS3.isUMPValue_cesUtility_iff_eq_cesIndirectUtility' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Exams.MIT14121.PS3.mem_walrasianDemand_cesUtility_one_iff_mem_cesDemand_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Exams.MIT14121.PS3.isUMPValue_cesUtility_one_iff_eq_cesIndirectUtility_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Exams.MIT14121.PS3.leontiefUtility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exams.MIT14121.PS3.leontiefDemand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exams.MIT14121.PS3.leontiefIndirectUtility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exams.MIT14121.PS3.mem_walrasianDemand_leontiefUtility_iff_mem_leontiefDemand' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Exams.MIT14121.PS3.isUMPValue_leontiefUtility_iff_eq_leontiefIndirectUtility' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Exams.MIT14121.PS3.ces_approaches_linear_and_leontief' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exams.MIT14121.PS3.IsElasticityOfSubstitution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exams.MIT14121.PS3.isElasticityOfSubstitution_cesUtility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exams.MIT14121.PS3.isElasticityOfSubstitution_cesUtility_book' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'Exams.MIT14121.PS3.fisherDemand1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exams.MIT14121.PS3.fisherDemand2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exams.MIT14121.PS3.IsLocallyNonsatiated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exams.MIT14121.PS3.walrasResidual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exams.MIT14121.PS3.mem_image_walrasianDemand_iff_eq_walrasResidual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Exams.MIT14121.PS3.fisherDemand_homogeneous_degree_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exams.MIT14121.PS3.FisherRestrictions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exams.MIT14121.PS3.exists_utility_fisherDemand_iff_fisherRestrictions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Exams.MIT14121.PS3.consumptionSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exams.MIT14121.PS3.IsStrictlyConvex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exams.MIT14121.PS3.IsQuasiLinearInFirstGood' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exams.MIT14121.PS3.budgetSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exams.MIT14121.PS3.IsMarshallianDemand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exams.MIT14121.PS3.eq_of_isMarshallianDemand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exams.MIT14121.PS3.isMarshallianDemand_shiftFirst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exams.MIT14121.PS3.marshallianDemand_otherGoods_independent_of_wealth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Exams.MIT14121.PS3.IsHicksianDemand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exams.MIT14121.PS3.isMarshallianDemand_of_isHicksianDemand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exams.MIT14121.PS3.hicksianDemand_otherGoods_independent_of_targetUtility' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Exams.MIT14121.PS3.maxAddMinUtility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exams.MIT14121.PS3.maxAddMinIndifferenceCurve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exams.MIT14121.PS3.indifferent_iff_mem_maxAddMinIndifferenceCurve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Exams.MIT14121.PS3.hicksianDemandCorrespondence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exams.MIT14121.PS3.maxAddMinMarshallianDemand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exams.MIT14121.PS3.maxAddMinHicksianDemand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exams.MIT14121.PS3.mem_walrasianDemand_maxAddMinUtility_iff_mem_maxAddMinMarshallianDemand' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Exams.MIT14121.PS3.mem_hicksianDemandCorrespondence_maxAddMinUtility_iff_mem_maxAddMinHicksianDemand' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Exams.MIT14121.PS4.IsIdentityOnAxes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exams.MIT14121.PS4.isIdentityOnAxes_of_expenditure_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exams.MIT14121.PS4.firstGoodRange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exams.MIT14121.PS4.exists_utility_eq_iff_mem_firstGoodRange_of_expenditure_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Exams.MIT14121.PS4.sqrtSumSquared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exams.MIT14121.PS4.continuous_strictMono_quasiconcave_expenditure_eq_iff_eq_sqrtSumSquared' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Exams.MIT14121.PS4.aggregateDemand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exams.MIT14121.PS4.exists_utilities_fixedShares_not_exists_positiveRepresentativeConsumer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Exams.MIT14121.PS5.IsHicksianDemand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exams.MIT14121.PS5.deadweightLoss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exams.MIT14121.PS5.IsDeadweightLossDerivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exams.MIT14121.PS5.aux_dwl_antitoneOn_hicksian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exams.MIT14121.PS5.hasDerivAt_deadweightLoss_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exams.MIT14121.PS5.IsTaxDeadweightLossDerivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exams.MIT14121.PS5.hasDerivAt_taxDeadweightLoss_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exams.MIT14121.PS5.deadweightLoss_deriv_zero_and_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exams.MIT14121.PS5.taxDeadweightLoss_deriv_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exams.MIT14121.PS5.deadweightLoss_measures_deriv_book' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'Exams.MIT14121.PS5.AreSubstitutes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exams.MIT14121.PS5.not_forall_areSubstitutes_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exams.MIT14121.PS5.exists_areSubstitutes_and_not_areSubstitutes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Exams.MIT14121.PS5.exists_ne_areSubstitutes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exams.MIT14121.PS5.exists_ne_areSubstitutes_book' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Exams.MIT14121.PS5.IsDeprivationPaymentAtLevel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exams.MIT14121.PS5.IsDeprivationPaymentAtWealth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exams.MIT14121.PS5.not_forall_deprivationPaymentAtLevel_le_of_areSubstitutes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Exams.MIT14121.PS5.not_forall_deprivationPaymentAtWealth_le_of_areSubstitutes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Exams.MIT14121.PS5.not_forall_deprivationPaymentAtLevel_ge_of_areSubstitutes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Exams.MIT14121.PS5.not_forall_deprivationPaymentAtWealth_ge_of_areSubstitutes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Exams.MIT14121.PS5.IsGeometricMeanExpenditure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exams.MIT14121.PS5.isLeast_expenditure_iff_isGeometricMeanExpenditure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Exams.MIT14121.PS5.IsGeometricMeanHicksianDemand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exams.MIT14121.PS5.isHicksianDemand_iff_isGeometricMeanHicksianDemand' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Exams.MIT14121.PS5.IsNegFourHundred' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exams.MIT14121.PS5.compensatingVariation_iff_isNegFourHundred' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Exams.MIT14121.PS5.IsLaspeyresPriceIndex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exams.MIT14121.PS5.IsPaaschePriceIndex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exams.MIT14121.PS5.IsFiveHalvesAndEightFifths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exams.MIT14121.PS5.priceIndexes_iff_isFiveHalvesAndEightFifths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Exams.MIT14121.PS5.IsCostOfLivingAdjustment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exams.MIT14121.PS5.IsAbovePaascheAndBelowLaspeyres' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exams.MIT14121.PS5.paasche_lt_costOfLivingAdjustment_lt_laspeyres' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Exams.MIT14121.PS6.increasingDifferences_comp_fst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exams.MIT14121.PS6.increasingDifferences_comp_sub_iff_concaveOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Exams.MIT14121.PS6.aux_deriv_nonpos_of_antitoneOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exams.MIT14121.PS6.antitone_abs_elasticity_iff_increasingDifferences_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Exams.MIT14121.PS6.HasIncreasingDifferencesLog' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exams.MIT14121.PS6.greatest_maximizer_le_of_hasIncreasingDifferencesLog' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Exams.MIT14121.PS6.hasIncreasingDifferencesLog_iff_antitone_abs_elasticity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Exams.MIT14121.PS6.concaveOn_profit_of_concaveOn_demand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exams.MIT14121.PS6.not_exists_hasIncreasingDifferencesLog_not_concaveOn_demand_not_greatest_maximizer_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Exams.MIT14121.PS6.aux_expDemand_antitoneOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exams.MIT14121.PS6.not_forall_concaveOn_demand_of_greatest_maximizer_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Exams.MIT14121.PS5.monopolyOutput_antitoneOn_unitCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exams.MIT14121.PS2.expectedFine_lt_meterCost_of_bothGroupsNonempty' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'Exams.MIT14121.PS2.expectedFine_lt_meterCost_of_bothGroupsNonempty_of_strictConcave' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Exams.MIT14121.PS2.expectedFine_lt_meterCost_of_bothGroupsNonempty_of_strictParker' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Exams.MIT14121.PS2.meterFeederSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exams.MIT14121.PS2.IsFeederSetGrowingInFine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exams.MIT14121.PS2.feederSet_growing_in_fine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exams.MIT14121.PS2.IsFeederSetShrinkingInMeterCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exams.MIT14121.PS2.feederSet_shrinking_in_meterCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exams.MIT14121.PS2.IsFeederSetMovingWithDetectionProbabilityByFineSign' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Exams.MIT14121.PS2.feederSet_moving_with_detectionProbability_by_fineSign' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

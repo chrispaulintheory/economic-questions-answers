@@ -1,0 +1,49 @@
+verification/lean/Bills.lean:32:9: error: unsolved goals
+case zero.zero
+s : Flow
+⊢ 0 = s 0
+
+case zero.succ
+s : Flow
+n✝ : Nat
+⊢ s n✝ = s (n✝ + 1)
+verification/lean/Bills.lean:37:18: error: Invalid rewrite argument: Expected an equality or iff proof or definition name, but `window s (k + 1)
+  (t + 1)` is a value of type
+  Nat
+verification/lean/Bills.lean:43:6: error: Failed to rewrite using equation theorems for `window`
+
+Hint: Try rewriting with `Bills.window.eq_def`
+verification/lean/Bills.lean:139:4: error: Type mismatch: After simplification, term
+  h
+ has type
+  @Eq Nat (window (fun x => 0) k n) 0
+but is expected to have type
+  @Eq Nat (window noneSold k n) 0
+verification/lean/Bills.lean:173:17: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  total noneSold ?n
+in the target expression
+  noneSold n + total p n = 0 + 0 + stock (roll p) n + 0
+
+p : Flow
+n : Nat
+h : noneSold n + total p n = 0 + 0 + stock (roll p) n + 0
+⊢ stock (roll p) n = total p n
+'Bills.redemption' depends on axioms: [propext]
+'Bills.extendWindow' depends on axioms: [propext, sorryAx]
+'Bills.turnover' depends on axioms: [propext, sorryAx]
+'Bills.windowMono' depends on axioms: [propext, Quot.sound]
+'Bills.windowBound' depends on axioms: [propext, Quot.sound]
+'Bills.funded' depends on axioms: [propext, Quot.sound]
+'Bills.ledger' depends on axioms: [propext, sorryAx, Quot.sound]
+'Bills.cashTest' depends on axioms: [propext, sorryAx, Quot.sound]
+'Bills.zeroTotal' depends on axioms: [propext]
+'Bills.auctionTest' depends on axioms: [propext, sorryAx, Quot.sound]
+'Bills.noNewFunding' depends on axioms: [propext, sorryAx, Quot.sound]
+'Bills.boundedFailure' depends on axioms: [propext, sorryAx, Quot.sound]
+'Bills.rollRule' depends on axioms: [propext, Quot.sound]
+'Bills.billsOnly' depends on axioms: [propext, Quot.sound]
+'Bills.debtOutstanding' depends on axioms: [propext, sorryAx, Quot.sound]
+'Bills.failedRollover' depends on axioms: [propext, sorryAx, Quot.sound]
+'Bills.buyerIndependent' depends on axioms: [propext, Quot.sound]
+'Bills.noSecurities' depends on axioms: [propext, Quot.sound]
+'Bills.minimumDraw' depends on axioms: [propext, Classical.choice, Quot.sound]

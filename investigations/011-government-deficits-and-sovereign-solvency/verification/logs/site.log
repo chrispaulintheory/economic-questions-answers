@@ -1,0 +1,15 @@
+10248 monthly cross-checks with Python and contract ledger
+A · Household and issuer 12 control endpoints
+B · Spend and tax 4 control endpoints
+C · Buy a bond 10 control endpoints
+D · Persistent deficits 10 control endpoints
+E · Rates and growth 8 control endpoints
+F · Union and independent issue 12 control endpoints
+G · C only, legal constraints 12 control endpoints
+H · Foreign currency 12 control endpoints
+I · Real capacity 12 control endpoints
+J · Three balances 7 control endpoints
+K · Recession 12 control endpoints
+L · Exchange institutions 16 control endpoints
+M · Remove assumptions 12 control endpoints
+256 corner paths, stocks and income finite and nonnegative

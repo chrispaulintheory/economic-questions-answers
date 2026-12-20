@@ -1,0 +1,32 @@
+verification/lean/Bills.lean:35:11: error: unsolved goals
+case succ.zero
+s : Flow
+k : Nat
+ih : ∀ (t : Nat), window s (k + 1) (t + 1) = window s k (t + 1) + dueAfter s k t
+⊢ window s k 0 = 0
+'Bills.beforeFirstMaturity' depends on axioms: [propext, sorryAx, Quot.sound]
+'Bills.bankBridge' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Bills.firstDeadline' depends on axioms: [propext, sorryAx, Quot.sound]
+'Bills.competitivePar' depends on axioms: [propext, Quot.sound]
+'Bills.parChoice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bills.zeroFunding' depends on axioms: [propext, Quot.sound]
+'Bills.postings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bills.redemption' depends on axioms: [propext]
+'Bills.extendWindow' depends on axioms: [propext, sorryAx, Quot.sound]
+'Bills.turnover' depends on axioms: [propext, sorryAx, Quot.sound]
+'Bills.windowMono' depends on axioms: [propext, Quot.sound]
+'Bills.windowBound' depends on axioms: [propext, Quot.sound]
+'Bills.funded' depends on axioms: [propext, Quot.sound]
+'Bills.ledger' depends on axioms: [propext, sorryAx, Quot.sound]
+'Bills.cashTest' depends on axioms: [propext, sorryAx, Quot.sound]
+'Bills.zeroTotal' depends on axioms: [propext]
+'Bills.auctionTest' depends on axioms: [propext, sorryAx, Quot.sound]
+'Bills.noNewFunding' depends on axioms: [propext, sorryAx, Quot.sound]
+'Bills.boundedFailure' depends on axioms: [propext, sorryAx, Quot.sound]
+'Bills.rollRule' depends on axioms: [propext, Quot.sound]
+'Bills.billsOnly' depends on axioms: [propext, Quot.sound]
+'Bills.debtOutstanding' depends on axioms: [propext, sorryAx, Quot.sound]
+'Bills.failedRollover' depends on axioms: [propext, sorryAx, Quot.sound]
+'Bills.buyerIndependent' depends on axioms: [propext, Quot.sound]
+'Bills.noSecurities' depends on axioms: [propext, Quot.sound]
+'Bills.minimumDraw' depends on axioms: [propext, Classical.choice, Quot.sound]

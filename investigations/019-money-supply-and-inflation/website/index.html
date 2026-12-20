@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Where did the new money go? · Investigation 019</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div><span class="mark" aria-hidden="true">≋</span> Economic Questions &amp; Answers</div><a href="../investigation.md">Investigation 019 ↗</a></header>
+<main>
+<p class="kicker">Interactive experiment &nbsp; / &nbsp; Money and inflation</p>
+<h1>Where did the new money go?</h1>
+<p class="intro">Follow $4 from the first balance sheet to the shop counter. Can the same payment buy more goods at the old price?</p>
+<div class="workspace">
+<form id="controls">
+<div class="line"><h2>Set the experiment</h2><button type="reset">Reset</button></div>
+<label for="op">Transaction</label>
+<select id="op">
+<option value="transfer">Treasury pays a household</option>
+<option value="bank">Fed buys a bank’s bill</option>
+<option value="seller">Fed buys a household’s bill</option>
+<option value="purchase">Treasury orders goods</option>
+<option value="loan">Bank makes a loan</option>
+<option value="supply">Capacity falls by 2 units</option>
+</select>
+<div class="choices"><label><input name="frequency" type="radio" checked> Once</label><label><input name="frequency" type="radio" id="repeat"> Every week</label></div>
+<div id="recipient">
+<label for="who">Recipient</label>
+<select id="who"><option value="A">Household A · spends readily</option><option value="H">Household B · saves more</option></select>
+<label for="c">Share offered for goods <output id="share"></output></label>
+<input type="range" min="0" max="100" step="5" value="100" id="c">
+<label for="use">Use the rest to</label>
+<select id="use"><option value="save">Keep deposits</option><option value="debt">Repay old debt</option><option value="asset">Buy a bill from the firm</option></select>
+</div>
+<label for="spare">Extra capacity per week <output id="cap"></output></label>
+<input type="range" min="0" max="6" value="0" id="spare">
+<label for="stock">Opening inventory <output id="inv"></output></label>
+<input type="range" min="0" max="4" value="0" id="stock">
+<label for="pricing">Seller’s pricing rule</label>
+<select id="pricing"><option value="hold">Raise if scarce, keep increases</option><option value="reset">Reprice weekly, floor of $1</option><option value="queue">Keep $1 and ration</option></select>
+</form>
+<section class="results">
+<div class="line"><span class="kicker">Compared with no intervention</span><span class="tag" id="now"></span></div>
+<h2 id="headline" aria-live="polite"></h2><p id="story"></p>
+<div id="metrics"></div>
+<div class="line"><label for="metric">Eight-week path</label><select id="metric" aria-label="Series to plot"></select></div>
+<div class="legend"><span>Experiment</span><span>Baseline</span></div>
+<svg id="plot" viewBox="0 0 580 184" role="img" aria-label="Weekly comparison, numeric values below"></svg>
+<label for="week" class="line">Inspect week <output id="date"></output></label>
+<input type="range" min="0" max="8" id="week" value="1">
+</section>
+</div>
+<section class="books">
+<p class="kicker" id="bookdate"></p>
+<h2>Who holds what?</h2>
+<p>Each cell shows the experiment above its baseline. Liabilities carry a minus sign. Net worth includes inventories at $1 per unit.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Sector balance sheets"><table id="sheets"></table></div>
+</section>
+<details open><summary>Weekly record</summary>
+<p>Compare the top and bottom numbers in each cell. Week 0 shows the opening stocks and the previous week’s flows. Rates use the previous price.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Weekly comparison"><table id="weeks"></table></div></details>
+<details><summary>How the experiment works</summary>
+<p><strong>Illustrative assumptions.</strong> The only consumption good starts at $1. Each week a firm pays two wages of $4, each household pays $1 tax and receives $1 back, and each offers $4 for goods. A and B start alike. Selecting B sets a 25% spending share, A sets 100%. The slider overrides either. New loans mature two weeks later, even if that falls beyond this display. Existing debt can be prepaid.</p>
+<p>The Treasury uses existing cash. A bank selling to the Fed receives reserves. A household selling through the bank receives a deposit, and its bank gets reserves. A government purchase pays only for filled orders. A repeated disruption removes two units each week relative to normal capacity. A repeated payment adds the same $4 each week.</p>
+<p>The firm offers inventory plus capacity of eight units plus the slider amount, less any disruption. When bids exceed supply at the current quote, it can divide total bids by available units to set a higher price or ration at $1 in proportion to bids. Repricing allows a fall back toward $1. Unfilled dollars stay with the buyer. The firm ships inventory first and produces the rest. Wages are fixed for the week. Deposits are the only public money here. The base consists of bank reserves. No currency, interest or bill maturity enters this eight-week window.</p>
+<p><strong>Try it.</strong> Set extra capacity to four. Then try zero with rationing. Compare spending with orders. Finally switch to the bank sale and watch reserves and deposits separately. A rising price this week need not mean inflation next week.</p>
+</details>
+<footer><strong>Illustration, not an estimate.</strong> The spending shares and seller rules are choices. The US effect of replacing bills with reserves remains unresolved.
+<nav><a href="../knowledge-register.md">Findings</a><a href="../verification/lean/Money.lean">Lean proofs</a><a href="../verification/python/model.py">Exact model</a><a href="../audits/empirical.md">Evidence</a><a href="../sources.md">Sources</a></nav></footer>
+</main><script src="model.js"></script><script src="view.js"></script>
+</body></html>
