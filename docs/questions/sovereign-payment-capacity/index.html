@@ -1,0 +1,409 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="An interactive examination of Mitt Romney’s 2011 Greece-like debt crisis warning, sovereign payment capacity, and the mathematics of Treasury financing.">
+<title>Why the Greece-like wall never came | Economic Questions & Answers</title>
+<style>
+:root{color-scheme:light;--ink:#182b3a;--muted:#51636c;--paper:#fbfaf7;--white:#fff;--line:#d9e0df;--navy:#112d40;--teal:#08796c;--teal-bg:#e7f4ef;--red:#a2392d;--red-bg:#fbece7;--gold:#d6ae66;--blue:#6289a1;--slate:#8496a0;--shadow:0 12px 35px #182b3a0b}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:92px}body{margin:0;color:var(--ink);background:var(--paper);font:17px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:var(--teal);text-underline-offset:3px}a:hover{text-decoration-thickness:2px}button,input,select{font:inherit}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #c27d23;outline-offset:4px}button{cursor:pointer}h1,h2,h3,p{margin-top:0}h1,h2{font-family:Georgia,"Times New Roman",serif;line-height:1.12;font-weight:500;letter-spacing:-.025em}h1{font-size:clamp(2.6rem,6vw,5.4rem);max-width:1000px;margin:0 0 25px}h2{font-size:clamp(2rem,4vw,3.4rem);margin-bottom:20px}h3{font-size:1.14rem;line-height:1.35;margin-bottom:.5rem}p{margin-bottom:1rem}.wrap{max-width:1150px;margin:auto;padding:0 32px}.reading{max-width:800px}.topbar{background:var(--white);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}.nav{display:flex;align-items:center;justify-content:space-between;gap:25px;min-height:64px}.brand{font-size:.95rem;font-weight:750;color:var(--ink);text-decoration:none;letter-spacing:-.02em}.navlinks{display:flex;gap:24px;align-items:center}.navlinks a{font-size:.88rem;color:var(--muted);text-decoration:none;font-weight:600;white-space:nowrap}.navlinks a:hover{color:var(--teal)}.hero{background:var(--navy);color:white;padding:76px 0 60px;position:relative}.kicker{font-size:.82rem;text-transform:uppercase;letter-spacing:.13em;font-weight:700;color:#a9c3cb;margin-bottom:18px}.quote{font-family:Georgia,"Times New Roman",serif;font-size:clamp(1.25rem,2.6vw,1.85rem);line-height:1.52;border-left:3px solid var(--gold);padding:0 0 0 26px;margin:28px 0 18px;max-width:920px;color:#f1f3f1}.quote strong{font-weight:500;color:#f4ce8e}.attribution{font-size:.9rem;color:#cbdee3;padding-left:29px}.hero a{color:#c7e0df}.hero .lead{font-size:1.16rem;max-width:800px;color:#e7edee;margin:27px 0}.hero-actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;text-align:center;border:1px solid var(--ink);background:var(--ink);color:white;padding:12px 17px;border-radius:6px;text-decoration:none;font-size:.92rem;font-weight:650;line-height:1.35;min-height:44px}.btn:hover{background:#27475d}.btn.secondary{background:transparent;color:var(--ink);border:1px solid var(--line)}.btn.secondary:hover{background:#f0f3f2}.hero .btn{background:#fff;color:var(--navy);border-color:#fff}.hero .btn:hover{background:#e8f4f0}.hero .btn.secondary{border-color:#66818f;background:transparent;color:white}.hero .btn.secondary:hover{background:#254456}.timeline{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:25px 0 8px;margin-top:30px;border-top:1px solid #537383}.timeline div{border-left:1px solid #6c8691;padding-left:15px}.timeline time{font-weight:750;font-size:.84rem;color:#eac488}.timeline p{margin:5px 0 0;color:#d4e1e5;font-size:.96rem}.section{padding:76px 0;border-bottom:1px solid var(--line)}.section-lead{font-size:1.13rem;max-width:795px;color:var(--muted);margin-bottom:27px}.eyebrow{font-size:.78rem;font-weight:750;text-transform:uppercase;letter-spacing:.11em;color:var(--teal);margin-bottom:12px}.compare{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:30px 0}.panel{background:var(--white);border:1px solid var(--line);border-radius:10px;padding:24px;box-shadow:var(--shadow)}.country{font-family:Georgia,serif;font-size:1.9rem;line-height:1.2;margin-bottom:3px}.small{font-size:.89rem;color:var(--muted)}.compare .panel{border-top:4px solid var(--teal)}.compare .panel:nth-child(2){border-top-color:var(--blue)}.fact-line{border-top:1px solid var(--line);padding:13px 0;margin:0}.fact-line:last-child{padding-bottom:0}.fact-line span{display:block;font-size:.82rem;text-transform:uppercase;letter-spacing:.06em;font-weight:700;color:var(--muted)}.callout{padding:18px 21px;background:#e9f1f1;border-left:4px solid var(--teal);border-radius:0 7px 7px 0;margin:22px 0}.callout p:last-child{margin-bottom:0}.footnote{font-size:.91rem;color:var(--muted);max-width:900px}.lab{background:white;border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);overflow:hidden;margin-top:30px}.lab-head{display:flex;justify-content:space-between;gap:15px;align-items:center;padding:22px 26px;border-bottom:1px solid var(--line)}.lab-head h3{margin:0}.lab-head .small{margin:3px 0 0}.lab-inner{padding:26px}.lab-layout{display:grid;grid-template-columns:minmax(220px,.8fr) minmax(0,1.4fr);gap:30px}.controls{display:grid;gap:17px;align-content:start}.field{margin:0}.field-top{display:flex;justify-content:space-between;align-items:baseline;gap:8px}.field label{font-size:.94rem;font-weight:650}.field output{font-weight:750;font-variant-numeric:tabular-nums}.range{width:100%;accent-color:var(--teal);height:28px;cursor:pointer;margin:4px 0 0}.range:disabled{opacity:.45;cursor:not-allowed}fieldset{border:0;margin:0;padding:0;min-width:0}legend{font-weight:700;font-size:.93rem;margin-bottom:6px}label.choice{font-weight:500;display:flex;align-items:center;gap:8px;padding:8px 0;font-size:.95rem}input[type=radio],input[type=checkbox]{accent-color:var(--teal);width:18px;height:18px;flex-shrink:0}.preset-row{display:flex;flex-wrap:wrap;gap:8px}.preset-row button{font-size:.86rem}.result-compare{display:grid;grid-template-columns:1fr 1fr;gap:12px}.result{padding:17px;border:1px solid var(--line);border-radius:8px;background:#f8faf9;min-width:0}.result .amount{font-size:clamp(1.55rem,3.2vw,2.25rem);font-weight:730;line-height:1.2;letter-spacing:-.05em;font-variant-numeric:tabular-nums}.result .desc{display:block;font-size:.8rem;color:var(--muted);margin:2px 0 12px}.result h3{font-size:.98rem}.status{font-size:.83rem;display:inline-block;font-weight:750;border-radius:4px;padding:4px 8px;margin:10px 0 6px;background:var(--teal-bg);color:var(--teal)}.status.fail{background:var(--red-bg);color:var(--red)}.status.neutral{background:#e8eff2;color:var(--navy)}.money-row{display:flex;justify-content:space-between;gap:8px;border-top:1px solid #e1e7e6;padding:7px 0;font-size:.85rem;line-height:1.4;font-variant-numeric:tabular-nums}.money-row b{text-align:right}.money-row:first-of-type{margin-top:10px}.bar{display:flex;width:100%;height:24px;border-radius:4px;overflow:hidden;background:#edf0ef;margin:14px 0 8px;outline:1px solid #dce2e0}.seg{height:100%;transition:width .2s ease}.cash{background:var(--slate)}.bond{background:#4d80a2}.credit{background:var(--teal)}.missing{background:var(--red)}.legend{display:flex;flex-wrap:wrap;gap:10px 15px;font-size:.81rem;color:var(--muted);margin:12px 0}.legend span{display:inline-flex;gap:6px;align-items:center}.swatch{height:10px;width:10px;display:inline-block;border-radius:2px}.verdict{margin-top:16px;border-radius:7px;padding:16px;background:var(--teal-bg);color:#174f46}.verdict.warn{background:#f6efe0;color:#5e481e}.verdict.fail{background:var(--red-bg);color:var(--red)}.verdict h3{margin:0 0 5px}.verdict p{margin:0;font-size:.94rem}.formula{font-family:Georgia,serif;font-size:1.45rem;text-align:center;background:#f0f4f3;border:1px solid #dde3e1;padding:18px;border-radius:6px;margin:18px 0;overflow:auto}.formula small{font: .85rem system-ui,sans-serif;display:block;margin-top:6px;color:var(--muted)}.schedule{width:100%;border-collapse:collapse;min-width:410px;text-align:right;font-variant-numeric:tabular-nums;font-size:.92rem}.schedule th,.schedule td{padding:12px 10px;border-bottom:1px solid var(--line)}.schedule th{background:#f0f4f3;font-size:.84rem;color:var(--muted);font-weight:700}.schedule td:first-child,.schedule th:first-child{text-align:left}.schedule tbody tr:last-child td{border-bottom:0}.scroll-table{overflow:auto}.controls-inline{display:flex;flex-wrap:wrap;align-items:center;gap:15px;margin-bottom:19px}.controls-inline .field{flex:1;min-width:200px}.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0}.metric{padding:17px;border:1px solid var(--line);border-radius:7px;min-width:0}.metric span{display:block;color:var(--muted);font-size:.84rem;line-height:1.35}.metric strong{display:block;font-size:clamp(1.4rem,3vw,2.3rem);letter-spacing:-.05em;margin:5px 0;color:var(--ink);font-variant-numeric:tabular-nums;line-height:1.2}.hist-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:24px;margin:25px 0}.hist-bars{display:grid;gap:13px}.hist-row{display:grid;grid-template-columns:50px 1fr 60px;gap:12px;align-items:center;font-size:.9rem;font-variant-numeric:tabular-nums}.hist-track{height:22px;background:#eff2f1;border-radius:3px;overflow:hidden}.hist-fill{height:100%;background:var(--blue);border-radius:3px}.hist-row:last-child .hist-fill{background:var(--red)}.hist-row b{text-align:right}.large-stat{font-size:clamp(2.1rem,5vw,3.9rem);letter-spacing:-.06em;line-height:1.1;font-weight:750;font-variant-numeric:tabular-nums}.hist-detail{display:flex;flex-direction:column;justify-content:center;background:var(--navy);color:white;border:0}.hist-detail .small{color:#d1dfe3}.hist-detail a{color:#d5e9e8}.range-steps{display:flex;gap:7px;flex-wrap:wrap;margin:15px 0}.range-steps button{flex:1;min-width:52px}.range-steps button[aria-pressed=true]{background:var(--navy);color:white;border-color:var(--navy)}.history-ledger{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:24px}.ledger{padding:22px;background:white;border:1px solid var(--line);border-radius:7px}.ledger .equation{font-variant-numeric:tabular-nums;font-size:1.25rem;line-height:1.4;font-weight:750;margin:10px 0}.negative{color:var(--red)}.positive{color:var(--teal)}.proof{background:#f2f5f4;border-color:#dbe3e0}.proof-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:28px}.proof-grid .panel{box-shadow:none}details{border-top:1px solid var(--line);padding:15px 0}summary{cursor:pointer;font-weight:650}summary:hover{color:var(--teal)}pre{background:#172d3d;color:#e6f3ef;overflow:auto;border-radius:6px;padding:18px;font-size:.82rem;line-height:1.6;tab-size:2}code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:.92em}.sources{padding-left:22px}.sources li{padding:6px 0;font-size:.96rem}.sources small{display:block;color:var(--muted)}footer{padding:30px 0;background:var(--navy);color:#d4e2e5;font-size:.88rem}footer a{color:#e1f3ed}footer p{margin:0}.footerflex{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:850px){.navlinks{gap:12px}.wrap{padding-inline:22px}.lab-layout,.hist-grid{grid-template-columns:1fr}.lab-inner{padding:22px}.lab-layout{gap:23px}.hero{padding-top:55px}.section{padding:55px 0}}
+@media(max-width:570px){.topbar{position:static}.nav{min-height:58px;flex-wrap:wrap;padding-block:12px;gap:4px}.navlinks{width:100%;justify-content:flex-start;gap:8px 14px;flex-wrap:wrap}.navlinks a{font-size:.8rem}.wrap{padding-inline:17px}.hero{padding-top:38px;padding-bottom:30px}h1{font-size:2.65rem}.quote{padding-left:15px;font-size:1.24rem}.attribution{padding-left:18px}.timeline{grid-template-columns:1fr;gap:12px}.timeline div{padding-left:12px}.section{padding:45px 0}.compare,.history-ledger,.proof-grid{grid-template-columns:1fr}.panel,.ledger{padding:19px}.lab-head{padding:17px;align-items:flex-start}.lab-inner{padding:16px}.result-compare{gap:9px}.result{padding:11px}.result h3{font-size:.89rem}.money-row{font-size:.78rem}.result .amount{font-size:1.65rem}.metrics{grid-template-columns:1fr 1fr}.metric:last-child{grid-column:1/-1}.lab-head .btn{padding:8px 10px;min-width:50px}.hero-actions>.btn{flex:1}.formula{padding:12px;font-size:1.24rem}.range-steps button{padding:9px 7px}.footerflex{display:block}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="wrap nav"><a class="brand" href="../../">Economic Questions &amp; Answers</a><nav class="navlinks" aria-label="Sections"><a href="../../">All questions</a><a href="#prediction">Prediction</a><a href="#experiment">Try it</a><a href="#evidence">Evidence</a><a href="#proof">Proofs</a></nav></div></header>
+<main id="top">
+<section class="hero" id="prediction"><div class="wrap">
+<div class="kicker">December 19, 2011 · A prediction revisited</div>
+<h1>Why didn't America hit the Greece-like wall?</h1>
+<blockquote class="quote">“I think we hit a Greece-like wall. I think before the end of his second term, if he were reelected, there's a very high risk that we would hit a financial crisis that Greece or Italy have faced.”</blockquote>
+<p class="attribution"><b>Mitt Romney</b> &nbsp;·&nbsp; Interview with Bill O'Reilly, Fox News. <a href="https://moslereconomics.com/2011/12/21/romney-us-could-face-financial-crisis-like-greece-italy-if-obama-is-reelected/">Read the contemporary report</a> (Dec. 20, 2011, reproduced by Warren Mosler).</p>
+<p class="lead">Obama won reelection. His second term ended without the Greece-style sovereign debt crisis Romney warned of. <strong>What did the analogy overlook?</strong> This investigation examines one specific mechanism: whether a government can be forced to miss payments in its own currency if investors stop buying its debt.</p>
+<div class="hero-actions"><a class="btn" href="#experiment">Test the mechanism yourself</a><a class="btn secondary" href="#evidence">Examine the historical evidence</a></div>
+<div class="timeline"><div><time datetime="2011-12-19">Dec. 2011</time><p>Romney warns of a high risk of a crisis before the end of a second Obama term.</p></div><div><time datetime="2012-11-06">Nov. 2012</time><p>Obama wins reelection.</p></div><div><time datetime="2017-01-20">Jan. 2017</time><p>Second term ends; no comparable sovereign financing crisis materializes.</p></div></div>
+</div></section>
+
+<section class="section" id="difference"><div class="wrap">
+<div class="eyebrow">The overlooked distinction</div><h2>Who can issue the currency in which the debt is owed?</h2>
+<p class="section-lead">A shortage of money is not necessarily the same problem for a currency issuer as it is for a currency user. The distinction becomes decisive only if the Treasury can actually obtain and spend the money before its bills are due.</p>
+<div class="compare">
+<article class="panel"><div class="country">United States</div><p class="small">National currency: US dollar (USD)</p><p class="fact-line"><span>Monetary system</span>The Federal Reserve can create dollar balances.</p><p class="fact-line"><span>Payment bottleneck</span>The Treasury needs authorized access to spendable balances in its own account. The Fed's ability to create reserves by itself is not that access.</p><p class="fact-line"><span>Implication</span>US institutions can change the arrangements governing dollar financing; nominal insolvency is not forced by debt alone.</p></article>
+<article class="panel"><div class="country">Greece</div><p class="small">Shared currency: euro (EUR)</p><p class="fact-line"><span>Monetary system</span>The euro is issued through the Eurosystem, not under unilateral Greek control.</p><p class="fact-line"><span>Payment bottleneck</span>Greece cannot instruct the Eurosystem to provide unlimited spendable euros. Article 123 restricts direct public-sector credit.</p><p class="fact-line"><span>Implication</span>Access depends on receipts, lenders, or external institutional support under the applicable rules.</p></article>
+</div>
+<div class="callout"><p><strong>Currency creation is not identical to Treasury financing.</strong> In 2011, US Treasury access to unlimited direct central bank advances was not an automatic standing rule. The following demonstrations isolate the effect of changing that rule rather than asserting it was already in force.</p></div>
+<p class="footnote">Institutional sources: <a href="https://www.federalreserve.gov/aboutthefed/section14.htm">Federal Reserve Act §14</a>; <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:12008E123">Treaty on the Functioning of the EU, Article 123</a>. This page focuses on nominal payment capacity, not other kinds of financial crisis.</p>
+</div></section>
+
+<section class="section" id="experiment"><div class="wrap">
+<div class="eyebrow">Interactive experiment</div><h2>What if every bond buyer disappears?</h2>
+<p class="section-lead">Start with a Treasury that has 20 but owes 100. Compare the same payment with and without an 80-unit bond sale. Then change the Treasury's legal access to central bank credit. Does losing buyers necessarily cause a missed payment?</p>
+<div class="lab">
+<div class="lab-head"><div><h3>One payment, two financing paths</h3><p class="small">Illustrative monetary units; bond maturity is outside this payment horizon.</p></div><button class="btn secondary" id="reset-main">Reset</button></div>
+<div class="lab-inner">
+<div class="lab-layout"><div class="controls">
+<div class="field"><div class="field-top"><label for="cash">Opening cash</label><output id="cash-val" for="cash">20</output></div><input class="range" id="cash" type="range" min="0" max="200" step="5" value="20"></div>
+<div class="field"><div class="field-top"><label for="bill">Payment due</label><output id="bill-val" for="bill">100</output></div><input class="range" id="bill" type="range" min="0" max="200" step="5" value="100"></div>
+<div class="field"><div class="field-top"><label for="sale">Proposed bond receipts</label><output id="sale-val" for="sale">80</output></div><input class="range" id="sale" type="range" min="0" max="200" step="5" value="80"></div>
+<fieldset><legend>Advance arrangement</legend><label class="choice"><input type="radio" name="access" value="limited" checked> Capped or no direct access</label><label class="choice"><input type="radio" name="access" value="unlimited"> Unrestricted timely access</label></fieldset>
+<div class="field"><div class="field-top"><label for="cap">Available advance limit</label><output id="cap-val" for="cap">0</output></div><input class="range" id="cap" type="range" min="0" max="200" step="5" value="0"></div>
+<div class="preset-row"><button class="btn" id="try-unlimited">Try unrestricted access</button><button class="btn secondary" id="try-limited">Remove direct access</button></div>
+</div>
+<div><div class="result-compare">
+<article class="result" id="with"><h3>With bond buyers</h3><div class="amount" id="with-need">0</div><span class="desc">Minimum advance needed</span><div class="bar" id="with-bar" aria-hidden="true"></div><span class="status" id="with-status">Payment funded</span><div class="money-row"><span>Opening cash</span><b id="with-cash">20</b></div><div class="money-row"><span>Bond receipts</span><b id="with-sale">80</b></div><div class="money-row"><span>Advance used</span><b id="with-draw">0</b></div><div class="money-row"><span>Unfunded</span><b id="with-gap">0</b></div></article>
+<article class="result" id="without"><h3>Without bond buyers</h3><div class="amount" id="without-need">80</div><span class="desc">Minimum advance needed</span><div class="bar" id="without-bar" aria-hidden="true"></div><span class="status fail" id="without-status">Payment not funded</span><div class="money-row"><span>Opening cash</span><b id="without-cash">20</b></div><div class="money-row"><span>Bond receipts</span><b id="without-sale">0</b></div><div class="money-row"><span>Advance used</span><b id="without-draw">0</b></div><div class="money-row"><span>Unfunded</span><b id="without-gap">80</b></div></article>
+</div><div class="legend" aria-label="Bar color key"><span><i class="swatch cash"></i>Cash applied</span><span><i class="swatch bond"></i>Bond receipts applied</span><span><i class="swatch credit"></i>Advance</span><span><i class="swatch missing"></i>Unfunded</span></div>
+<div class="verdict warn" id="main-verdict" aria-live="polite"><h3 id="verdict-title">The buyer is decisive.</h3><p id="verdict-text">With no advance available, the sale funds the payment. Without it, 80 remains unfunded.</p></div>
+<div class="formula" id="main-equation">0 ≤ 0 &lt; 80<small>The buyer is decisive exactly when L<sup>S</sup> ≤ K &lt; L<sup>N</sup>.</small></div>
+</div></div>
+</div></div>
+<p class="footnote">This is a counterexample to a claim of mathematical necessity, not a reconstruction of US Treasury policy in 2011. Unlimited access is a stipulated rule. Advances must be available by the payment deadline.</p>
+</div></section>
+
+<section class="section" id="timing"><div class="wrap">
+<div class="eyebrow">Extend the experiment</div><h2>Timing and maturity change the answer.</h2>
+<p class="section-lead">A bond can help pay a bill today but add a contractual obligation tomorrow. The manuscript's theorem checks every deadline, including the bond's repayment, instead of just the final balance.</p>
+<div class="lab">
+<div class="lab-head"><div><h3>A three-event payment schedule</h3><p class="small">Adapted from the manuscript's Table 1. Opening cash: 0.</p></div><button class="btn secondary" id="reset-timing">Reset</button></div>
+<div class="lab-inner">
+<div class="controls-inline">
+<div class="field"><div class="field-top"><label for="tax">Receipt before redemption</label><output id="tax-val" for="tax">80</output></div><input id="tax" class="range" type="range" min="0" max="100" step="1" value="80"></div>
+<div class="field"><div class="field-top"><label for="timing-cap">Cumulative advance limit</label><output id="timing-cap-val" for="timing-cap">40</output></div><input id="timing-cap" class="range" type="range" min="0" max="100" step="1" value="40"></div>
+<button class="btn secondary" id="remove-tax">Remove the receipt</button></div>
+<div class="scroll-table"><table class="schedule"><thead><tr><th scope="col">Event</th><th scope="col">Without the sale<br>net receipt − bill</th><th scope="col">With the sale<br>net receipt − bill</th><th scope="col">Running gap<br>without sale</th><th scope="col">Running gap<br>with sale</th></tr></thead><tbody><tr><td>1 · Issue bond</td><td>0</td><td>+60</td><td id="n0">0</td><td id="s0">−60</td></tr><tr><td>2 · Pay inherited bill</td><td>−80</td><td>−80</td><td id="n1">80</td><td id="s1">20</td></tr><tr><td>3 · Receipt / bond redemption</td><td id="net-n2">+80</td><td id="net-s2">+15</td><td id="n2">0</td><td id="s2">5</td></tr></tbody></table></div>
+<p class="small">Positive gaps require an advance; negative gaps are cash surpluses. The bond brings in 60 at event 1 and requires 65 at event 3 (principal plus interest). The same receipt applies to both paths.</p>
+<div class="metrics"><div class="metric"><span>Minimum credit with sale</span><strong id="timing-sale-min">20</strong><span id="timing-sale-outcome">Feasible</span></div><div class="metric"><span>Minimum credit without sale</span><strong id="timing-no-min">80</strong><span id="timing-no-outcome">Not feasible</span></div><div class="metric"><span>Effect of issuing the bond</span><strong id="timing-difference">−60</strong><span>Change in required credit</span></div></div>
+<div id="timing-verdict" class="verdict warn" aria-live="polite"><h3 id="timing-title">Issuing the bond makes this schedule feasible.</h3><p id="timing-text">The credit limit covers every deadline with the sale, but not without it.</p></div>
+</div></div>
+<div class="callout"><p><strong>Try removing the receipt.</strong> The sale initially helps, but once its new repayment falls due, the minimum credit rises to 85 instead of 80. An extra borrowing option cannot hurt by itself; committing to an instrument with repayment can change the outcome.</p></div>
+</div></section>
+
+<section class="section" id="evidence"><div class="wrap">
+<div class="eyebrow">The historical evidence</div><h2>How exposed was the Treasury in 2011?</h2>
+<p class="section-lead">The manuscript uses 241 actual Treasury reporting dates to test a hypothetical loss of cash issue receipts, holding all other recorded flows fixed. This estimates day-end financing exposure, not the likelihood that investors would stop buying.</p>
+<div class="hist-grid">
+<div class="panel"><h3>Reporting dates with a negative simulated close</h3><div class="hist-bars" id="hist-bars"></div><p class="small" style="margin:15px 0 0">Share of the day's cash issue receipts removed. Each day starts from its actual recorded opening balance.</p></div>
+<div class="panel hist-detail"><div class="small">Worst observed simulated day-end gap, full withdrawal</div><div class="large-stat">$110.096B</div><p style="margin:12px 0">March 31, 2011</p><p class="small">Reported cash issue receipts of $221.299B minus the closing balance of $111.203B.</p><a href="https://fiscaldata.treasury.gov/static-data/published-reports/dts/DailyTreasuryStatement_20110331.pdf">View the Treasury statement</a></div>
+</div>
+<div class="lab"><div class="lab-head"><div><h3>Explore the stress-test results</h3><p class="small">Choose one of the paper's five tested shares.</p></div></div><div class="lab-inner">
+<div class="range-steps" id="stress-buttons" role="group" aria-label="Share of receipts removed"></div>
+<div class="metrics"><div class="metric"><span>Negative closing balances</span><strong id="stress-count">56</strong><span>out of 241 dates</span></div><div class="metric"><span>Median positive gap</span><strong id="stress-median">$56.84B</strong><span>Only dates with positive gaps</span></div><div class="metric"><span>Largest day-end gap</span><strong id="stress-max">$110.10B</strong><span>Rounded to two decimals</span></div></div><p class="small" id="stress-explain" aria-live="polite">Full removal produces negative simulated closing balances on 56 dates.</p>
+</div></div>
+<h3 style="margin-top:35px">A closer look: December 15, 2011</h3>
+<p>The day began with $25.651B in Treasury cash and ended with $106.625B. Recorded cash issue receipts totaled $192.882B. The two counterfactuals below remove different receipts, keeping everything else fixed.</p>
+<div class="history-ledger"><article class="ledger"><h3>Remove all debt issue receipts</h3><p class="equation">$106.625B − $192.882B</p><div class="large-stat negative">−$86.257B</div><p class="small">Negative hypothetical day-end balance; at least this much new credit is needed if all scheduled withdrawals occur.</p></article><article class="ledger"><h3>Remove one note-auction settlement</h3><p class="equation">$106.625B − ≈$20.997B</p><div class="large-stat positive">≈$85.628B</div><p class="small">Positive hypothetical day-end balance. This does not prove that every earlier deadline could be paid.</p></article></div>
+<p class="footnote">Source: <a href="https://fiscaldata.treasury.gov/static-data/published-reports/dts/DailyTreasuryStatement_20111215.pdf">Daily Treasury Statement, Dec. 15, 2011</a> and <a href="https://www.treasurydirect.gov/instit/annceresult/press/preanre/2012/R_20111213_3.pdf">Dec. 13 note auction result</a>. The note settlement estimate is gross and not separately identified in the statement. The experiments preserve inherited payments and are independent, not a continuous crisis simulation.</p>
+</div></section>
+
+<section class="section" id="outcome"><div class="wrap"><div class="eyebrow">The outcome</div><h2>The crisis Romney warned of did not materialize.</h2>
+<p class="section-lead">Obama's second term provides a retrospective benchmark. The manuscript reports that ten-year US Treasury par yields stayed between 1.37% and 3.04% over the observed dates. Italy had recently sold ten-year securities at 7.56% in November 2011.</p>
+<div class="panel"><h3>Ten-year borrowing-rate benchmarks</h3><div class="hist-row" style="grid-template-columns:142px 1fr 64px;margin:15px 0"><span>US minimum</span><div class="hist-track"><div class="hist-fill" style="width:17.125%;background:#08796c"></div></div><b>1.37%</b></div><div class="hist-row" style="grid-template-columns:142px 1fr 64px;margin:15px 0"><span>US maximum</span><div class="hist-track"><div class="hist-fill" style="width:38%;background:#08796c"></div></div><b>3.04%</b></div><div class="hist-row" style="grid-template-columns:142px 1fr 64px;margin:15px 0"><span>Italy · 2011 sale</span><div class="hist-track"><div class="hist-fill" style="width:94.5%;background:#6289a1"></div></div><b>7.56%</b></div><p class="small" style="margin-bottom:0">US par yields, Jan. 20, 2013–Jan. 19, 2017 (1,000 observations); Italy's individual November 2011 auction yield is a different measurement. These are benchmarks, not perfectly comparable series or proof of payment execution.</p></div>
+<p class="footnote" style="margin-top:15px">Sources: <a href="https://www.archives.gov/electoral-college/2012">2012 Electoral College results</a>, <a href="https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2013">Treasury par yield data</a>, <a href="https://www.irishtimes.com/business/markets/bonds/italian-yields-hit-euro-era-highs-in-7-5bn-auction-1.17898">Italy auction reporting</a>.</p>
+</div></section>
+
+<section class="section proof" id="proof"><div class="wrap">
+<div class="eyebrow">The mathematical result</div><h2>When does a Treasury actually need a buyer?</h2>
+<p class="section-lead">The paper formalizes nominal payment capacity in Lean 4. Its key result is an exact threshold for the available credit facility, across every deadline in a finite schedule.</p>
+<div class="proof-grid">
+<article class="panel"><h3>Minimum credit requirement</h3><p>Let <i>G<sub>k</sub></i> be the cumulative bills through deadline <i>k</i> minus opening cash and cumulative receipts. The worst positive gap is the minimum total credit required.</p><div class="formula">L = max(0, G₀, …, Gₙ)<small>Every payment can be met exactly when K ≥ L.</small></div><p class="small"><code>Liquidity.minimum</code> proves necessity and constructs a feasible advance plan. <code>Liquidity.bridge</code> establishes that the plan uses the current shortfall without a forecast of later receipts.</p></article>
+<article class="panel"><h3>Decisive buyer condition</h3><p>Let <i>L<sup>S</sup></i> be the minimum credit required with a sale and <i>L<sup>N</sup></i> without it, counting payments created by the sale. <i>K</i> is the available cumulative credit limit.</p><div class="formula">L<sup>S</sup> ≤ K &lt; L<sup>N</sup><small>Only in this interval does losing the sale change feasibility from yes to no.</small></div><p class="small"><code>Liquidity.decisive</code> proves the equivalence. With unrestricted timely access, both finite minima can be met, so losing buyers alone cannot force payment failure.</p></article></div>
+<details><summary>Read the exact Lean theorem</summary><pre><code>theorem decisive (b1 r1 b0 r0 : Nat → Nat) (c cap n : Nat) :
+    (feasible b1 r1 c cap n ∧ ¬ feasible b0 r0 c cap n) ↔
+    (need b1 r1 c n ≤ cap ∧ cap &lt; need b0 r0 c n) := by
+  rw [minimum,minimum]
+  omega</code></pre><p class="small">The paired schedules have the same opening cash, limit and horizon; the economic interpretation keeps unrelated flows fixed. All advances are nonnegative and cumulative (not a replenishing credit line).</p></details>
+<details><summary>Read the complete companion Lean source</summary><pre><code>import SovereignPaymentCapacity
+set_option autoImplicit false
+
+namespace Liquidity
+open SovereignPaymentCapacity
+
+-- k indexes the number of completed payment events. The first event has index 0.
+def total (a : Nat → Nat) : Nat → Nat
+  | 0 =&gt; 0
+  | n+1 =&gt; total a n + a n
+
+def need (b r : Nat → Nat) (c : Nat) : Nat → Nat
+  | 0 =&gt; 0
+  | n+1 =&gt; max (need b r c n) (total b (n+1) - (c + total r (n+1)))
+
+-- A plan d is a sequence of nonnegative advances. No recycling within the horizon.
+def feasible (b r : Nat → Nat) (c cap n : Nat) :=
+  ∃ d : Nat → Nat, total d n ≤ cap ∧
+    ∀ k, k ≤ n → total b k ≤ c + total r k + total d k
+
+def draw (b r : Nat → Nat) (c k : Nat) :=
+  need b r c (k+1) - need b r c k
+
+theorem draws (b r : Nat → Nat) (c k : Nat) :
+    total (draw b r c) k = need b r c k := by
+  induction k with
+  | zero =&gt; rfl
+  | succ k ih =&gt;
+    rw [total, ih, draw]
+    have h : need b r c k ≤ need b r c (k+1) := by
+      rw [need]
+      exact Nat.le_max_left _ _
+    omega
+
+theorem prefixes (b r : Nat → Nat) (c cap n : Nat) :
+    need b r c n ≤ cap ↔ ∀ k, k ≤ n → total b k ≤ c + total r k + cap := by
+  induction n with
+  | zero =&gt;
+    constructor
+    · intro _ k hk
+      have : k = 0 := by omega
+      subst k
+      simp [total]
+    · intro _
+      exact Nat.zero_le _
+  | succ n ih =&gt;
+    rw [need]
+    constructor
+    · intro h k hk
+      by_cases e : k = n+1
+      · subst k
+        omega
+      · exact ih.mp (by omega) k (by omega)
+    · intro h
+      have p := ih.mpr (fun k hk =&gt; h k (by omega))
+      have q := h (n+1) (by omega)
+      omega
+
+theorem total_mono (a : Nat → Nat) {k n : Nat} (h : k ≤ n) :
+    total a k ≤ total a n := by
+  induction h with
+  | refl =&gt; exact Nat.le_refl _
+  | step _ ih =&gt; rw [total]; omega
+
+theorem minimum (b r : Nat → Nat) (c cap n : Nat) :
+    feasible b r c cap n ↔ need b r c n ≤ cap := by
+  constructor
+  · rintro ⟨d, hd, hp⟩
+    apply (prefixes b r c cap n).mpr
+    intro k hk
+    have p := hp k hk
+    have m := total_mono d hk
+    omega
+  · intro h
+    refine ⟨draw b r c, ?_, ?_⟩
+    · rwa [draws]
+    · intro k _
+      rw [draws]
+      exact (prefixes b r c (need b r c k) k).mp (by omega) k (by omega)
+
+def balance (b r : Nat → Nat) (c k : Nat) :=
+  c + total r k + need b r c k - total b k
+
+-- The minimal plan uses precisely the top-up in the original recursive program.
+theorem bridge (b r : Nat → Nat) (c k : Nat) :
+    draw b r c k = b k - (balance b r c k + r k) ∧
+    balance b r c (k+1) = closing (balance b r c k) (b k) (r k) := by
+  have p := (prefixes b r c (need b r c k) k).mp (by omega) k (by omega)
+  unfold draw balance closing
+  simp only [need, total]
+  omega
+
+-- 1 denotes the issue path and 0 the path without this issue.
+theorem decisive (b1 r1 b0 r0 : Nat → Nat) (c cap n : Nat) :
+    (feasible b1 r1 c cap n ∧ ¬ feasible b0 r0 c cap n) ↔
+    (need b1 r1 c n ≤ cap ∧ cap &lt; need b0 r0 c n) := by
+  rw [minimum,minimum]
+  omega
+
+-- Signed maxima before sale, while the instrument is outstanding and after maturity.
+def peak (a m z : Int) := max 0 (max a (max m z))
+
+theorem window (a m z q i k : Int) (hk : 0 ≤ k) (hi : 0 ≤ i) :
+    (peak a (m-q) (z+i) ≤ k ∧ k &lt; peak a m z) ↔
+    (a ≤ k ∧ k &lt; m ∧ m ≤ k+q ∧ z+i ≤ k) := by
+  unfold peak
+  omega
+
+-- Certification straight from flows, including empty blocks and maturity beyond n.
+def placement (j q k : Nat) := if k = j then q else 0
+
+theorem once (j q k : Nat) :
+    total (placement j q) k = if j &lt; k then q else 0 := by
+  induction k with
+  | zero =&gt; simp [total]
+  | succ k ih =&gt;
+    rw [total,ih,placement]
+    split &lt;;&gt; split &lt;;&gt; split &lt;;&gt; omega
+
+theorem splitDates (b r : Nat → Nat) (c cap n j m q i : Nat) (order : j &lt; m) :
+    feasible (fun t =&gt; b t + placement m (q+i) t)
+      (fun t =&gt; r t + placement j q t) c cap n ↔
+      ∀ k, k ≤ n →
+        (k ≤ j → total b k ≤ c + total r k + cap) ∧
+        (j &lt; k → k ≤ m → total b k ≤ c + total r k + cap + q) ∧
+        (m &lt; k → total b k + i ≤ c + total r k + cap) := by
+  have plus (a d : Nat → Nat) (k : Nat) :
+      total (fun t =&gt; a t + d t) k = total a k + total d k := by
+    induction k with
+    | zero =&gt; rfl
+    | succ t ih =&gt;
+      simp only [total,ih]
+      omega
+  rw [minimum,prefixes]
+  constructor
+  · intro h k hk
+    specialize h k hk
+    rw [plus,plus,once,once] at h
+    split at h &lt;;&gt; split at h &lt;;&gt; omega
+  · intro h k hk
+    specialize h k hk
+    rw [plus,plus,once,once]
+    split &lt;;&gt; split &lt;;&gt; omega
+
+#print axioms draws
+#print axioms prefixes
+#print axioms total_mono
+#print axioms minimum
+#print axioms bridge
+#print axioms decisive
+#print axioms window
+#print axioms once
+#print axioms splitDates
+end Liquidity
+</code></pre><p class="small">This file imports the original <a href="https://github.com/chrispaulintheory/economic-questions-answers/blob/main/SovereignPaymentCapacity.lean">SovereignPaymentCapacity.lean</a>. The supplied verification log reports a successful run with Lean 4.31.0.</p></details><details><summary>What conditions does the proof assume?</summary><ul><li>Obligations are payable in the government's own floating currency, in finite nonnegative amounts.</li><li>Authorized transfers clear in time and one cash account services the specified obligations.</li><li>Advances can be drawn immediately and carry no additional repayment or interest within the horizon, unless separately included in the bills.</li><li>No recycling of the cumulative credit cap; the payment decision and specified schedule are taken as given.</li></ul></details>
+<p class="small">The supplied verification log reports all ten Lean results passed with standard Lean foundational axioms, along with 108,000 numerical timing and maturity checks. The formalization does not verify statutes, data accuracy, or the probability of a historical event.</p>
+<a class="btn" href="https://github.com/chrispaulintheory/economic-questions-answers/blob/main/SovereignPaymentCapacity.lean">Read the original Lean theorem on GitHub</a>
+</div></section>
+
+<section class="section" id="conclusion"><div class="wrap reading">
+<div class="eyebrow">Conclusion</div><h2>Nominal insolvency is not an inevitable consequence of debt.</h2>
+<p>Romney's comparison raised the possibility that US government borrowing could end in the same financing predicament as Greece. The United States' capacity to create the currency in which its debt is due makes that analogy incomplete.</p>
+<p><strong>The mechanism tested here fails as a universal claim:</strong> a government with timely, unrestricted access to its own currency can cover every finite schedule of nominal payments, even if every private bond buyer disappears. Where that access is limited, the proof identifies exactly when buyers become essential.</p>
+<p>That explains why an argument for inevitable nominal insolvency cannot follow from debt or investor withdrawal alone. It does not establish that unrestricted Treasury financing was available in 2011, that a specific rescue would be enacted, or the true probability of the crisis Romney described. Nor does one unrealized probabilistic warning prove a probability was zero. The original quotation does not specify failed bond sales; this is an examination of the financing mechanism suggested by the analogy, not a claim about Romney's unexpressed beliefs.</p>
+<h3 style="margin-top:25px">Read the sources</h3>
+<ol class="sources"><li><a href="https://moslereconomics.com/2011/12/21/romney-us-could-face-financial-crisis-like-greece-italy-if-obama-is-reelected/">Justin Sink, Dec. 20, 2011 — contemporary reporting of Romney’s warning</a><small>Reproduced Dec. 21 by Warren Mosler; full interview not independently authenticated.</small></li><li><a href="https://www.presidency.ucsb.edu/documents/remarks-the-americans-for-prosperity-conference-washington-dc">Romney's November 4, 2011 remarks</a><small>Context linking US spending and debt to Europe’s difficulties.</small></li><li><a href="https://www.federalreserve.gov/monetarypolicy/files/fomc20021201memo01.pdf">Federal Reserve study of operating instruments</a> and <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:12008E123">Article 123 of the EU treaty</a><small>Institutional distinction; see manuscript notes for details.</small></li><li><a href="https://fiscaldata.treasury.gov/datasets/daily-treasury-statement/">Daily Treasury Statement — US Treasury Fiscal Data</a><small>Source of the archived records used in the manuscript.</small></li><li><a href="https://github.com/chrispaulintheory/economic-questions-answers">Sovereign payment capacity — research repository</a><small>The original unrestricted-payment theorem is available here. The companion manuscript <em>When Does a Treasury Need a Buyer?</em>, its Lean extension and verification log supplied for this page form the basis of the more detailed analysis. The complete companion Lean source is reproduced in the proofs section above.</small></li></ol>
+</div></section>
+</main>
+<footer><div class="wrap footerflex"><p>Economic Questions &amp; Answers · Sovereign payment capacity</p><p><a href="../../">All questions</a> · <a href="#top">Back to top</a> · <a href="https://github.com/chrispaulintheory/economic-questions-answers">GitHub</a></p></div></footer>
+<noscript><div class="wrap callout">JavaScript is disabled. The research explanation is still available, but the interactive experiments require JavaScript.</div></noscript>
+<script>
+// Pure model functions: mirror the natural-number, finite-schedule definitions.
+const minCredit = (cash, events) => {
+  let gap = -cash, need = 0;
+  const gaps = [];
+  for (const {receipt, bill} of events) {
+    gap += bill - receipt;
+    gaps.push(gap);
+    need = Math.max(need, gap);
+  }
+  return {need, gaps};
+};
+function singlePayment(cash, bill, sale, cap) {
+  const need = minCredit(cash, [{receipt:sale, bill}]).need;
+  const draw = Math.min(need, cap);
+  const gap = need - draw;
+  const usedCash = Math.min(cash, bill);
+  const usedSale = Math.min(sale, Math.max(0,bill-usedCash));
+  return {need, draw, gap, success:gap === 0, usedCash, usedSale, cash, sale, bill};
+}
+function pairedOutcome(withNeed, withoutNeed, cap) {
+  const s = withNeed <= cap, n = withoutNeed <= cap;
+  return s && n ? 'both' : s ? 'decisive' : n ? 'harmful' : 'neither';
+}
+function maturityPaths(tax) {
+  const n = minCredit(0,[{receipt:0,bill:0},{receipt:0,bill:80},{receipt:tax,bill:0}]);
+  const s = minCredit(0,[{receipt:60,bill:0},{receipt:0,bill:80},{receipt:tax,bill:65}]);
+  return {s,n};
+}
+const $ = id => document.getElementById(id);
+const val = id => +$(id).value;
+const write = (id,value) => { $(id).textContent = value; };
+const signed = n => n === 0 ? '0' : n > 0 ? '+'+n : '−'+Math.abs(n);
+const pretty = n => n < 0 ? '−'+Math.abs(n) : String(n);
+function renderScenario(id, s) {
+  for (const key of ['need','cash','sale','draw','gap']) write(id+'-'+key,s[key]);
+  const status = $(id+'-status');
+  status.textContent = s.success ? 'Payment funded' : 'Payment not funded';
+  status.classList.toggle('fail',!s.success);
+  const bar = $(id+'-bar');
+  bar.replaceChildren();
+  for (const [name,amount] of [['cash',s.usedCash],['bond',s.usedSale],['credit',s.draw],['missing',s.gap]]) {
+    const span = document.createElement('span');
+    span.className = 'seg '+name;
+    span.style.width = (s.bill ? amount/s.bill*100 : 0)+'%';
+    bar.append(span);
+  }
+}
+function renderMain(){
+  const cash=val('cash'), bill=val('bill'), sale=val('sale');
+  const unlimited=document.querySelector('input[name=access]:checked').value==='unlimited';
+  const cap=unlimited?Infinity:val('cap');
+  for(const id of ['cash','bill','sale']) write(id+'-val',val(id));
+  write('cap-val',unlimited?'Unlimited':cap);
+  $('cap').disabled=unlimited;
+  const withSale=singlePayment(cash,bill,sale,cap), noSale=singlePayment(cash,bill,0,cap);
+  renderScenario('with',withSale);renderScenario('without',noSale);
+  const outcome=pairedOutcome(withSale.need,noSale.need,cap);
+  const verdict=$('main-verdict');
+  verdict.className='verdict '+(outcome==='decisive'?'warn':outcome==='neither'?'fail':'');
+  let title,description;
+  if(outcome==='decisive'){
+    title='The buyer is decisive.';
+    description='With the selected credit limit, the sale funds the payment. Without it, '+noSale.gap+' remains unfunded.';
+  }else if(outcome==='both'){
+    title='The buyer is not necessary.';
+    description=unlimited?'Unrestricted timely credit can fund the shortfall even without any bond buyers.':'The available cash and credit are sufficient even if the bond sale never happens.';
+  }else{
+    title='Neither path funds the payment.';
+    description='Even with the proposed sale, the credit limit is insufficient. Losing this buyer is not what changes a feasible schedule into an infeasible one.';
+  }
+  write('verdict-title',title);write('verdict-text',description);
+  const eq=$('main-equation');
+  eq.replaceChildren(document.createTextNode(withSale.need+' ≤ '+(unlimited?'∞':cap)+' < '+noSale.need+' '));
+  const small=document.createElement('small');
+  small.textContent=(outcome==='decisive'?'True. ':'False. ')+'The buyer is decisive exactly when Lˢ ≤ K < Lᴺ.';
+  eq.append(small);
+}
+function renderTiming(){
+  const tax=val('tax'), cap=val('timing-cap');
+  write('tax-val',tax);write('timing-cap-val',cap);
+  const {s,n}=maturityPaths(tax);
+  for(let i=0;i<3;i++){write('s'+i,pretty(s.gaps[i]));write('n'+i,pretty(n.gaps[i]));}
+  write('net-n2',signed(tax));write('net-s2',signed(tax-65));
+  write('timing-sale-min',s.need);write('timing-no-min',n.need);write('timing-difference',signed(s.need-n.need));
+  write('timing-sale-outcome',s.need<=cap?'Feasible':'Not feasible');
+  write('timing-no-outcome',n.need<=cap?'Feasible':'Not feasible');
+  const outcome=pairedOutcome(s.need,n.need,cap);
+  const messages={both:['Both schedules are feasible.','The selected limit covers both full-horizon credit requirements.'],decisive:['Issuing the bond makes this schedule feasible.','The credit limit covers every deadline with the sale, but not without it.'],harmful:['The bond creates a funding problem.','Without the sale the limit covers all payments; committing to the sale introduces an otherwise avoidable funding failure.'],neither:['Neither full schedule is feasible.','The credit limit falls short of both minimum requirements.']};
+  $('timing-verdict').className='verdict '+(outcome==='decisive'?'warn':outcome==='harmful'||outcome==='neither'?'fail':'');
+  write('timing-title',messages[outcome][0]);write('timing-text',messages[outcome][1]);
+}
+// Exact reported stress-test aggregates, from manuscript Table 2 and verification.log.
+const stressData=[{share:10,count:0,median:null,max:0},{share:25,count:9,median:5.95,max:13.61},{share:50,count:28,median:20.69,max:41.89},{share:75,count:44,median:36.86,max:72.66},{share:100,count:56,median:56.84,max:110.10}];
+function selectStress(i){
+  const d=stressData[i];
+  $('stress-buttons').querySelectorAll('button').forEach((button,j)=>button.setAttribute('aria-pressed',String(i===j)));
+  write('stress-count',d.count);write('stress-median',d.median===null?'N/A':'$'+d.median.toFixed(2)+'B');write('stress-max','$'+d.max.toFixed(2)+'B');
+  write('stress-explain',d.share+'% removal produces negative simulated closing balances on '+d.count+' of 241 dates. These are independent day-end shortfalls, not a crisis probability.');
+}
+function init(){
+  for(const id of ['cash','bill','sale','cap']) $(id).addEventListener('input',renderMain);
+  document.querySelectorAll('input[name=access]').forEach(e=>e.addEventListener('change',renderMain));
+  $('try-unlimited').addEventListener('click',()=>{document.querySelector('input[value=unlimited]').checked=true;renderMain()});
+  $('try-limited').addEventListener('click',()=>{document.querySelector('input[value=limited]').checked=true;$('cap').value=0;renderMain()});
+  $('reset-main').addEventListener('click',()=>{for(const [id,v] of Object.entries({cash:20,bill:100,sale:80,cap:0}))$(id).value=v;document.querySelector('input[value=limited]').checked=true;renderMain()});
+  for(const id of ['tax','timing-cap']) $(id).addEventListener('input',renderTiming);
+  $('remove-tax').addEventListener('click',()=>{$('tax').value=0;renderTiming()});
+  $('reset-timing').addEventListener('click',()=>{$('tax').value=80;$('timing-cap').value=40;renderTiming()});
+  stressData.forEach((d,i)=>{
+    const row=document.createElement('div');row.className='hist-row';
+    const label=document.createElement('span');label.textContent=d.share+'%';
+    const track=document.createElement('div');track.className='hist-track';track.setAttribute('aria-hidden','true');
+    const fill=document.createElement('div');fill.className='hist-fill';fill.style.width=(d.count/Math.max(...stressData.map(x=>x.count))*100)+'%';track.append(fill);
+    const count=document.createElement('b');count.textContent=d.count+' dates';row.append(label,track,count);$('hist-bars').append(row);
+    const button=document.createElement('button');button.className='btn secondary';button.textContent=d.share+'%';button.addEventListener('click',()=>selectStress(i));$('stress-buttons').append(button);
+  });
+  renderMain();renderTiming();selectStress(4);
+}
+init();
+</script>
+</body>
+</html>
