@@ -18,7 +18,7 @@ I separate five kinds of constraints.
 
 Then comes the empirical question. How would banks, firms, legislators and households actually respond? I can describe a power without predicting anyone will use it or recommending that they should.
 
-## Post 3 — What I would qualify about Romney
+## Post 3
 
 I linked the [Romney investigation](../../../docs/questions/sovereign-payment-capacity/index.html#prediction) because a government can face two different problems. It might struggle to pay a bill in dollars, or the dollars it pays might buy less. The concern about prices in post 2 deserves its own answer. The investigation asks what happens to payments if private buyers stop buying government debt.
 

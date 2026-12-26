@@ -24,7 +24,10 @@ def render():
     sections = [s.strip().split("\n", 1) for s in sections]
     keys = ["framework"]
     for title, _ in sections[1:-1]:
-        n = int(re.fullmatch(r"Post (\d+) — .+", title)[1])
+        match = re.fullmatch(r"Post (\d+)(?: — .+)?", title)
+        if not match or not 1 <= int(match[1]) <= len(posts):
+            raise ValueError(f"Invalid post heading: {title}")
+        n = int(match[1])
         keys.append(posts[n - 1]["id"])
     keys.append("questions")
     expected = [p["id"] for p in posts if p["handle"] == "chrisp_intheory"]
@@ -33,7 +36,7 @@ def render():
 
     page = PAGE.read_text()
     for key, (title, body) in zip(keys, sections):
-        title = html.escape(title.split(" — ", 1)[-1])
+        title = html.escape(title.partition(" — ")[2] if key.isdigit() else title)
         content = markdown.markdown(body, extensions=["tables"])
         content = content.replace('href="../../../docs/', 'href="../../')
         if "<table>" in content:
@@ -45,8 +48,9 @@ def render():
             block = f'<section class="open-questions" id="questions">\n  <h2>{title}</h2>\n{content}\n</section>'
         else:
             label = "Chris Paul’s notes" if key == "framework" else "Why I said this"
+            subtitle = f" {title}" if title else ""
             block = f'''<details class="commentary">
-  <summary><span>{label}</span> {title}</summary>
+  <summary><span>{label}</span>{subtitle}</summary>
   <div class="explanation">
 {textwrap.indent(content, '    ')}
   </div>
