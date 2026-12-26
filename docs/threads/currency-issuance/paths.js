@@ -32,3 +32,16 @@ window.addEventListener('hashchange', followPost);
 document.querySelector('#paths').hidden = false;
 showPath();
 followPost();
+
+// Expand the author's notes without losing the current reading path.
+const notes = [...document.querySelectorAll('details.commentary')];
+const toggleNotes = document.querySelector('#toggle-notes');
+function updateNotesButton() {
+  toggleNotes.textContent = notes.every(note => note.open) ? 'Collapse all notes' : 'Expand all notes';
+}
+toggleNotes.addEventListener('click', () => {
+  const expand = notes.some(note => !note.open);
+  for (const note of notes) note.open = expand;
+});
+for (const note of notes) note.addEventListener('toggle', updateNotesButton);
+toggleNotes.hidden = false;
