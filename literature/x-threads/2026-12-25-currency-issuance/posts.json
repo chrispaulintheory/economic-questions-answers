@@ -1,0 +1,392 @@
+{
+  "captured_utc_date": "2026-12-26",
+  "source": "X public permalink views, signed out",
+  "entry_points": [
+    "2136557431455162481",
+    "2136683243483369895",
+    "2136872831031857364"
+  ],
+  "reading_paths": [
+    {
+      "topic": "The original exchange about Romney",
+      "ids": [
+        "2136446442961276990",
+        "2136478620797599870",
+        "2136557431455162481"
+      ]
+    },
+    {
+      "topic": "Currency and the four-part response",
+      "ids": [
+        "2136557431455162481",
+        "2136683243483369895",
+        "2136863264604844347",
+        "2136863479973957959",
+        "2136863725621805402",
+        "2136864643352326555"
+      ]
+    },
+    {
+      "topic": "Coins and the Treasury General Account",
+      "ids": [
+        "2136863264604844347",
+        "2136866603350573207",
+        "2136868730022072415"
+      ]
+    },
+    {
+      "topic": "Federal Reserve notes and §411",
+      "ids": [
+        "2136863479973957959",
+        "2136868132732199329",
+        "2136869910739619958"
+      ]
+    },
+    {
+      "topic": "Bank reserves, settlement and a hypothetical loan",
+      "ids": [
+        "2136863725621805402",
+        "2136871031188910216",
+        "2136873866148646946",
+        "2136874003973509238"
+      ]
+    },
+    {
+      "topic": "Who can change the rules in the US and Greece?",
+      "ids": [
+        "2136864643352326555",
+        "2136872831031857364",
+        "2136875163149103554"
+      ]
+    },
+    {
+      "topic": "Military pay, Article I and the Supreme Court",
+      "ids": [
+        "2136557431455162481",
+        "2136827526903128513",
+        "2136867067899064652",
+        "2136867279279428003",
+        "2136873550204096657",
+        "2136876431871463877"
+      ]
+    },
+    {
+      "topic": "“Read it again” and the cross-references",
+      "ids": [
+        "2136867067899064652",
+        "2136873959719391300",
+        "2136876490612728213"
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "id": "2136446442961276990",
+      "handle": "jmurphy8289",
+      "url": "https://x.com/jmurphy8289/status/2136446442961276990",
+      "utc_from_id": "2026-12-25T12:58:19.914Z",
+      "reply_to": null,
+      "quotes": null,
+      "text": "The MMT mantra of \"it's real resources that are the constraint, not money!\" is a true but trivial point. More importantly, the endless repetition of that mantra betrays a fundamental lack of understanding on the role money plays in economic calculation",
+      "links": [],
+      "images": []
+    },
+    {
+      "id": "2136478620797599870",
+      "handle": "RealMacroEcon",
+      "url": "https://x.com/RealMacroEcon/status/2136478620797599870",
+      "utc_from_id": "2026-12-25T15:06:11.708Z",
+      "reply_to": null,
+      "quotes": "2136446442961276990",
+      "text": "#MMT says real resources, not funding, limit spending.\n\nNice slogan. Inflation forecasts aren't constraints. Appropriations and borrowing costs are.\n\nResources don't send warnings before spending. The first invoice arrives as higher prices.",
+      "links": [],
+      "images": []
+    },
+    {
+      "id": "2136557431455162481",
+      "handle": "chrisp_intheory",
+      "url": "https://x.com/chrisp_intheory/status/2136557431455162481",
+      "utc_from_id": "2026-12-25T20:19:21.633Z",
+      "reply_to": "2136478620797599870",
+      "quotes": null,
+      "text": "If Mitt Romney understood that \"mantra\" then he wouldn't have made his infamous false prediction. chrispaulintheory.github.io/economic-quest…",
+      "links": [
+        {
+          "display": "chrispaulintheory.github.io/economic-quest…",
+          "short_url": "https://t.co/V16lx07JxE",
+          "destination": "https://chrispaulintheory.github.io/economic-questions-answers/questions/sovereign-payment-capacity/"
+        }
+      ],
+      "images": []
+    },
+    {
+      "id": "2136683243483369895",
+      "handle": "RealMacroEcon",
+      "url": "https://x.com/RealMacroEcon/status/2136683243483369895",
+      "utc_from_id": "2026-12-26T04:39:17.558Z",
+      "reply_to": null,
+      "quotes": "2136557431455162481",
+      "text": "#MMT strupidity!\n\nGov doesn't \"issue\" Currency. illegal.\nGov taxes and borrows currency.\n\nGov only designates the unit of account for its currency payment system. No different than designating inches or Cm. F/C\n\nThe gov doesn't issue inches for you to measure with. 🤡",
+      "links": [],
+      "images": [
+        {
+          "path": "media/2136683243483369895.jpg",
+          "source": "https://x.com/RealMacroEcon/status/2136683243483369895/photo/1",
+          "description": "Meme showing a man with a measuring tape and a caption about government funding inches and centimetres.",
+          "sha256": "f64fd16482343b281bc53ea6bf1311ef62f78533c43e6f8641903c73f3cfc96c"
+        }
+      ]
+    },
+    {
+      "id": "2136827526903128513",
+      "handle": "RealMacroEcon",
+      "url": "https://x.com/RealMacroEcon/status/2136827526903128513",
+      "utc_from_id": "2026-12-26T14:12:37.406Z",
+      "reply_to": "2136557431455162481",
+      "quotes": null,
+      "text": "How many truck loads of currency coins does Gov require to pay the military alone?\n\nRead the US constitution article 1 section 8  \"tax/borrow\"\n\nHave a nice day.",
+      "links": [],
+      "images": [
+        {
+          "path": "media/2136827526903128513.jpg",
+          "source": "https://x.com/RealMacroEcon/status/2136827526903128513/photo/1",
+          "description": "Screenshot headed “What Is Currency?” with marks under “paper” and “coins”. The excerpt gives no author or source.",
+          "sha256": "9588a57ae81f837e904d2b777beb379e664d0c4052bde2e45fab51f61ed71840"
+        }
+      ]
+    },
+    {
+      "id": "2136863264604844347",
+      "handle": "chrisp_intheory",
+      "url": "https://x.com/chrisp_intheory/status/2136863264604844347",
+      "utc_from_id": "2026-12-26T16:34:37.938Z",
+      "reply_to": "2136683243483369895",
+      "quotes": null,
+      "text": "31 USC §5111 requires Treasury to mint and issue coins.\n\n31 USC §5112 specifies a dollar coin measuring 1.043 inches in diameter.\n\nThe government issues the dollar coin. It measures its diameter in inches.\n\nThanks for the analogy.",
+      "links": [],
+      "images": []
+    },
+    {
+      "id": "2136863479973957959",
+      "handle": "chrisp_intheory",
+      "url": "https://x.com/chrisp_intheory/status/2136863479973957959",
+      "utc_from_id": "2026-12-26T16:35:29.286Z",
+      "reply_to": "2136863264604844347",
+      "quotes": null,
+      "text": "Federal Reserve notes are issued at the discretion of the Federal Reserve Board, a federal government agency, and are legally \"obligations of the United States\" (12 USC §411).\n\nWhich law makes government currency issuance illegal?",
+      "links": [],
+      "images": []
+    },
+    {
+      "id": "2136863725621805402",
+      "handle": "chrisp_intheory",
+      "url": "https://x.com/chrisp_intheory/status/2136863725621805402",
+      "utc_from_id": "2026-12-26T16:36:27.853Z",
+      "reply_to": "2136863479973957959",
+      "quotes": null,
+      "text": "Commercial banks can create deposits. They can't independently create Federal Reserve balances.\n\nFederal tax payments through banks settle on the Fed's books.\n\nSo where does the banking system obtain those settlement balances in the first place?",
+      "links": [],
+      "images": []
+    },
+    {
+      "id": "2136864643352326555",
+      "handle": "chrisp_intheory",
+      "url": "https://x.com/chrisp_intheory/status/2136864643352326555",
+      "utc_from_id": "2026-12-26T16:40:06.657Z",
+      "reply_to": "2136863725621805402",
+      "quotes": null,
+      "text": "My article distinguishes currency issuance from Treasury financing.\n\nCongress can amend its 1935 ban on direct Fed purchases from Treasury. The limited exception it enacted in 1942 expired in 1981.\n\nGreece can't amend Article 123 TFEU on its own.\n\nchrispaulintheory.github.io/economic-quest…",
+      "links": [
+        {
+          "display": "chrispaulintheory.github.io/economic-quest…",
+          "short_url": "https://t.co/V16lx07JxE",
+          "destination": "https://chrispaulintheory.github.io/economic-questions-answers/questions/sovereign-payment-capacity/"
+        }
+      ],
+      "images": []
+    },
+    {
+      "id": "2136866603350573207",
+      "handle": "RealMacroEcon",
+      "url": "https://x.com/RealMacroEcon/status/2136866603350573207",
+      "utc_from_id": "2026-12-26T16:47:53.957Z",
+      "reply_to": "2136863264604844347",
+      "quotes": null,
+      "text": "Congratulations! You've established that Treasury mints coins. 😂\n\nThe Fed purchases circulating coins from the Mint at face value.\n\nNow explain how minting quarters establishes that Treasury can overdraw its TGA.\n\nStop watching silly MMT YouTube videos thinking you are an expert",
+      "links": [],
+      "images": []
+    },
+    {
+      "id": "2136867067899064652",
+      "handle": "chrisp_intheory",
+      "url": "https://x.com/chrisp_intheory/status/2136867067899064652",
+      "utc_from_id": "2026-12-26T16:49:44.714Z",
+      "reply_to": "2136827526903128513",
+      "quotes": null,
+      "text": "Article I, Section 8, Clause 5 literally reads:\n\n\"To coin Money, regulate the Value thereof, and of foreign Coin, and fix the Standard of Weights and Measures;\"",
+      "links": [],
+      "images": []
+    },
+    {
+      "id": "2136867279279428003",
+      "handle": "chrisp_intheory",
+      "url": "https://x.com/chrisp_intheory/status/2136867279279428003",
+      "utc_from_id": "2026-12-26T16:50:35.111Z",
+      "reply_to": "2136867067899064652",
+      "quotes": null,
+      "text": "Article I, Section 8, Clause 5 gives Congress the power to \"coin Money\" AND \"fix the Standard of Weights and Measures.\" The Constitution separates issuing money from defining inches.\n\nNobody proposed paying the military in quarters...",
+      "links": [],
+      "images": []
+    },
+    {
+      "id": "2136868132732199329",
+      "handle": "RealMacroEcon",
+      "url": "https://x.com/RealMacroEcon/status/2136868132732199329",
+      "utc_from_id": "2026-12-26T16:53:58.590Z",
+      "reply_to": "2136863479973957959",
+      "quotes": null,
+      "text": "The private sector obtains cash by withdrawing deposits or exchanging cash. That's not government financing.\n\nRead the rest of 12 USC §411: it authorizes notes for advances to Federal Reserve Banks “and for no other purpose.”\n\nWhere does it authorize funding Treasury spending?",
+      "links": [],
+      "images": []
+    },
+    {
+      "id": "2136868730022072415",
+      "handle": "chrisp_intheory",
+      "url": "https://x.com/chrisp_intheory/status/2136868730022072415",
+      "utc_from_id": "2026-12-26T16:56:20.995Z",
+      "reply_to": "2136866603350573207",
+      "quotes": null,
+      "text": "It doesn't and I never claimed Treasury can overdraw its TGA.\n\nYou said government doesn't issue currency. The Fed says:\n\n\"The Treasury's United States Mint is the issuing authority for coin.\"\n\nThe very next sentence describes the purchase you mentioned.\n\nfederalreserve.gov/monetarypolicy…",
+      "links": [
+        {
+          "display": "federalreserve.gov/monetarypolicy…",
+          "short_url": "https://t.co/z1s21pBfZu",
+          "destination": "https://www.federalreserve.gov/monetarypolicy/files/pf_6.pdf#page=18"
+        }
+      ],
+      "images": []
+    },
+    {
+      "id": "2136869910739619958",
+      "handle": "chrisp_intheory",
+      "url": "https://x.com/chrisp_intheory/status/2136869910739619958",
+      "utc_from_id": "2026-12-26T17:01:02.500Z",
+      "reply_to": "2136868132732199329",
+      "quotes": null,
+      "text": "It doesn't & I never said it did. Finish the sentence. After \"and for no other purpose\" come the words “ARE AUTHORIZED.”\n\nA limit on why notes are issued isn't a ban on issuing them.\n\nWhen banks order cash from the Fed, it debits their reserves. Who creates those reserves?",
+      "links": [],
+      "images": []
+    },
+    {
+      "id": "2136871031188910216",
+      "handle": "RealMacroEcon",
+      "url": "https://x.com/RealMacroEcon/status/2136871031188910216",
+      "utc_from_id": "2026-12-26T17:05:29.636Z",
+      "reply_to": "2136863725621805402",
+      "quotes": null,
+      "text": "No! Creditworthy borrowers initiate borrowing; banks facilitate loan and deposit creation.\n\nEligible banks can obtain additional reserves from the Fed on demand against eligible collateral.\n\nDeposits fund payments. Reserves facilitate settlement.\n\nSettlement is not funding!",
+      "links": [],
+      "images": []
+    },
+    {
+      "id": "2136872831031857364",
+      "handle": "RealMacroEcon",
+      "url": "https://x.com/RealMacroEcon/status/2136872831031857364",
+      "utc_from_id": "2026-12-26T17:12:38.752Z",
+      "reply_to": null,
+      "quotes": "2136864643352326555",
+      "text": "Greece can issue euro coins but cannot independently create euros to finance its spending. In that respect, it is no different from the US Treasury today.\n\nChanging a law is not the same as describing how the existing monetary system works.\n\nAgain, from MMT description to WISHES!",
+      "links": [],
+      "images": []
+    },
+    {
+      "id": "2136873550204096657",
+      "handle": "RealMacroEcon",
+      "url": "https://x.com/RealMacroEcon/status/2136873550204096657",
+      "utc_from_id": "2026-12-26T17:15:30.216Z",
+      "reply_to": "2136867279279428003",
+      "quotes": null,
+      "text": "Exactly! Congress has the power to coin money (metal objects) and establish standards of measurement (designating a unit of account payment System).\n\nNow read Article I, §8, Clauses 1 and 2: taxation and borrowing.\n\nWhere does Clause 5 authorize unrestricted government spending?",
+      "links": [],
+      "images": []
+    },
+    {
+      "id": "2136873866148646946",
+      "handle": "chrisp_intheory",
+      "url": "https://x.com/chrisp_intheory/status/2136873866148646946",
+      "utc_from_id": "2026-12-26T17:16:45.543Z",
+      "reply_to": "2136871031188910216",
+      "quotes": null,
+      "text": "\"From the Fed.\" Exactly. I asked about settlement balances. Yes, funding and settlement are different.\n\nWhen one bank lends reserves to another, existing balances move. When the Fed lends to a bank, it creates new balances.\n\nWhich part do you dispute?",
+      "links": [],
+      "images": []
+    },
+    {
+      "id": "2136873959719391300",
+      "handle": "RealMacroEcon",
+      "url": "https://x.com/RealMacroEcon/status/2136873959719391300",
+      "utc_from_id": "2026-12-26T17:17:07.852Z",
+      "reply_to": "2136867067899064652",
+      "quotes": "2136873550204096657",
+      "text": "Read it again.",
+      "links": [],
+      "images": []
+    },
+    {
+      "id": "2136874003973509238",
+      "handle": "chrisp_intheory",
+      "url": "https://x.com/chrisp_intheory/status/2136874003973509238",
+      "utc_from_id": "2026-12-26T17:17:18.403Z",
+      "reply_to": "2136873866148646946",
+      "quotes": null,
+      "text": "Suppose Congress authorized the Fed to lend directly to Treasury. The Fed would record the loan as an asset and credit Treasury’s account, increasing its liabilities by the same amount.\n\nIf the law changed, what economic constraint would prevent that transaction?",
+      "links": [],
+      "images": []
+    },
+    {
+      "id": "2136875163149103554",
+      "handle": "chrisp_intheory",
+      "url": "https://x.com/chrisp_intheory/status/2136875163149103554",
+      "utc_from_id": "2026-12-26T17:21:54.772Z",
+      "reply_to": "2136872831031857364",
+      "quotes": null,
+      "text": "Sure, neither treasury can order its central bank to cover a shortfall.\n\nBut who can change the rules is part of today's system too. Congress authorized limited direct Fed purchases in 1942 and can do so again. Greece can't amend Article 123 on its own.\n\nnewyorkfed.org/research/staff…",
+      "links": [
+        {
+          "display": "newyorkfed.org/research/staff…",
+          "short_url": "https://t.co/yPbfF2UWFY",
+          "destination": "https://www.newyorkfed.org/research/staff_reports/sr684.html"
+        }
+      ],
+      "images": []
+    },
+    {
+      "id": "2136876431871463877",
+      "handle": "chrisp_intheory",
+      "url": "https://x.com/chrisp_intheory/status/2136876431871463877",
+      "utc_from_id": "2026-12-26T17:26:57.259Z",
+      "reply_to": "2136873550204096657",
+      "quotes": null,
+      "text": "I never claimed unrestricted spending. You said government currency issuance was illegal.\n\nReading the borrowing and coinage powers together, the Supreme Court said Congress may \"establish a national currency, either in coin or in paper.\"\n\nSource: tile.loc.gov/storage-servic…",
+      "links": [
+        {
+          "display": "tile.loc.gov/storage-servic…",
+          "short_url": "https://t.co/Cu7c2eqPfl",
+          "destination": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep110/usrep110421/usrep110421.pdf#page=28"
+        }
+      ],
+      "images": []
+    },
+    {
+      "id": "2136876490612728213",
+      "handle": "chrisp_intheory",
+      "url": "https://x.com/chrisp_intheory/status/2136876490612728213",
+      "utc_from_id": "2026-12-26T17:27:11.264Z",
+      "reply_to": "2136873959719391300",
+      "quotes": "2136876431871463877",
+      "text": "",
+      "links": [],
+      "images": []
+    }
+  ]
+}

@@ -163,3 +163,29 @@ footer a { color: #d9efea; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
+
+.entry + .entry { margin-top: 15px; }
+.path-picker { margin-top: 20px; }
+.path-picker label { display: block; font-weight: 650; font-size: .9rem; margin-bottom: 5px; }
+.path-picker select {
+  width: 100%;
+  min-height: 44px;
+  padding: 9px 12px;
+  font: inherit;
+  font-size: .95rem;
+  color: var(--ink);
+  background: white;
+  border: 1px solid #9eafaf;
+  border-radius: 6px;
+}
+.post-body img { display: block; width: min(100%, 350px); height: auto; margin-top: 16px; }
+#conversation .post-footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 6px 18px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+  font-size: .88rem;
+  color: var(--muted);
+}
