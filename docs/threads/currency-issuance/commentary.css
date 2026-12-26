@@ -51,10 +51,10 @@
 .explanation { padding: 0 18px 17px; }
 .explanation > :last-child { margin-bottom: 0; }
 .explanation p, .explanation ul { margin: 0 0 .75em; }
-.explanation ul, .open-questions ol { padding-left: 1.35em; }
-.explanation li + li, .open-questions li + li { margin-top: .55em; }
-.explanation a, .open-questions a { color: #00695e; }
-.explanation table {
+.explanation ul, .open-questions ol, .reasoning-analysis ol, .reasoning-analysis ul { padding-left: 1.35em; }
+.explanation li + li, .open-questions li + li, .reasoning-analysis li + li { margin-top: .55em; }
+.explanation a, .open-questions a, .reasoning-analysis a { color: #00695e; }
+.explanation table, .reasoning-analysis table {
   font-size: .9rem;
   width: 100%;
   margin: 1em 0;
@@ -62,40 +62,43 @@
   background: white;
   line-height: 1.45;
 }
-.explanation th, .explanation td {
+.explanation th, .explanation td, .reasoning-analysis th, .reasoning-analysis td {
   text-align: left;
   vertical-align: top;
   border: 1px solid var(--line);
   padding: 10px;
 }
-.explanation th { background: #f0ede3; }
-.open-questions { border-top: 2px solid var(--gold); padding-top: 24px; }
-.open-questions h2 { font-size: 2rem; }
+.explanation th, .reasoning-analysis th { background: #f0ede3; }
+.reasoning-analysis, .open-questions { border-top: 2px solid var(--gold); padding-top: 24px; }
+.reasoning-analysis { margin-bottom: 36px; }
+.reasoning-analysis h2, .open-questions h2 { font-size: 2rem; }
+.reasoning-analysis h3 { font-size: 1.25rem; margin: 1.4em 0 .6em; color: var(--navy); }
 @media (max-width: 550px) {
   .commentary summary { padding: 10px 12px; }
   .commentary summary span { display: inline-block; width: 84%; }
   .explanation { padding: 0 12px 12px; }
-  .explanation table { font-size: .82rem; }
-  .explanation th, .explanation td { padding: 6px; }
+  .explanation table, .reasoning-analysis table { font-size: .82rem; }
+  .explanation th, .explanation td, .reasoning-analysis th, .reasoning-analysis td { padding: 6px; }
 }
 
 /* Preserve the column headings for screen readers when the rows stack. */
 @media (max-width: 530px) {
-  .explanation thead {
+  .explanation thead, .reasoning-analysis thead {
     position: absolute;
     width: 1px;
     height: 1px;
     overflow: hidden;
     clip-path: inset(50%);
   }
-  .explanation table, .explanation tbody, .explanation tr, .explanation td {
+  .explanation table, .explanation tbody, .explanation tr, .explanation td,
+  .reasoning-analysis table, .reasoning-analysis tbody, .reasoning-analysis tr, .reasoning-analysis td {
     display: block;
     font-size: .92rem;
   }
-  .explanation tr + tr { margin-top: 10px; }
-  .explanation td { padding: 9px; border-top: none; }
-  .explanation td:first-child { background: #f0ede3; font-weight: 700; }
-  .explanation td + td::before {
+  .explanation tr + tr, .reasoning-analysis tr + tr { margin-top: 10px; }
+  .explanation td, .reasoning-analysis td { padding: 9px; border-top: none; }
+  .explanation td:first-child, .reasoning-analysis td:first-child { background: #f0ede3; font-weight: 700; }
+  .explanation td + td::before, .reasoning-analysis td + td::before {
     content: attr(data-label);
     display: block;
     font-weight: 650;

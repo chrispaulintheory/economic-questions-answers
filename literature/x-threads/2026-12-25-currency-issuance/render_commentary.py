@@ -23,15 +23,15 @@ def render():
     sections = (SOURCE / "commentary.md").read_text().split("\n## ")[1:]
     sections = [s.strip().split("\n", 1) for s in sections]
     keys = ["framework"]
-    for title, _ in sections[1:-1]:
+    for title, _ in sections[1:-2]:
         match = re.fullmatch(r"Post (\d+)(?: — .+)?", title)
         if not match or not 1 <= int(match[1]) <= len(posts):
             raise ValueError(f"Invalid post heading: {title}")
         n = int(match[1])
         keys.append(posts[n - 1]["id"])
-    keys.append("questions")
+    keys.extend(["reasoning", "questions"])
     expected = [p["id"] for p in posts if p["handle"] == "chrisp_intheory"]
-    if keys[1:-1] != expected:
+    if keys[1:-2] != expected:
         raise ValueError("Expected exactly one note per Chris Paul post, in transcript order")
 
     page = PAGE.read_text()
@@ -44,7 +44,9 @@ def render():
             labels = re.findall(r"<th>(.*?)</th>", content)
             cells = cycle(labels)
             content = re.sub(r"<td>", lambda _: f'<td data-label="{next(cells)}">', content)
-        if key == "questions":
+        if key == "reasoning":
+            block = f'<section class="reasoning-analysis" id="reasoning">\n  <h2>{title}</h2>\n{content}\n</section>'
+        elif key == "questions":
             block = f'<section class="open-questions" id="questions">\n  <h2>{title}</h2>\n{content}\n</section>'
         else:
             label = "Chris Paul’s notes" if key == "framework" else "Why I said this"
