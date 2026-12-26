@@ -44,4 +44,5 @@ toggleNotes.addEventListener('click', () => {
   for (const note of notes) note.open = expand;
 });
 for (const note of notes) note.addEventListener('toggle', updateNotesButton);
+updateNotesButton();
 toggleNotes.hidden = false;
