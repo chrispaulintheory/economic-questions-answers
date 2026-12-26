@@ -49,7 +49,7 @@ def render():
         else:
             label = "Chris Paul’s notes" if key == "framework" else "Why I said this"
             subtitle = f" {title}" if title else ""
-            block = f'''<details class="commentary">
+            block = f'''<details class="commentary" open>
   <summary><span>{label}</span>{subtitle}</summary>
   <div class="explanation">
 {textwrap.indent(content, '    ')}
