@@ -16,6 +16,8 @@ import markdown
 
 SOURCE = Path(__file__).resolve().parent
 PAGE = SOURCE.parents[2] / "docs/threads/currency-issuance/index.html"
+# The retrospective was written before the follow-up exchange.
+COMMENTARY_THROUGH = 24
 
 
 def render():
@@ -30,9 +32,9 @@ def render():
         n = int(match[1])
         keys.append(posts[n - 1]["id"])
     keys.extend(["reasoning", "questions"])
-    expected = [p["id"] for p in posts if p["handle"] == "chrisp_intheory"]
+    expected = [p["id"] for p in posts[:COMMENTARY_THROUGH] if p["handle"] == "chrisp_intheory"]
     if keys[1:-2] != expected:
-        raise ValueError("Expected exactly one note per Chris Paul post, in transcript order")
+        raise ValueError(f"Expected one note per Chris Paul post through #{COMMENTARY_THROUGH}, in order")
 
     page = PAGE.read_text()
     for key, (title, body) in zip(keys, sections):

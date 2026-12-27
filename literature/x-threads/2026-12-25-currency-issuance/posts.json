@@ -1,5 +1,9 @@
 {
-  "captured_utc_date": "2026-12-26",
+  "capture_dates_utc": {
+    "1-24": "2026-12-26",
+    "25-51": "2026-12-27"
+  },
+  "captured_utc_date": "2026-12-27",
   "source": "X public permalink views, signed out",
   "entry_points": [
     "2136557431455162481",
@@ -76,6 +80,79 @@
         "2136867067899064652",
         "2136873959719391300",
         "2136876490612728213"
+      ]
+    },
+    {
+      "topic": "Fed independence, banknotes and Treasury’s balance",
+      "ids": [
+        "2136868730022072415",
+        "2137040650524643565",
+        "2137042788873347526",
+        "2137074255984722264",
+        "2137074984099213594"
+      ]
+    },
+    {
+      "topic": "What does §411 authorize?",
+      "ids": [
+        "2136868730022072415",
+        "2137040650524643565",
+        "2137042788873347526",
+        "2137042874361586029",
+        "2137074617802186783",
+        "2137075352589705537"
+      ]
+    },
+    {
+      "topic": "Reserve creation and Romney’s prediction",
+      "ids": [
+        "2136869910739619958",
+        "2137041266340737503",
+        "2137044077866799215",
+        "2137075211979890787",
+        "2137079435535036500"
+      ]
+    },
+    {
+      "topic": "Direct purchases and changes to the law",
+      "ids": [
+        "2136869910739619958",
+        "2137041266340737503",
+        "2137044077866799215",
+        "2137044151527186703",
+        "2137076264053740020",
+        "2137077692663259218"
+      ]
+    },
+    {
+      "topic": "Discount window loans and Mint receipts",
+      "ids": [
+        "2136873866148646946",
+        "2137047050906689734",
+        "2137048185411633468",
+        "2137077041543451029",
+        "2137078395658027035"
+      ]
+    },
+    {
+      "topic": "Euro coins and Treasury funding",
+      "ids": [
+        "2136875163149103554",
+        "2137050240234455386",
+        "2137051318779064362",
+        "2137077911593320466",
+        "2137078727272280160"
+      ]
+    },
+    {
+      "topic": "Double-entry accounting and a $100 loan",
+      "ids": [
+        "2136875163149103554",
+        "2136902134822302167",
+        "2137051301682811184",
+        "2137052165294497808",
+        "2137078485889986710",
+        "2137079084891197763"
       ]
     }
   ],
@@ -385,6 +462,344 @@
       "reply_to": "2136873959719391300",
       "quotes": "2136876431871463877",
       "text": "",
+      "links": [],
+      "images": []
+    },
+    {
+      "id": "2136902134822302167",
+      "handle": "chrisp_intheory",
+      "url": "https://x.com/chrisp_intheory/status/2136902134822302167",
+      "utc_from_id": "2026-12-26T19:09:05.320Z",
+      "reply_to": "2136875163149103554",
+      "quotes": null,
+      "text": "Here are your logical fallacies btw: chrispaulintheory.github.io/economic-quest…",
+      "links": [
+        {
+          "display": "chrispaulintheory.github.io/economic-quest…",
+          "short_url": "https://t.co/53Rup1SxF8",
+          "destination": "https://chrispaulintheory.github.io/economic-questions-answers/threads/currency-issuance/#reasoning"
+        }
+      ],
+      "images": []
+    },
+    {
+      "id": "2137040650524643565",
+      "handle": "RealMacroEcon",
+      "url": "https://x.com/RealMacroEcon/status/2137040650524643565",
+      "utc_from_id": "2026-12-27T04:19:30.037Z",
+      "reply_to": "2136868730022072415",
+      "quotes": null,
+      "text": "* The Fed is independent within government.\n\n* The Fed cannot provide unsecured loans to commercial banks through its discount window.\n\n* The Fed cannot directly finance government spending by purchasing newly issued Treasury debt.",
+      "links": [],
+      "images": [
+        {
+          "path": "media/2137040650524643565.jpg",
+          "source": "https://x.com/RealMacroEcon/status/2137040650524643565/photo/1",
+          "description": "Diagram marking unsecured Fed loans, Fed bond purchases at issuance, spending by decree and Treasury spending without a TGA balance as prohibited.",
+          "sha256": "b7bfaee94d7d0fd60ca95cd934617b8019976bf49e3e439522d81b14acf2f674"
+        }
+      ]
+    },
+    {
+      "id": "2137041266340737503",
+      "handle": "RealMacroEcon",
+      "url": "https://x.com/RealMacroEcon/status/2137041266340737503",
+      "utc_from_id": "2026-12-27T04:21:56.859Z",
+      "reply_to": "2136869910739619958",
+      "quotes": null,
+      "text": "You're confusing reserve creation with government financing.\n\n* The Fed is independent within government.\n\n* Fed discount window loans require collateral.\n\n* The Fed cannot directly finance Treasury spending.\n\nWhich fact are you disputing?",
+      "links": [],
+      "images": []
+    },
+    {
+      "id": "2137042788873347526",
+      "handle": "chrisp_intheory",
+      "url": "https://x.com/chrisp_intheory/status/2137042788873347526",
+      "utc_from_id": "2026-12-27T04:27:59.859Z",
+      "reply_to": "2137040650524643565",
+      "quotes": null,
+      "text": "Yes, the Fed is independent within government. The Fed says its Board of Governors, a federal agency, is \"the issuing authority for all Federal Reserve notes.\" How does that square with YOUR claim that government doesn't issue currency?",
+      "links": [
+        {
+          "display": "Federal Reserve Board · Currency",
+          "short_url": "https://t.co/kE1lgv0jvT",
+          "destination": "https://www.federalreserve.gov/aboutthefed/currency.htm",
+          "card": true
+        }
+      ],
+      "images": []
+    },
+    {
+      "id": "2137042874361586029",
+      "handle": "chrisp_intheory",
+      "url": "https://x.com/chrisp_intheory/status/2137042874361586029",
+      "utc_from_id": "2026-12-27T04:28:20.241Z",
+      "reply_to": "2137042788873347526",
+      "quotes": null,
+      "text": "Furthermore, 12 U.S.C. § 411 explicitly states that Federal Reserve notes \"shall be obligations of the United States.\"\n\nWhich of your three points contradicts the fact that the federal government issues currency?\n\nuscode.house.gov/us/usc/t12/s41…",
+      "links": [
+        {
+          "display": "uscode.house.gov/us/usc/t12/s41…",
+          "short_url": "https://t.co/hnnyGhlleH",
+          "destination": "https://uscode.house.gov/us/usc/t12/s411/"
+        }
+      ],
+      "images": []
+    },
+    {
+      "id": "2137044077866799215",
+      "handle": "chrisp_intheory",
+      "url": "https://x.com/chrisp_intheory/status/2137044077866799215",
+      "utc_from_id": "2026-12-27T04:33:07.179Z",
+      "reply_to": "2137041266340737503",
+      "quotes": null,
+      "text": "None. Yes, creating reserves doesn't authorize Treasury spending. But back to Romney's Greece comparison... Congress has changed the rules on direct Fed financing before. Can Greece lift the EU treaty ban on direct central bank financing on its own?",
+      "links": [],
+      "images": []
+    },
+    {
+      "id": "2137044151527186703",
+      "handle": "chrisp_intheory",
+      "url": "https://x.com/chrisp_intheory/status/2137044151527186703",
+      "utc_from_id": "2026-12-27T04:33:24.741Z",
+      "reply_to": "2137044077866799215",
+      "quotes": null,
+      "text": "Congress prohibited direct Fed purchases of Treasury debt in 1935, authorized a limited exception in 1942, and allowed it to expire in 1981.\n\nThese are legislative choices. Does Greece possess equivalent unilateral authority within the eurozone?",
+      "links": [],
+      "images": []
+    },
+    {
+      "id": "2137047050906689734",
+      "handle": "RealMacroEcon",
+      "url": "https://x.com/RealMacroEcon/status/2137047050906689734",
+      "utc_from_id": "2026-12-27T04:44:56.007Z",
+      "reply_to": "2136873866148646946",
+      "quotes": null,
+      "text": "Creditworthy businesses and citizens cannot borrow from the Fed’s discount window.\n\nThe Fed cannot provide unsecured discount window loans to banks. It provides liquidity against collateral.\n\nLiquidity is not government funding.",
+      "links": [],
+      "images": []
+    },
+    {
+      "id": "2137048185411633468",
+      "handle": "chrisp_intheory",
+      "url": "https://x.com/chrisp_intheory/status/2137048185411633468",
+      "utc_from_id": "2026-12-27T04:49:26.494Z",
+      "reply_to": "2137047050906689734",
+      "quotes": null,
+      "text": "Sure, no households at the discount window... collateral is required....and it isn't Treasury funding.\n\nBack to the accounting question though. When the Fed makes that collateralized loan, does it create new reserve balances?",
+      "links": [],
+      "images": []
+    },
+    {
+      "id": "2137050240234455386",
+      "handle": "RealMacroEcon",
+      "url": "https://x.com/RealMacroEcon/status/2137050240234455386",
+      "utc_from_id": "2026-12-27T04:57:36.402Z",
+      "reply_to": "2136875163149103554",
+      "quotes": null,
+      "text": "Nobody gives a shit about hypotheticals or flying tooth fairies.\n\nBoth the US and Greece have currency issuance mechanisms. Neither Treasury can order its central bank to finance deficits.\n\nCurrency issuance is not fiscal financing. Stop saying \"Currency ISSUER\"",
+      "links": [],
+      "images": []
+    },
+    {
+      "id": "2137051301682811184",
+      "handle": "RealMacroEcon",
+      "url": "https://x.com/RealMacroEcon/status/2137051301682811184",
+      "utc_from_id": "2026-12-27T05:01:49.471Z",
+      "reply_to": "2136902134822302167",
+      "quotes": null,
+      "text": "Fuck your fallacies. Stick to math!\n\nNo gov can spend liability of nothing!\n0-1=0! its pre k math man! Learn it.\n\nThey even wrote a song about it.\n\nNothing from nothing leaves nothing!\n\nStop watching silly MMT YouTube videos thinking you are an economist",
+      "links": [
+        {
+          "display": "Billy Preston - Nothing From Nothing • TopPop",
+          "short_url": "https://t.co/T7ZqCqkBDy",
+          "destination": "https://www.youtube.com/watch?v=IX2bE-OBtwk&list=RDIX2bE-OBtwk&start_radio=1",
+          "card": true
+        }
+      ],
+      "images": []
+    },
+    {
+      "id": "2137051318779064362",
+      "handle": "chrisp_intheory",
+      "url": "https://x.com/chrisp_intheory/status/2137051318779064362",
+      "utc_from_id": "2026-12-27T05:01:53.547Z",
+      "reply_to": "2137050240234455386",
+      "quotes": null,
+      "text": "Even on coins they aren't the same.\n\nGreece needs ECB approval for how many euro coins it mints (Art. 128 TFEU). Treasury doesn't.\n\nAnd Congress controls the Federal Reserve Act. Greece can't amend EU treaties. That's today's law...no hypotheticals.",
+      "links": [],
+      "images": []
+    },
+    {
+      "id": "2137052165294497808",
+      "handle": "chrisp_intheory",
+      "url": "https://x.com/chrisp_intheory/status/2137052165294497808",
+      "utc_from_id": "2026-12-27T05:05:15.372Z",
+      "reply_to": "2137051301682811184",
+      "quotes": null,
+      "text": "Ok. 0 - 1 = -1.\n\nDouble-entry accounting is (+100) + (-100) = 0.\n\nWhen a bank or the Fed makes a $100 loan, its assets and liabilities both rise by $100. Whether Treasury can borrow from the Fed is actually a question of law.",
+      "links": [],
+      "images": []
+    },
+    {
+      "id": "2137074255984722264",
+      "handle": "RealMacroEcon",
+      "url": "https://x.com/RealMacroEcon/status/2137074255984722264",
+      "utc_from_id": "2026-12-27T06:33:02.203Z",
+      "reply_to": "2137042788873347526",
+      "quotes": null,
+      "text": "YAWN! 🥱\n\nThe Fed issues banknotes. Treasury spends from its funded TGA.\n\nYou're confusing the issuance of physical currency with the financing of government expenditure.\n\nShow me how issuing banknotes funds the TGA.\n\nYou really need to stop watching Silly MMT videos on YouTube",
+      "links": [],
+      "images": []
+    },
+    {
+      "id": "2137074617802186783",
+      "handle": "RealMacroEcon",
+      "url": "https://x.com/RealMacroEcon/status/2137074617802186783",
+      "utc_from_id": "2026-12-27T06:34:28.467Z",
+      "reply_to": "2137042874361586029",
+      "quotes": null,
+      "text": "YAWN! 🥱 Read the entire §411, including “and for no other purpose.”\n\nFederal Reserve notes are issued for advances to Federal Reserve Banks.\n\nWhere does that authorize the Fed to finance Treasury spending?\n\nCurrency issuance ≠ government financing.\n\nLay off MMT videos on YT",
+      "links": [],
+      "images": []
+    },
+    {
+      "id": "2137074984099213594",
+      "handle": "chrisp_intheory",
+      "url": "https://x.com/chrisp_intheory/status/2137074984099213594",
+      "utc_from_id": "2026-12-27T06:35:55.799Z",
+      "reply_to": "2137074255984722264",
+      "quotes": null,
+      "text": "You said the Fed is within government. Now you say the Fed issues banknotes. So government issues currency.\n\nRight, banknotes don't fund the TGA. And I never claimed they did.",
+      "links": [],
+      "images": []
+    },
+    {
+      "id": "2137075211979890787",
+      "handle": "RealMacroEcon",
+      "url": "https://x.com/RealMacroEcon/status/2137075211979890787",
+      "utc_from_id": "2026-12-27T06:36:50.130Z",
+      "reply_to": "2137044077866799215",
+      "quotes": null,
+      "text": "Thank you for finally acknowledging all three facts. Neither Treasury can order its central bank to finance its spending under the existing framework.\n\nChanging the rules is useless info no one gives a schitt about.",
+      "links": [],
+      "images": []
+    },
+    {
+      "id": "2137075352589705537",
+      "handle": "chrisp_intheory",
+      "url": "https://x.com/chrisp_intheory/status/2137075352589705537",
+      "utc_from_id": "2026-12-27T06:37:23.654Z",
+      "reply_to": "2137074617802186783",
+      "quotes": null,
+      "text": "I did read it: \"and for no other purpose, are authorized.\" That's authority to issue them.\n\nI never said §411 authorizes Treasury spending. I said the federal government issues currency.",
+      "links": [],
+      "images": []
+    },
+    {
+      "id": "2137076264053740020",
+      "handle": "RealMacroEcon",
+      "url": "https://x.com/RealMacroEcon/status/2137076264053740020",
+      "utc_from_id": "2026-12-27T06:41:00.964Z",
+      "reply_to": "2137044151527186703",
+      "quotes": null,
+      "text": "The ability to change the rules doesn't change the rules. Under today's monetary payment system, both Gov must finance their spending.\n\nNo Such thing as \"Currency ISSUER.\" Both are Currency USERS! MMT is full of schitt\n\nStop watching silly MMT YouTube videos. It corrupts the mind",
+      "links": [],
+      "images": []
+    },
+    {
+      "id": "2137077041543451029",
+      "handle": "RealMacroEcon",
+      "url": "https://x.com/RealMacroEcon/status/2137077041543451029",
+      "utc_from_id": "2026-12-27T06:44:06.332Z",
+      "reply_to": "2137048185411633468",
+      "quotes": null,
+      "text": "You keep talking and talking and talking and talking and talking and talking...... ZZZZZZZZZzzzzzzzzzzZZZZZ And saying nothing.\n\nGov must tax and borrow before spending. PERIOD!\nCoins don't fund Gov. FED can't fund Gov. No such thing as Gov ISSUER of money. Only currency coins.",
+      "links": [],
+      "images": []
+    },
+    {
+      "id": "2137077692663259218",
+      "handle": "chrisp_intheory",
+      "url": "https://x.com/chrisp_intheory/status/2137077692663259218",
+      "utc_from_id": "2026-12-27T06:46:41.571Z",
+      "reply_to": "2137076264053740020",
+      "quotes": null,
+      "text": "Sure, Treasury must fund its account today. But you say the Fed is within government and issues banknotes. So government issues currency.\n\nCongress can change the Fed's rules. Greece can't change the ECB's on its own.",
+      "links": [],
+      "images": []
+    },
+    {
+      "id": "2137077911593320466",
+      "handle": "RealMacroEcon",
+      "url": "https://x.com/RealMacroEcon/status/2137077911593320466",
+      "utc_from_id": "2026-12-27T06:47:33.768Z",
+      "reply_to": "2137051318779064362",
+      "quotes": null,
+      "text": "And how does that distinction allow the US Treasury to spend without funding its TGA?\n\nIt doesn't.\n\nDifferent currency issuance rules do not eliminate Gov financing requirements. Both Gov must fund their expenditures under existing law. PERIOD!",
+      "links": [],
+      "images": [],
+      "videos": [
+        {
+          "path": "media/2137077911593320466.mp4",
+          "source": "https://video.twimg.com/tweet_video/HahtB_5WkAAvbqD.mp4",
+          "description": "Tired Britney Spears GIF",
+          "sha256": "5937a3641bae39b1c3c1dd220e6b7c69128b62bcd4d6f6ba45eb039692ee67fb"
+        }
+      ]
+    },
+    {
+      "id": "2137078395658027035",
+      "handle": "chrisp_intheory",
+      "url": "https://x.com/chrisp_intheory/status/2137078395658027035",
+      "utc_from_id": "2026-12-27T06:49:29.178Z",
+      "reply_to": "2137077041543451029",
+      "quotes": null,
+      "text": "You still haven't said whether that loan creates new reserves.\n\nAnd coins do fund government. By law, the Mint's excess receipts go to the Treasury. That's neither taxing nor borrowing. It's small, yeah. But it's not nothing.",
+      "links": [],
+      "images": []
+    },
+    {
+      "id": "2137078485889986710",
+      "handle": "RealMacroEcon",
+      "url": "https://x.com/RealMacroEcon/status/2137078485889986710",
+      "utc_from_id": "2026-12-27T06:49:50.691Z",
+      "reply_to": "2137052165294497808",
+      "quotes": null,
+      "text": "Give me -1 of nothing.\n\nIf you do, you will win the Nobel Prize and get a $1 million of currency deposit or physical coins if you like.\n\nYou can't even do pre-K math! Jesus Christ!",
+      "links": [],
+      "images": []
+    },
+    {
+      "id": "2137078727272280160",
+      "handle": "chrisp_intheory",
+      "url": "https://x.com/chrisp_intheory/status/2137078727272280160",
+      "utc_from_id": "2026-12-27T06:50:48.241Z",
+      "reply_to": "2137077911593320466",
+      "quotes": null,
+      "text": "Sure, Treasury has to fund its TGA under current law.\n\nBut Congress can change that system. Greece can't change the EU's on its own. Both need funding today, but only one country's legislature controls the rules.",
+      "links": [],
+      "images": []
+    },
+    {
+      "id": "2137079084891197763",
+      "handle": "chrisp_intheory",
+      "url": "https://x.com/chrisp_intheory/status/2137079084891197763",
+      "utc_from_id": "2026-12-27T06:52:13.504Z",
+      "reply_to": "2137078485889986710",
+      "quotes": null,
+      "text": "Start at zero. A bank lends $100. It gains a $100 loan and owes a $100 deposit. (+100) + (-100) = 0.\n\nThe books balance, and there's $100 in deposit money that didn't exist before. You said it yourself... banks facilitate loan and deposit creation.",
+      "links": [],
+      "images": []
+    },
+    {
+      "id": "2137079435535036500",
+      "handle": "chrisp_intheory",
+      "url": "https://x.com/chrisp_intheory/status/2137079435535036500",
+      "utc_from_id": "2026-12-27T06:53:37.104Z",
+      "reply_to": "2137075211979890787",
+      "quotes": null,
+      "text": "It matters because Romney's false prediction was about the future. To judge the risk of a crisis, you need to know who can change the rules before it arrives. Congress can change ours. Greece can't change the EU's on its own.",
       "links": [],
       "images": []
     }

@@ -178,7 +178,7 @@ footer a { color: #d9efea; }
   border: 1px solid #9eafaf;
   border-radius: 6px;
 }
-.post-body img { display: block; width: min(100%, 350px); height: auto; margin-top: 16px; }
+.post-body img, .post-body video { display: block; width: min(100%, 350px); height: auto; margin-top: 16px; }
 #conversation .post-footer {
   display: flex;
   flex-wrap: wrap;
