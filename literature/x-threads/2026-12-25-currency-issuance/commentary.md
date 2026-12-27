@@ -211,9 +211,9 @@ Six months is an illustration. Even with a new law, somebody would have to arran
 
 The [Bank of England’s account of deposit creation](https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-creation-in-the-modern-economy) describes this mechanism. If the borrower pays a supplier at another bank, the two banks then have to settle. The loan has created a deposit. It hasn’t produced the supplier’s goods or given either party $100 of free wealth.
 
-## Post 50 — What I’d change about “false prediction”
+## Post 50
 
-I used “false prediction” in [#3](README.md#post-3) and again here. That phrase needs a qualification. The [contemporary report of Romney’s remarks](https://moslereconomics.com/2011/12/21/romney-us-could-face-financial-crisis-like-greece-italy-if-obama-is-reelected/) describes a **very high risk**. The [crisis he warned about didn’t occur](../../../docs/questions/sovereign-payment-capacity/index.html#outcome). One outcome can count against a forecast without settling what the odds were in 2011.
+The [contemporary report of Romney’s remarks](https://moslereconomics.com/2011/12/21/romney-us-could-face-financial-crisis-like-greece-italy-if-obama-is-reelected/) describes a **very high risk**. The [crisis he warned about didn’t occur](../../../docs/questions/sovereign-payment-capacity/index.html#outcome). One outcome can count against a forecast without settling what the odds were in 2011.
 
 My objection to the analogy is narrower. For a forecast spanning years, I’d want to know which emergency measures each country could take, how long they would take and how likely they were. The exchange gives us some evidence about the first question. It doesn’t give us the probabilities.
 
@@ -254,7 +254,7 @@ If “government” means Treasury and “issue” means crediting its own accou
 
 ### What I’d correct in my own replies
 
-I’d replace “how many euro coins it mints” in [#35](README.md#post-35) with the total face value Greece may issue. For “false prediction” in [#3](README.md#post-3) and [#50](README.md#post-50), the precise claim I can support is that the predicted crisis didn’t materialize. A warning of high risk can be wrong, but a single uneventful outcome can’t establish that on its own.
+I’d replace “how many euro coins it mints” in [#35](README.md#post-35) with the total face value Greece may issue.
 
 **Identifying the issuer of a dollar bill won’t tell me whether Treasury can pay a bill due Friday.** I need to know how much cash Treasury has, which options are lawful and whether anyone will use them in time.
 
