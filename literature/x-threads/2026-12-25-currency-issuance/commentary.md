@@ -1,6 +1,6 @@
 # Why I replied as I did
 
-Chris Paul · Retrospective commentary on the [December 25–26 exchange](README.md)
+Chris Paul · Retrospective commentary on the [December 25–27 exchange](README.md)
 
 ## How I read a claim that something is impossible
 
@@ -8,15 +8,14 @@ When someone says the government *can’t* pay a bill, I want to know what would
 
 **A rule can bind Treasury today even though Congress could change it tomorrow.** The rule matters to anyone trying to pay a bill today. Who can change it, and how quickly, matters to anyone assessing the risk of a future crisis.
 
-I separate five kinds of constraints.
+I separate six kinds of constraints.
 
 - **Logic.** Does the conclusion follow from the premises? If a proof assumes timely access to credit, it leaves open whether Treasury has that access.
 - **Accounting.** Whose asset and whose liability would change? Balanced entries tell me whether a proposed transaction fits the accounts. I still need to establish who can authorize it.
 - **Physical resources.** A payment to a shipyard can clear even when the yard has no spare capacity to build another ship.
 - **Domestic law.** What can US officials do under the law in force? Which changes would require Congress to act?
 - **Treaty obligations.** Which changes would require agreement beyond a country’s own legislature? Greece’s position in the euro area is the example here.
-
-Then comes the empirical question. How would banks, firms, legislators and households actually respond? I can describe a power without predicting anyone will use it or recommending that they should.
+- **Behavioral responses.** How would banks, firms, legislators and households actually respond? I can describe a power without predicting anyone will use it or recommending that they should.
 
 ## Post 3
 
@@ -123,27 +122,141 @@ That is why I cited the paper currency passage. The case gives us no basis for c
 
 “Read it again” in post 20 replies to my quotation of Clause 5 and quotes the question about unrestricted spending. My answer to that question was already in post 23 on the other branch. Quoting it here connects the two exchanges. I added no new claim.
 
-## Reasoning patterns in the exchange
+## Post 27 — How independent is the issuer?
 
-The exchange turns on a recurring structural pattern: @RealMacroEcon opened with a sweeping denial of government currency issuance, then repeatedly argued against narrower or stronger claims I never made. Distinguishing the propositions under debate makes the pattern easier to see.
+The word I’d underline in [#25](README.md#post-25) is “within.” A federal agency can make decisions independently of Treasury. So whose decision is it to issue a Federal Reserve note?
 
-### Proposition map
+The [Fed identifies the Board of Governors as the issuing authority](https://www.federalreserve.gov/aboutthefed/currency.htm). The [Board is a federal agency](https://www.federalreserve.gov/faqs/about_12593.htm). Both statements can be true even if the Treasury Secretary can’t order the Board to finance a payment.
 
-| Proposition | My position | @RealMacroEcon’s reply | Posts |
+## Post 28 — What “obligations of the United States” adds
+
+I quoted the second sentence of [12 U.S.C. §411](https://www.law.cornell.edu/uscode/text/12/411) because it identifies whose obligation a note is. On its own, that sentence wouldn’t tell me who authorizes the issue. For that I need the first sentence and the Board’s account of its role.
+
+Look at the diagram in [#25](README.md#post-25). Even if I accept every red cross, which one rules out issuing a $20 bill to a Reserve Bank? The diagram is about ways of financing and spending. It leaves my example intact.
+
+## Post 29 — What I meant by “None”
+
+I agreed with [#26](README.md#post-26) on the independence of the Fed, collateral for discount window advances and the restriction on buying new debt directly from Treasury to finance spending. I’d already distinguished issuance from financing in [#9](README.md#post-9). In [#14](README.md#post-14) I explicitly said I’d made no claim that Treasury could overdraw its account.
+
+My question about Greece starts from that agreement. Suppose both treasuries face the same shortfall. Which institutions would have to agree to make a new source of credit available?
+
+## Post 30 — Why I gave three dates
+
+If I had simply said that laws can change, I’d have left out the most useful evidence. [Kenneth Garbade’s history for the New York Fed](https://www.newyorkfed.org/research/staff_reports/sr684.html) documents the 1935 restriction, the limited 1942 exception and its eventual expiry in 1981.
+
+The example concerns direct purchases of Treasury securities. It shows that US lawmakers have changed this particular rule in both directions. It gives me no basis for assuming they would revive the exception before a particular bill fell due.
+
+## Post 32 — Follow the credit to the bank’s account
+
+I’m happy to keep the collateral in [#31](README.md#post-31). [Regulation A, §201.3](https://www.law.cornell.edu/cfr/text/12/201.3) requires satisfactory collateral for an advance and gives the bank no automatic right to credit.
+
+Now suppose a Reserve Bank approves a $100 advance and credits the borrowing bank’s account. The Fed gains a $100 loan asset and owes the bank $100 more. The bank gains $100 of reserves and owes the Fed $100. The bank has pledged an asset as security. It hasn’t paid the Fed $100 in reserves.
+
+[Total reserves rise by $100](https://www.federalreserve.gov/monetarypolicy/bst_frliabilities.htm) if nothing else changes. Treasury’s balance stays where it was. Those two answers fit together.
+
+## Post 35 — A correction about euro coins
+
+I wrote “how many euro coins it mints.” [Article 128(2)](https://eur-lex.europa.eu/eli/treaty/tfeu_2016/art_128/oj/eng) concerns the **volume of coins issued**. The [ECB explains the ceiling](https://www.ecb.europa.eu/pub/pdf/other/160531letter_zanni_valli.en.pdf#page=1) in terms of their total face value for the year. A count of pieces coming off a minting press would measure something different.
+
+Greece can issue coins within that limit. In the US, [31 U.S.C. §5111(a)(1)](https://www.law.cornell.edu/uscode/text/31/5111) assigns the decision about quantities to the Treasury Secretary under US law. That comparison answers who approves the issue. It still leaves open how much either treasury could raise.
+
+## Post 36 — What the zero measures
+
+There are two ways to read [#34](README.md#post-34). In ordinary arithmetic, subtracting one from zero gives minus one. If the point is that an account with zero in it and no overdraft can’t pay a dollar, I agree. The bank rejects the instruction and the balance stays at zero. No subtraction took place.
+
+My $100 example changes the transaction. The lender records a claim and credits an account. In my equation I subtracted the increase in liabilities from the increase in assets. **Zero is the change in the lender’s equity** in this simple example. The customer can still see a $100 credit. [#49](README.md#post-49) shows both sides.
+
+## Post 39 — What happens when a bank orders cash?
+
+I agree with [#37](README.md#post-37) that issuing banknotes doesn’t fund the Treasury General Account. Suppose a bank orders $100 in notes. In the [Fed’s description of the exchange](https://www.federalreserve.gov/monetarypolicy/bst_frliabilities.htm), the bank gives up $100 of reserve balances and gets $100 in cash. Treasury receives nothing in that transaction.
+
+That’s also why I welcomed the words “The Fed issues banknotes.” We could now name an issuer, describe the transaction and agree on what happened to Treasury’s balance.
+
+## Post 41 — What the restriction actually limits
+
+I’d keep the restriction quoted in [#38](README.md#post-38). Read the whole [first sentence of §411](https://www.law.cornell.edu/uscode/text/12/411) and ask two questions. Are the notes authorized? Yes. Does the sentence authorize issuing them to cover a Treasury shortfall? No.
+
+I’d have needed a different statute to make the second claim. The first claim was the one I set out to defend.
+
+## Post 44 — Can an issuer also be a user?
+
+In [#42](README.md#post-42), “user” describes Treasury when it pays a supplier out of its account. In [#37](README.md#post-37), “issuer” describes the Fed’s role with banknotes. I can accept both descriptions.
+
+My shorthand “government issues currency” means that a federal institution has that authority for a specified instrument. Anyone trying to collect a check from Treasury would also want to know who controls the account and how much is in it.
+
+## Post 46 — How much did the Mint actually transfer?
+
+I should have given an amount. Under [31 U.S.C. §5136](https://www.law.cornell.edu/uscode/text/31/5136), the Mint’s fund takes in receipts and pays costs. At least annually, the amount the Treasury Secretary determines exceeds the fund’s needs goes to Treasury. The fund covers several operations, so I also wanted evidence specific to circulating coins.
+
+The [US Mint’s 2019 Annual Report, p. 25](https://www.usmint.gov/content/dam/usmint/reports/2019-Annual-Report.pdf#page=27) records a **$540 million transfer of seigniorage** to the Treasury General Fund on September 30. The Mint classifies it as a means of financing. Seigniorage here is what the Mint earns on circulating coins after costs. The transfer drew on accumulated funds and exceeded the seigniorage generated that year.
+
+That’s a counterexample to a literal reading of “Coins don't fund Gov” in [#43](README.md#post-43). I can’t count the transfer again as a second inflow from outside Treasury, or assume the Mint could cover any shortfall on demand.
+
+## Post 48 — Put a date on the bill
+
+Take the question in [#45](README.md#post-45) literally. If Treasury has to pay today and the account is short, a bill still being debated in Congress adds zero to the account.
+
+Now move the due date out six months. The US could change its direct-purchase statute through the [federal legislative process](https://www.archives.gov/founding-docs/constitution-transcript), including presentment to the President. My shorthand about Congress shouldn’t obscure that step. Greece alone can’t revise [Article 123](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A12016E123) under the [EU treaty procedures](https://eur-lex.europa.eu/eli/treaty/teu_2016/art_48/oj/eng).
+
+Six months is an illustration. Even with a new law, somebody would have to arrange the financing and get the funds into the account in time.
+
+## Post 49 — Start the changes at zero
+
+“Start at zero” meant that I was counting the changes caused by one loan. A real bank starts with a balance sheet, capital requirements and a decision about whether to lend. Suppose it grants a customer a $100 loan and credits a new deposit at the same bank. Ignore fees, interest and credit losses at origination.
+
+| Whose books? | Asset gained | Liability incurred | Change in net worth |
 | --- | --- | --- | --- |
-| US government legally issues monetary instruments | Supported with statute and case law | Denied as “illegal” initially; later conceded coins and Fed notes | [#4](#post-2136683243483369895), [#6](#post-2136863264604844347), [#7](#post-2136863479973957959), [#10](#post-2136866603350573207), [#13](#post-2136868132732199329), [#18](#post-2136873550204096657) |
-| Federal Reserve supplies settlement balances banks cannot independently create | Asked where those balances originate | Confirmed banks obtain additional reserves “from the Fed” | [#8](#post-2136863725621805402), [#16](#post-2136871031188910216), [#19](#post-2136873866148646946) |
-| Congress holds unilateral authority to amend domestic financing rules | Supported with 1935/1942 history vs. EU Article 123 | Dismissed as “WISHES!” rather than part of today’s system | [#9](#post-2136864643352326555), [#17](#post-2136872831031857364), [#22](#post-2136875163149103554) |
-| Treasury can overdraw its TGA, §411 funds Treasury, or Clause 5 allows unrestricted spending | Never claimed | Repeatedly demanded proof of these stronger claims | [#5](#post-2136827526903128513), [#10](#post-2136866603350573207), [#13](#post-2136868132732199329), [#18](#post-2136873550204096657) |
+| Bank | $100 loan receivable | $100 deposit owed | $0 |
+| Borrower | $100 deposit | $100 loan payable | $0 |
 
-### Key reasoning errors
+The [Bank of England’s account of deposit creation](https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-creation-in-the-modern-economy) describes this mechanism. If the borrower pays a supplier at another bank, the two banks then have to settle. The loan has created a deposit. It hasn’t produced the supplier’s goods or given either party $100 of free wealth.
 
-1. **Shifting the proposition (equivocation, strawman, and moving the goalposts).** [Post 4](#post-2136683243483369895) opens with a categorical claim: “Gov doesn’t ‘issue’ Currency. illegal.” Once presented with Treasury coins ([31 U.S.C. §5111](https://uscode.house.gov/us/usc/t31/s5111/)), Federal Reserve notes ([12 U.S.C. §411](https://uscode.house.gov/us/usc/t12/s411/)), and Congress’s coinage power ([Article I, Section 8, Clause 5](https://www.archives.gov/founding-docs/constitution-transcript)), he never identifies a law making currency issuance illegal. Instead, he narrows “government” to the Treasury acting independently and asks me to defend claims I never made: paying the military in truckloads of coins ([#5](#post-2136827526903128513)), overdrawing the TGA ([#10](#post-2136866603350573207)), §411 funding Treasury spending ([#13](#post-2136868132732199329)), and Clause 5 authorizing unrestricted spending ([#18](#post-2136873550204096657)). There is also an unresolved tension between denying government currency issuance in [#4](#post-2136683243483369895) and affirming Congress’s power to coin money in [#18](#post-2136873550204096657).
-2. **Category error and overextended analogy (unit of account vs. monetary instruments).** Comparing a dollar to an inch ([#4](#post-2136683243483369895), [#18](#post-2136873550204096657)) works only for the abstract unit of account. It breaks down when extended to monetary instruments denominated in dollars—coins, Federal Reserve notes, and Federal Reserve balances. Defining a measurement standard and issuing monetary instruments denominated in that standard are distinct operations; the government does both.
-3. **Non sequitur and false dichotomy (taxing and borrowing vs. issuing).** Pointing to Congress’s powers to tax and borrow in Clauses 1 and 2 ([#4](#post-2136683243483369895), [#5](#post-2136827526903128513), [#18](#post-2136873550204096657)) does not show that those powers exclude currency issuance. Taxing, borrowing, and issuing monetary instruments are compatible, and in [*Juilliard v. Greenman*, 110 U.S. 421, 448 (1884)](https://tile.loc.gov/storage-services/service/ll/usrep/usrep110/usrep110421/usrep110421.pdf#page=28), the Supreme Court read the coinage and borrowing powers together as authorizing Congress to “establish a national currency, either in coin or in paper.”
-4. **Confusing acquisition with origin.** Noting that the private sector obtains cash by withdrawing deposits or exchanging cash ([#13](#post-2136868132732199329)) describes how existing currency circulates, not who legally authorizes and issues it in the first place.
-5. **Conflating descriptive authority with normative “wishes.”** Dismissing Congress’s power to amend the Federal Reserve Act as “WISHES!” ([#17](#post-2136872831031857364)) conflates three distinct statements: whether Congress *can* change domestic financing rules (it banned direct Fed purchases in 1935, enacted a limited exception in 1942, and let that exception lapse in 1981), whether it *will* do so in a crisis, and whether it *should*. Noting who holds authority to change a rule is a descriptive fact about today’s institutional system—and a real difference between the US and Greece under EU Article 123—not a policy wish.
-6. **Rhetorical dismissals.** Remarks such as “#MMT strupidity!” ([#4](#post-2136683243483369895)), “Stop watching silly MMT YouTube videos” ([#10](#post-2136866603350573207)), and the measuring-tape meme and emojis ([#4](#post-2136683243483369895), [#5](#post-2136827526903128513), [#10](#post-2136866603350573207), [#17](#post-2136872831031857364)) are ad hominem, genetic dismissals, or appeals to ridicule rather than arguments against the cited statutes or accounting entries.
+## Post 50 — What I’d change about “false prediction”
+
+I used “false prediction” in [#3](README.md#post-3) and again here. That phrase needs a qualification. The [contemporary report of Romney’s remarks](https://moslereconomics.com/2011/12/21/romney-us-could-face-financial-crisis-like-greece-italy-if-obama-is-reelected/) describes a **very high risk**. The [crisis he warned about didn’t occur](../../../docs/questions/sovereign-payment-capacity/index.html#outcome). One outcome can count against a forecast without settling what the odds were in 2011.
+
+My objection to the analogy is narrower. For a forecast spanning years, I’d want to know which emergency measures each country could take, how long they would take and how likely they were. The exchange gives us some evidence about the first question. It doesn’t give us the probabilities.
+
+## Logical fallacies and points of agreement
+
+The most useful reply in the exchange, for me, is [#37](README.md#post-37). @RealMacroEcon says the Fed issues banknotes and Treasury spends from a funded account. **I agree with both statements.** So what became of the claim in [#4](README.md#post-4) that government currency issuance was illegal?
+
+If “government” means Treasury and “issue” means crediting its own account to pay bills, I can see the point. If “government” includes the Board of Governors and we’re talking about issuing notes, the answer changes. Much of the disagreement turns on which question we’re answering.
+
+### Where the arguments meet
+
+| Question | What we agree on | What remains at issue |
+| --- | --- | --- |
+| Who issues currency? | Treasury mints coins and the Fed issues banknotes. [#10](README.md#post-10), [#25](README.md#post-25), [#37](README.md#post-37) | Does “government” include the federal agency responsible for notes? [#27](README.md#post-27), [#39](README.md#post-39), [#44](README.md#post-44) |
+| Can Treasury draw on the Fed at will? | Neither of us says it can. [#14](README.md#post-14), [#26](README.md#post-26), [#29](README.md#post-29), [#45](README.md#post-45) | Does a restriction on Treasury financing settle who issues notes? [#28](README.md#post-28), [#38](README.md#post-38), [#41](README.md#post-41) |
+| What does a Fed advance do? | A bank may borrow against collateral. That loan goes to the bank. [#16](README.md#post-16), [#31](README.md#post-31) | If the Fed credits its account, what happens to total reserves? [#19](README.md#post-19), [#32](README.md#post-32), [#43](README.md#post-43) |
+| Can coins help finance spending? | Minting a quarter gives Treasury no overdraft right. [#10](README.md#post-10), [#14](README.md#post-14) | Does “can’t cover the bill” mean “contributes nothing”? [#43](README.md#post-43), [#46](README.md#post-46) |
+| What does a bank loan create? | We both describe banks creating deposits when they lend. [#16](README.md#post-16), [#49](README.md#post-49) | Can a deposit grow while net worth stays unchanged? [#34](README.md#post-34), [#36](README.md#post-36), [#47](README.md#post-47) |
+| How far does the Greece analogy go? | Both treasuries have to arrange financing under current rules. [#17](README.md#post-17), [#22](README.md#post-22), [#33](README.md#post-33), [#48](README.md#post-48) | Which rules could change before a future payment falls due? [#30](README.md#post-30), [#35](README.md#post-35), [#40](README.md#post-40), [#42](README.md#post-42), [#50](README.md#post-50) |
+
+### Where the reasoning goes wrong
+
+**Equivocation over “government.”** In [#25](README.md#post-25) the Fed sits within government. In [#37](README.md#post-37) it issues notes. Taken together, those statements supply a counterexample to the broad denial in [#4](README.md#post-4). Restricting “government” to Treasury gets around the banknote example. That still leaves [Treasury’s authority to issue coins](https://www.law.cornell.edu/uscode/text/31/5111). To defend the narrower claim, we’d have to specify the instrument and the financing operation too. I owe the reader the same precision whenever I use “issuer.”
+
+**A category error in the inches analogy.** An inch is a unit of length. A dollar can name a unit of account. So far the analogy works. Now consider the dollar coin in [#6](README.md#post-6). Someone can measure it in inches and someone can issue it. Likewise, withdrawing a note from my bank in [#13](README.md#post-13) explains how I acquired it. I’d still have to look elsewhere to find out who issued it.
+
+**A straw man if the question becomes a rebuttal.** The questions about military pay, overdrafts and unrestricted spending in [#5](README.md#post-5), [#10](README.md#post-10) and [#18](README.md#post-18) are fair tests of what follows from coinage. My answer was that those powers don’t follow. The problem arises when [#26](README.md#post-26) and [#37](README.md#post-37) attribute the very inference I disclaimed in [#9](README.md#post-9), [#14](README.md#post-14) and [#15](README.md#post-15). Requiring me to show a credit to Treasury to establish who issues a banknote moves the goalposts.
+
+**A possible non sequitur about collateral.** It would be a mistake to infer that requiring collateral prevents the Fed from creating a new balance. The security reduces the lender’s exposure to loss. Crediting the borrower’s account increases the lender’s deposit liability. [#31](README.md#post-31) addresses eligibility and collateral. When I ask about the entry in [#32](README.md#post-32), [#43](README.md#post-43) turns to taxes and borrowing. That leaves the question unanswered. It would be unfair to report that silence as a denial.
+
+**Treating taxes and borrowing as an exhaustive list.** [#18](README.md#post-18) points to two powers Congress has. It would be a false dichotomy to infer that every dollar available to Treasury must come from one of those two sources. Even the [Supreme Court passage in #23](README.md#post-23) reads borrowing and coinage together. The stronger evidence against the blanket claim in [#43](README.md#post-43) is an actual [transfer of coin seigniorage in #46](README.md#post-46). One transfer establishes a contribution. It tells us very little about how to meet the next payroll.
+
+**Confusing a zero balance with zero change in wealth.** The best version of the objection in [#34](README.md#post-34) and [#47](README.md#post-47) is that an empty account can’t make a payment without credit. I agree. But the transaction in [#49](README.md#post-49) is precisely the granting of credit. Subtract the new debt from the new deposit and you get zero. Ask how much the borrower can now transfer and you get $100, assuming the deposit is available. Neither calculation tells us who can lawfully extend credit to Treasury.
+
+**Changing the time horizon.** [#42](README.md#post-42) is right that the power to change a rule leaves the rule in force today. The dismissal in [#40](README.md#post-40) makes sense for a description of today’s procedure. Extending it to a forecast would require an extra premise about what can happen before the deadline. Suppose an authorized payment falls due Friday. A law enacted Monday of the following week is too late. A law already in effect on Thursday could matter if the parties actually arrange and settle the financing by Friday. The word “WISHES” in [#17](README.md#post-17) blurs the difference between describing a power and recommending its use. My hypothetical loan in [#21](README.md#post-21) tests the accounting *if* the law changes. It supplies no evidence that Congress would act in time.
+
+**Appeals to ridicule and personal attacks.** The remarks about YouTube in [#10](README.md#post-10), [#34](README.md#post-34), [#37](README.md#post-37), [#38](README.md#post-38) and [#42](README.md#post-42) give me no way to check a statute or a balance sheet. Attacking the speaker’s competence in place of answering the argument is an ad hominem. Dismissing an argument because of its alleged source is a genetic fallacy. An insult or a GIF by itself is rhetoric. It leaves the substantive argument in the same post to be judged on its merits.
+
+### What I’d correct in my own replies
+
+I’d replace “how many euro coins it mints” in [#35](README.md#post-35) with the total face value Greece may issue. For “false prediction” in [#3](README.md#post-3) and [#50](README.md#post-50), the precise claim I can support is that the predicted crisis didn’t materialize. A warning of high risk can be wrong, but a single uneventful outcome can’t establish that on its own.
+
+**Identifying the issuer of a dollar bill won’t tell me whether Treasury can pay a bill due Friday.** I need to know how much cash Treasury has, which options are lawful and whether anyone will use them in time.
 
 ## Questions I’d investigate next
 
@@ -154,3 +267,4 @@ The exchange turns on a recurring structural pattern: @RealMacroEcon opened with
 3. With the same spending and taxes, when would direct central bank financing and bond sales leave the private sector in equivalent positions?
 4. When would the two financing methods produce different inflation paths? What evidence could distinguish the effects of interest payments, demand and supply constraints?
 5. How much does the power to change financing rules affect crisis risk when political agreement and implementation both take time?
+6. How much seigniorage has the Mint transferred over time, and how do the timing and size of those transfers compare with Treasury’s daily payments?

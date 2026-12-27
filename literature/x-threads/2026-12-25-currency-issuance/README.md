@@ -2,15 +2,15 @@
 
 **X conversation · December 25–27, 2026 UTC**
 
-@chrisp_intheory and @RealMacroEcon · 49 posts in the exchange and two earlier posts for context
+@chrisp_intheory and @RealMacroEcon · 48 posts in the exchange and two earlier posts for context
 
 The conversation began with [a discussion of real resources](#post-1) and [Chris Paul’s link to the Romney investigation](#post-3). It split when @RealMacroEcon quoted that link in [post 4](#post-4) and replied to it separately in [post 5](#post-5). [Post 17](#post-17) starts the discussion of Greece by quoting the last of four connected posts.
 
-[Continue at post 25](#post-25) for the follow-up exchange. [Chris Paul’s commentary](commentary.md) covers the first 24 posts.
+[Continue at post 25](#post-25) for the follow-up exchange. [Chris Paul’s commentary](commentary.md) includes notes on all 28 of his posts and an analysis of the arguments across the full exchange.
 
 ## Reading paths
 
-Follow the numbers in each row. Each post links to its immediate context and its responses. A post can both reply to one post and quote another.
+Follow the numbers in each row. Each post links to its parent and replies when they appear in this archive. A post can both reply to one post and quote another.
 
 | Topic | Posts in reading order |
 | --- | --- |
@@ -22,13 +22,13 @@ Follow the numbers in each row. Each post links to its immediate context and its
 | Who can change the rules in the US and Greece? | [9](#post-9) → [17](#post-17) → [22](#post-22) |
 | Military pay, Article I and the Supreme Court | [3](#post-3) → [5](#post-5) → [11](#post-11) → [12](#post-12) → [18](#post-18) → [23](#post-23) |
 | “Read it again” and the cross-references | [11](#post-11) → [20](#post-20) → [24](#post-24) |
-| Fed independence, banknotes and Treasury’s balance | [14](#post-14) → [26](#post-26) → [28](#post-28) → [38](#post-38) → [40](#post-40) |
-| What does §411 authorize? | [14](#post-14) → [26](#post-26) → [28](#post-28) → [29](#post-29) → [39](#post-39) → [42](#post-42) |
-| Reserve creation and Romney’s prediction | [15](#post-15) → [27](#post-27) → [30](#post-30) → [41](#post-41) → [51](#post-51) |
-| Direct purchases and changes to the law | [15](#post-15) → [27](#post-27) → [30](#post-30) → [31](#post-31) → [43](#post-43) → [45](#post-45) |
-| Discount window loans and Mint receipts | [19](#post-19) → [32](#post-32) → [33](#post-33) → [44](#post-44) → [47](#post-47) |
-| Euro coins and Treasury funding | [22](#post-22) → [34](#post-34) → [36](#post-36) → [46](#post-46) → [49](#post-49) |
-| Double-entry accounting and a $100 loan | [22](#post-22) → [25](#post-25) → [35](#post-35) → [37](#post-37) → [48](#post-48) → [50](#post-50) |
+| Fed independence, banknotes and Treasury’s balance | [14](#post-14) → [25](#post-25) → [27](#post-27) → [37](#post-37) → [39](#post-39) |
+| What does §411 authorize? | [14](#post-14) → [25](#post-25) → [27](#post-27) → [28](#post-28) → [38](#post-38) → [41](#post-41) |
+| Reserve creation and Romney’s prediction | [15](#post-15) → [26](#post-26) → [29](#post-29) → [40](#post-40) → [50](#post-50) |
+| Direct purchases and changes to the law | [15](#post-15) → [26](#post-26) → [29](#post-29) → [30](#post-30) → [42](#post-42) → [44](#post-44) |
+| Discount window loans and Mint receipts | [19](#post-19) → [31](#post-31) → [32](#post-32) → [43](#post-43) → [46](#post-46) |
+| Euro coins and Treasury funding | [22](#post-22) → [33](#post-33) → [35](#post-35) → [45](#post-45) → [48](#post-48) |
+| Double-entry accounting and a $100 loan | [34](#post-34) → [36](#post-36) → [47](#post-47) → [49](#post-49) |
 
 [Capture notes](#capture-notes) · [Structured archive](posts.json) · [Related investigation](../../../docs/questions/sovereign-payment-capacity/index.html)
 
@@ -223,7 +223,7 @@ Follow the numbers in each row. Each post links to its immediate context and its
 
 ### 14. @chrisp_intheory
 
-[2026-12-26 16:56:20 UTC](https://x.com/chrisp_intheory/status/2136868730022072415) · Reply to [10](#post-10) · Replies [26](#post-26)
+[2026-12-26 16:56:20 UTC](https://x.com/chrisp_intheory/status/2136868730022072415) · Reply to [10](#post-10) · Replies [25](#post-25)
 
 > It doesn't and I never claimed Treasury can overdraw its TGA.
 >
@@ -241,7 +241,7 @@ Follow the numbers in each row. Each post links to its immediate context and its
 
 ### 15. @chrisp_intheory
 
-[2026-12-26 17:01:02 UTC](https://x.com/chrisp_intheory/status/2136869910739619958) · Reply to [13](#post-13) · Replies [27](#post-27)
+[2026-12-26 17:01:02 UTC](https://x.com/chrisp_intheory/status/2136869910739619958) · Reply to [13](#post-13) · Replies [26](#post-26)
 
 > It doesn't & I never said it did. Finish the sentence. After "and for no other purpose" come the words “ARE AUTHORIZED.”
 >
@@ -299,7 +299,7 @@ Follow the numbers in each row. Each post links to its immediate context and its
 
 ### 19. @chrisp_intheory
 
-[2026-12-26 17:16:45 UTC](https://x.com/chrisp_intheory/status/2136873866148646946) · Reply to [16](#post-16) · Replies [21](#post-21), [32](#post-32)
+[2026-12-26 17:16:45 UTC](https://x.com/chrisp_intheory/status/2136873866148646946) · Reply to [16](#post-16) · Replies [21](#post-21), [31](#post-31)
 
 > "From the Fed." Exactly. I asked about settlement balances. Yes, funding and settlement are different.
 >
@@ -335,7 +335,7 @@ Follow the numbers in each row. Each post links to its immediate context and its
 
 ### 22. @chrisp_intheory
 
-[2026-12-26 17:21:54 UTC](https://x.com/chrisp_intheory/status/2136875163149103554) · Reply to [17](#post-17) · Replies [25](#post-25), [34](#post-34)
+[2026-12-26 17:21:54 UTC](https://x.com/chrisp_intheory/status/2136875163149103554) · Reply to [17](#post-17) · Replies [33](#post-33)
 
 > Sure, neither treasury can order its central bank to cover a shortfall.
 >
@@ -371,19 +371,9 @@ Follow the numbers in each row. Each post links to its immediate context and its
 
 <a id="post-25"></a>
 
-### 25. @chrisp_intheory
+### 25. @RealMacroEcon
 
-[2026-12-26 19:09:05 UTC](https://x.com/chrisp_intheory/status/2136902134822302167) · Reply to [22](#post-22) · Replies [35](#post-35)
-
-> Here are your logical fallacies btw: [chrispaulintheory.github.io/economic-quest…](https://chrispaulintheory.github.io/economic-questions-answers/threads/currency-issuance/#reasoning)
-
-[Reading paths](#reading-paths)
-
-<a id="post-26"></a>
-
-### 26. @RealMacroEcon
-
-[2026-12-27 04:19:30 UTC](https://x.com/RealMacroEcon/status/2137040650524643565) · Reply to [14](#post-14) · Replies [28](#post-28)
+[2026-12-27 04:19:30 UTC](https://x.com/RealMacroEcon/status/2137040650524643565) · Reply to [14](#post-14) · Replies [27](#post-27)
 
 > \* The Fed is independent within government.
 >
@@ -397,11 +387,11 @@ Follow the numbers in each row. Each post links to its immediate context and its
 
 [Reading paths](#reading-paths)
 
-<a id="post-27"></a>
+<a id="post-26"></a>
 
-### 27. @RealMacroEcon
+### 26. @RealMacroEcon
 
-[2026-12-27 04:21:56 UTC](https://x.com/RealMacroEcon/status/2137041266340737503) · Reply to [15](#post-15) · Replies [30](#post-30)
+[2026-12-27 04:21:56 UTC](https://x.com/RealMacroEcon/status/2137041266340737503) · Reply to [15](#post-15) · Replies [29](#post-29)
 
 > You're confusing reserve creation with government financing.
 >
@@ -415,11 +405,11 @@ Follow the numbers in each row. Each post links to its immediate context and its
 
 [Reading paths](#reading-paths)
 
-<a id="post-28"></a>
+<a id="post-27"></a>
 
-### 28. @chrisp_intheory
+### 27. @chrisp_intheory
 
-[2026-12-27 04:27:59 UTC](https://x.com/chrisp_intheory/status/2137042788873347526) · Reply to [26](#post-26) · Replies [29](#post-29), [38](#post-38)
+[2026-12-27 04:27:59 UTC](https://x.com/chrisp_intheory/status/2137042788873347526) · Reply to [25](#post-25) · Replies [28](#post-28), [37](#post-37)
 
 > Yes, the Fed is independent within government. The Fed says its Board of Governors, a federal agency, is "the issuing authority for all Federal Reserve notes." How does that square with YOUR claim that government doesn't issue currency?
 
@@ -427,11 +417,11 @@ Follow the numbers in each row. Each post links to its immediate context and its
 
 [Reading paths](#reading-paths)
 
-<a id="post-29"></a>
+<a id="post-28"></a>
 
-### 29. @chrisp_intheory
+### 28. @chrisp_intheory
 
-[2026-12-27 04:28:20 UTC](https://x.com/chrisp_intheory/status/2137042874361586029) · Reply to [28](#post-28) · Replies [39](#post-39)
+[2026-12-27 04:28:20 UTC](https://x.com/chrisp_intheory/status/2137042874361586029) · Reply to [27](#post-27) · Replies [38](#post-38)
 
 > Furthermore, 12 U.S.C. § 411 explicitly states that Federal Reserve notes "shall be obligations of the United States."
 >
@@ -441,21 +431,21 @@ Follow the numbers in each row. Each post links to its immediate context and its
 
 [Reading paths](#reading-paths)
 
-<a id="post-30"></a>
+<a id="post-29"></a>
 
-### 30. @chrisp_intheory
+### 29. @chrisp_intheory
 
-[2026-12-27 04:33:07 UTC](https://x.com/chrisp_intheory/status/2137044077866799215) · Reply to [27](#post-27) · Replies [31](#post-31), [41](#post-41)
+[2026-12-27 04:33:07 UTC](https://x.com/chrisp_intheory/status/2137044077866799215) · Reply to [26](#post-26) · Replies [30](#post-30), [40](#post-40)
 
 > None. Yes, creating reserves doesn't authorize Treasury spending. But back to Romney's Greece comparison... Congress has changed the rules on direct Fed financing before. Can Greece lift the EU treaty ban on direct central bank financing on its own?
 
 [Reading paths](#reading-paths)
 
-<a id="post-31"></a>
+<a id="post-30"></a>
 
-### 31. @chrisp_intheory
+### 30. @chrisp_intheory
 
-[2026-12-27 04:33:24 UTC](https://x.com/chrisp_intheory/status/2137044151527186703) · Reply to [30](#post-30) · Replies [43](#post-43)
+[2026-12-27 04:33:24 UTC](https://x.com/chrisp_intheory/status/2137044151527186703) · Reply to [29](#post-29) · Replies [42](#post-42)
 
 > Congress prohibited direct Fed purchases of Treasury debt in 1935, authorized a limited exception in 1942, and allowed it to expire in 1981.
 >
@@ -463,11 +453,11 @@ Follow the numbers in each row. Each post links to its immediate context and its
 
 [Reading paths](#reading-paths)
 
-<a id="post-32"></a>
+<a id="post-31"></a>
 
-### 32. @RealMacroEcon
+### 31. @RealMacroEcon
 
-[2026-12-27 04:44:56 UTC](https://x.com/RealMacroEcon/status/2137047050906689734) · Reply to [19](#post-19) · Replies [33](#post-33)
+[2026-12-27 04:44:56 UTC](https://x.com/RealMacroEcon/status/2137047050906689734) · Reply to [19](#post-19) · Replies [32](#post-32)
 
 > Creditworthy businesses and citizens cannot borrow from the Fed’s discount window.
 >
@@ -477,11 +467,11 @@ Follow the numbers in each row. Each post links to its immediate context and its
 
 [Reading paths](#reading-paths)
 
-<a id="post-33"></a>
+<a id="post-32"></a>
 
-### 33. @chrisp_intheory
+### 32. @chrisp_intheory
 
-[2026-12-27 04:49:26 UTC](https://x.com/chrisp_intheory/status/2137048185411633468) · Reply to [32](#post-32) · Replies [44](#post-44)
+[2026-12-27 04:49:26 UTC](https://x.com/chrisp_intheory/status/2137048185411633468) · Reply to [31](#post-31) · Replies [43](#post-43)
 
 > Sure, no households at the discount window... collateral is required....and it isn't Treasury funding.
 >
@@ -489,11 +479,11 @@ Follow the numbers in each row. Each post links to its immediate context and its
 
 [Reading paths](#reading-paths)
 
-<a id="post-34"></a>
+<a id="post-33"></a>
 
-### 34. @RealMacroEcon
+### 33. @RealMacroEcon
 
-[2026-12-27 04:57:36 UTC](https://x.com/RealMacroEcon/status/2137050240234455386) · Reply to [22](#post-22) · Replies [36](#post-36)
+[2026-12-27 04:57:36 UTC](https://x.com/RealMacroEcon/status/2137050240234455386) · Reply to [22](#post-22) · Replies [35](#post-35)
 
 > Nobody gives a shit about hypotheticals or flying tooth fairies.
 >
@@ -503,11 +493,11 @@ Follow the numbers in each row. Each post links to its immediate context and its
 
 [Reading paths](#reading-paths)
 
-<a id="post-35"></a>
+<a id="post-34"></a>
 
-### 35. @RealMacroEcon
+### 34. @RealMacroEcon
 
-[2026-12-27 05:01:49 UTC](https://x.com/RealMacroEcon/status/2137051301682811184) · Reply to [25](#post-25) · Replies [37](#post-37)
+[2026-12-27 05:01:49 UTC](https://x.com/RealMacroEcon/status/2137051301682811184) · Reply to a post omitted from this archive · Replies [36](#post-36)
 
 > Fuck your fallacies. Stick to math!
 >
@@ -524,11 +514,11 @@ Follow the numbers in each row. Each post links to its immediate context and its
 
 [Reading paths](#reading-paths)
 
-<a id="post-36"></a>
+<a id="post-35"></a>
 
-### 36. @chrisp_intheory
+### 35. @chrisp_intheory
 
-[2026-12-27 05:01:53 UTC](https://x.com/chrisp_intheory/status/2137051318779064362) · Reply to [34](#post-34) · Replies [46](#post-46)
+[2026-12-27 05:01:53 UTC](https://x.com/chrisp_intheory/status/2137051318779064362) · Reply to [33](#post-33) · Replies [45](#post-45)
 
 > Even on coins they aren't the same.
 >
@@ -538,11 +528,11 @@ Follow the numbers in each row. Each post links to its immediate context and its
 
 [Reading paths](#reading-paths)
 
-<a id="post-37"></a>
+<a id="post-36"></a>
 
-### 37. @chrisp_intheory
+### 36. @chrisp_intheory
 
-[2026-12-27 05:05:15 UTC](https://x.com/chrisp_intheory/status/2137052165294497808) · Reply to [35](#post-35) · Replies [48](#post-48)
+[2026-12-27 05:05:15 UTC](https://x.com/chrisp_intheory/status/2137052165294497808) · Reply to [34](#post-34) · Replies [47](#post-47)
 
 > Ok. 0 - 1 = -1.
 >
@@ -552,11 +542,11 @@ Follow the numbers in each row. Each post links to its immediate context and its
 
 [Reading paths](#reading-paths)
 
-<a id="post-38"></a>
+<a id="post-37"></a>
 
-### 38. @RealMacroEcon
+### 37. @RealMacroEcon
 
-[2026-12-27 06:33:02 UTC](https://x.com/RealMacroEcon/status/2137074255984722264) · Reply to [28](#post-28) · Replies [40](#post-40)
+[2026-12-27 06:33:02 UTC](https://x.com/RealMacroEcon/status/2137074255984722264) · Reply to [27](#post-27) · Replies [39](#post-39)
 
 > YAWN! 🥱
 >
@@ -570,11 +560,11 @@ Follow the numbers in each row. Each post links to its immediate context and its
 
 [Reading paths](#reading-paths)
 
-<a id="post-39"></a>
+<a id="post-38"></a>
 
-### 39. @RealMacroEcon
+### 38. @RealMacroEcon
 
-[2026-12-27 06:34:28 UTC](https://x.com/RealMacroEcon/status/2137074617802186783) · Reply to [29](#post-29) · Replies [42](#post-42)
+[2026-12-27 06:34:28 UTC](https://x.com/RealMacroEcon/status/2137074617802186783) · Reply to [28](#post-28) · Replies [41](#post-41)
 
 > YAWN! 🥱 Read the entire §411, including “and for no other purpose.”
 >
@@ -588,11 +578,11 @@ Follow the numbers in each row. Each post links to its immediate context and its
 
 [Reading paths](#reading-paths)
 
-<a id="post-40"></a>
+<a id="post-39"></a>
 
-### 40. @chrisp_intheory
+### 39. @chrisp_intheory
 
-[2026-12-27 06:35:55 UTC](https://x.com/chrisp_intheory/status/2137074984099213594) · Reply to [38](#post-38)
+[2026-12-27 06:35:55 UTC](https://x.com/chrisp_intheory/status/2137074984099213594) · Reply to [37](#post-37)
 
 > You said the Fed is within government. Now you say the Fed issues banknotes. So government issues currency.
 >
@@ -600,11 +590,11 @@ Follow the numbers in each row. Each post links to its immediate context and its
 
 [Reading paths](#reading-paths)
 
-<a id="post-41"></a>
+<a id="post-40"></a>
 
-### 41. @RealMacroEcon
+### 40. @RealMacroEcon
 
-[2026-12-27 06:36:50 UTC](https://x.com/RealMacroEcon/status/2137075211979890787) · Reply to [30](#post-30) · Replies [51](#post-51)
+[2026-12-27 06:36:50 UTC](https://x.com/RealMacroEcon/status/2137075211979890787) · Reply to [29](#post-29) · Replies [50](#post-50)
 
 > Thank you for finally acknowledging all three facts. Neither Treasury can order its central bank to finance its spending under the existing framework.
 >
@@ -612,11 +602,11 @@ Follow the numbers in each row. Each post links to its immediate context and its
 
 [Reading paths](#reading-paths)
 
-<a id="post-42"></a>
+<a id="post-41"></a>
 
-### 42. @chrisp_intheory
+### 41. @chrisp_intheory
 
-[2026-12-27 06:37:23 UTC](https://x.com/chrisp_intheory/status/2137075352589705537) · Reply to [39](#post-39)
+[2026-12-27 06:37:23 UTC](https://x.com/chrisp_intheory/status/2137075352589705537) · Reply to [38](#post-38)
 
 > I did read it: "and for no other purpose, are authorized." That's authority to issue them.
 >
@@ -624,11 +614,11 @@ Follow the numbers in each row. Each post links to its immediate context and its
 
 [Reading paths](#reading-paths)
 
-<a id="post-43"></a>
+<a id="post-42"></a>
 
-### 43. @RealMacroEcon
+### 42. @RealMacroEcon
 
-[2026-12-27 06:41:00 UTC](https://x.com/RealMacroEcon/status/2137076264053740020) · Reply to [31](#post-31) · Replies [45](#post-45)
+[2026-12-27 06:41:00 UTC](https://x.com/RealMacroEcon/status/2137076264053740020) · Reply to [30](#post-30) · Replies [44](#post-44)
 
 > The ability to change the rules doesn't change the rules. Under today's monetary payment system, both Gov must finance their spending.
 >
@@ -638,11 +628,11 @@ Follow the numbers in each row. Each post links to its immediate context and its
 
 [Reading paths](#reading-paths)
 
-<a id="post-44"></a>
+<a id="post-43"></a>
 
-### 44. @RealMacroEcon
+### 43. @RealMacroEcon
 
-[2026-12-27 06:44:06 UTC](https://x.com/RealMacroEcon/status/2137077041543451029) · Reply to [33](#post-33) · Replies [47](#post-47)
+[2026-12-27 06:44:06 UTC](https://x.com/RealMacroEcon/status/2137077041543451029) · Reply to [32](#post-32) · Replies [46](#post-46)
 
 > You keep talking and talking and talking and talking and talking and talking...... ZZZZZZZZZzzzzzzzzzzZZZZZ And saying nothing.
 >
@@ -651,11 +641,11 @@ Follow the numbers in each row. Each post links to its immediate context and its
 
 [Reading paths](#reading-paths)
 
-<a id="post-45"></a>
+<a id="post-44"></a>
 
-### 45. @chrisp_intheory
+### 44. @chrisp_intheory
 
-[2026-12-27 06:46:41 UTC](https://x.com/chrisp_intheory/status/2137077692663259218) · Reply to [43](#post-43)
+[2026-12-27 06:46:41 UTC](https://x.com/chrisp_intheory/status/2137077692663259218) · Reply to [42](#post-42)
 
 > Sure, Treasury must fund its account today. But you say the Fed is within government and issues banknotes. So government issues currency.
 >
@@ -663,11 +653,11 @@ Follow the numbers in each row. Each post links to its immediate context and its
 
 [Reading paths](#reading-paths)
 
-<a id="post-46"></a>
+<a id="post-45"></a>
 
-### 46. @RealMacroEcon
+### 45. @RealMacroEcon
 
-[2026-12-27 06:47:33 UTC](https://x.com/RealMacroEcon/status/2137077911593320466) · Reply to [36](#post-36) · Replies [49](#post-49)
+[2026-12-27 06:47:33 UTC](https://x.com/RealMacroEcon/status/2137077911593320466) · Reply to [35](#post-35) · Replies [48](#post-48)
 
 > And how does that distinction allow the US Treasury to spend without funding its TGA?
 >
@@ -679,11 +669,11 @@ Follow the numbers in each row. Each post links to its immediate context and its
 
 [Reading paths](#reading-paths)
 
-<a id="post-47"></a>
+<a id="post-46"></a>
 
-### 47. @chrisp_intheory
+### 46. @chrisp_intheory
 
-[2026-12-27 06:49:29 UTC](https://x.com/chrisp_intheory/status/2137078395658027035) · Reply to [44](#post-44)
+[2026-12-27 06:49:29 UTC](https://x.com/chrisp_intheory/status/2137078395658027035) · Reply to [43](#post-43)
 
 > You still haven't said whether that loan creates new reserves.
 >
@@ -691,11 +681,11 @@ Follow the numbers in each row. Each post links to its immediate context and its
 
 [Reading paths](#reading-paths)
 
-<a id="post-48"></a>
+<a id="post-47"></a>
 
-### 48. @RealMacroEcon
+### 47. @RealMacroEcon
 
-[2026-12-27 06:49:50 UTC](https://x.com/RealMacroEcon/status/2137078485889986710) · Reply to [37](#post-37) · Replies [50](#post-50)
+[2026-12-27 06:49:50 UTC](https://x.com/RealMacroEcon/status/2137078485889986710) · Reply to [36](#post-36) · Replies [49](#post-49)
 
 > Give me -1 of nothing.
 >
@@ -705,11 +695,11 @@ Follow the numbers in each row. Each post links to its immediate context and its
 
 [Reading paths](#reading-paths)
 
-<a id="post-49"></a>
+<a id="post-48"></a>
 
-### 49. @chrisp_intheory
+### 48. @chrisp_intheory
 
-[2026-12-27 06:50:48 UTC](https://x.com/chrisp_intheory/status/2137078727272280160) · Reply to [46](#post-46)
+[2026-12-27 06:50:48 UTC](https://x.com/chrisp_intheory/status/2137078727272280160) · Reply to [45](#post-45)
 
 > Sure, Treasury has to fund its TGA under current law.
 >
@@ -717,11 +707,11 @@ Follow the numbers in each row. Each post links to its immediate context and its
 
 [Reading paths](#reading-paths)
 
-<a id="post-50"></a>
+<a id="post-49"></a>
 
-### 50. @chrisp_intheory
+### 49. @chrisp_intheory
 
-[2026-12-27 06:52:13 UTC](https://x.com/chrisp_intheory/status/2137079084891197763) · Reply to [48](#post-48)
+[2026-12-27 06:52:13 UTC](https://x.com/chrisp_intheory/status/2137079084891197763) · Reply to [47](#post-47)
 
 > Start at zero. A bank lends $100. It gains a $100 loan and owes a $100 deposit. (+100) + (-100) = 0.
 >
@@ -729,11 +719,11 @@ Follow the numbers in each row. Each post links to its immediate context and its
 
 [Reading paths](#reading-paths)
 
-<a id="post-51"></a>
+<a id="post-50"></a>
 
-### 51. @chrisp_intheory
+### 50. @chrisp_intheory
 
-[2026-12-27 06:53:37 UTC](https://x.com/chrisp_intheory/status/2137079435535036500) · Reply to [41](#post-41)
+[2026-12-27 06:53:37 UTC](https://x.com/chrisp_intheory/status/2137079435535036500) · Reply to [40](#post-40)
 
 > It matters because Romney's false prediction was about the future. To judge the risk of a crisis, you need to know who can change the rules before it arrives. Congress can change ours. Greece can't change the EU's on its own.
 
@@ -741,8 +731,9 @@ Follow the numbers in each row. Each post links to its immediate context and its
 
 ## Capture notes
 
-- On December 27, 2026, we followed the replies to posts 14, 15, 19 and 22 and read posts 25–51 on their own public X permalinks. The update includes 12 replies by @RealMacroEcon and 15 posts by @chrisp_intheory. Branches share starting posts. For example, 32 replies to 19, alongside 21.
-- Posts 28 and 35 have link previews, shown separately from their text. The original short links and destinations are in the JSON. Post 26 includes a diagram. X serves the GIF in post 46 as a silent MP4. Its label comes from X.
+- On December 27, 2026, we followed the replies to posts 14, 15, 19 and 22 and read posts 25–50 on their own public X permalinks. The update includes 12 replies by @RealMacroEcon and 14 posts by @chrisp_intheory. Branches share starting posts. For example, 31 replies to 19, alongside 21.
+- Post 34 replies to a post omitted from the transcript. Its JSON record marks this with `reply_to_omitted`. The accounting path begins with 34. The remaining posts keep their X IDs, and the display numbers run consecutively.
+- Posts 27 and 34 have link previews, shown separately from their text. The original short links and destinations are in the JSON. Post 25 includes a diagram. X serves the GIF in post 45 as a silent MP4. Its label comes from X.
 - All three starting links opened without signing in on December 26, 2026. They correspond to posts 3, 4 and 17. Each of the original 24 posts was read on its own X permalink. The transcript follows the participants’ conversation and includes Jon Murphy’s post and the quote that prompted the Romney reply. It excludes unrelated replies and unpublished drafts.
 - Reply links follow the parent shown above each focal post. Quote links follow the embedded status. Post 20 replies to 11 and quotes 18. Post 24 replies to 20 and quotes 23. Post 24 has no additional body. Reading paths are editorial guides. They can share posts.
 - X invited signed-out visitors to sign in for all replies. Post 4 displayed four replies but exposed only two in its public preview. Other replies, quote posts, edits and later activity may be missing. The counts here cover the captured exchange only.

@@ -1,7 +1,7 @@
 {
   "capture_dates_utc": {
     "1-24": "2026-12-26",
-    "25-51": "2026-12-27"
+    "25-50": "2026-12-27"
   },
   "captured_utc_date": "2026-12-27",
   "source": "X public permalink views, signed out",
@@ -147,8 +147,6 @@
     {
       "topic": "Double-entry accounting and a $100 loan",
       "ids": [
-        "2136875163149103554",
-        "2136902134822302167",
         "2137051301682811184",
         "2137052165294497808",
         "2137078485889986710",
@@ -466,23 +464,6 @@
       "images": []
     },
     {
-      "id": "2136902134822302167",
-      "handle": "chrisp_intheory",
-      "url": "https://x.com/chrisp_intheory/status/2136902134822302167",
-      "utc_from_id": "2026-12-26T19:09:05.320Z",
-      "reply_to": "2136875163149103554",
-      "quotes": null,
-      "text": "Here are your logical fallacies btw: chrispaulintheory.github.io/economic-quest…",
-      "links": [
-        {
-          "display": "chrispaulintheory.github.io/economic-quest…",
-          "short_url": "https://t.co/53Rup1SxF8",
-          "destination": "https://chrispaulintheory.github.io/economic-questions-answers/threads/currency-issuance/#reasoning"
-        }
-      ],
-      "images": []
-    },
-    {
       "id": "2137040650524643565",
       "handle": "RealMacroEcon",
       "url": "https://x.com/RealMacroEcon/status/2137040650524643565",
@@ -606,7 +587,7 @@
       "handle": "RealMacroEcon",
       "url": "https://x.com/RealMacroEcon/status/2137051301682811184",
       "utc_from_id": "2026-12-27T05:01:49.471Z",
-      "reply_to": "2136902134822302167",
+      "reply_to": null,
       "quotes": null,
       "text": "Fuck your fallacies. Stick to math!\n\nNo gov can spend liability of nothing!\n0-1=0! its pre k math man! Learn it.\n\nThey even wrote a song about it.\n\nNothing from nothing leaves nothing!\n\nStop watching silly MMT YouTube videos thinking you are an economist",
       "links": [
@@ -617,7 +598,8 @@
           "card": true
         }
       ],
-      "images": []
+      "images": [],
+      "reply_to_omitted": true
     },
     {
       "id": "2137051318779064362",

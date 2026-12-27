@@ -16,8 +16,6 @@ import markdown
 
 SOURCE = Path(__file__).resolve().parent
 PAGE = SOURCE.parents[2] / "docs/threads/currency-issuance/index.html"
-# The retrospective was written before the follow-up exchange.
-COMMENTARY_THROUGH = 24
 
 
 def render():
@@ -32,15 +30,23 @@ def render():
         n = int(match[1])
         keys.append(posts[n - 1]["id"])
     keys.extend(["reasoning", "questions"])
-    expected = [p["id"] for p in posts[:COMMENTARY_THROUGH] if p["handle"] == "chrisp_intheory"]
+    expected = [p["id"] for p in posts if p["handle"] == "chrisp_intheory"]
     if keys[1:-2] != expected:
-        raise ValueError(f"Expected one note per Chris Paul post through #{COMMENTARY_THROUGH}, in order")
+        raise ValueError("Expected one note per Chris Paul post, in transcript order")
+
+    def post_link(match):
+        # Markdown uses the transcript's numbers. The site uses stable X IDs.
+        n = int(match[1])
+        if not 1 <= n <= len(posts):
+            raise ValueError(f"Missing transcript post {n}")
+        return f'href="#post-{posts[n - 1]["id"]}"'
 
     page = PAGE.read_text()
     for key, (title, body) in zip(keys, sections):
         title = html.escape(title.partition(" — ")[2] if key.isdigit() else title)
         content = markdown.markdown(body, extensions=["tables"])
         content = content.replace('href="../../../docs/', 'href="../../')
+        content = re.sub(r'href="README\.md#post-(\d+)"', post_link, content)
         if "<table>" in content:
             # Use the column headings as labels in the narrow-screen layout.
             labels = re.findall(r"<th>(.*?)</th>", content)
