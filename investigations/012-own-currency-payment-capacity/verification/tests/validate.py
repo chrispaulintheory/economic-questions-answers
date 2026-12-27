@@ -30,7 +30,7 @@ def audit():
                 assert 'depends on axioms:' in lines[0]
                 assert set(lines[0].split('[')[1].rstrip(']').split(', ')) <= {'propext','Classical.choice','Quot.sound'}
             count+=1
-    assert count==18
+    assert count==30
     checked=0
     for p in files():
         if p.suffix not in ('.md','.html','.js') or p.name=='original-prompt.txt':continue
@@ -39,7 +39,7 @@ def audit():
             if url.startswith(('http:','https:','#')) or "'+" in url:continue
             assert (p.parent/url.split('#')[0]).is_file(),(p,url)
             checked+=1
-    print(len(files()),'files, checksums, 18 axiom reports and',checked,'local references OK',flush=True)
+    print(len(files()),'files, checksums, 30 axiom reports and',checked,'local references OK',flush=True)
     with TemporaryDirectory() as td:
         temp=Path(td)
         for d in ('website','models/balance-sheets','verification/python'):(temp/d).mkdir(parents=True)

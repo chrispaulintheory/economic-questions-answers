@@ -15,7 +15,10 @@ if [ -n "${CHROME:-}" ]; then
   python3 verification/tests/browser.py "$CHROME"
 fi
 lean --version
-lean -DwarningAsError=true verification/lean/Capacity.lean
+lean_work=$(mktemp -d)
+trap 'rm -rf "$lean_work"' EXIT
+LEAN_PATH="$lean_work" lean -DwarningAsError=true -o "$lean_work/Capacity.olean" verification/lean/Capacity.lean
 lean -DwarningAsError=true verification/lean/Journal.lean
+LEAN_PATH="$lean_work" lean -DwarningAsError=true verification/lean/RuleChange.lean
 set +x
 echo 'Replay passed'

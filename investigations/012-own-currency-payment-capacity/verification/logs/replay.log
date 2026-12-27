@@ -30,13 +30,17 @@ F 1800 exact fixture comparisons
 B/E all 8 traces, both boundaries, reserve and supplier controls OK
 + '[' -n '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome' ']'
 + '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome' --version
-Google Chrome 159.0.8154.110 
+Google Chrome 159.0.8154.113 
 + python3 verification/tests/browser.py '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'
 390 PASS 120 checks at inner width 390
 1230 PASS 120 checks at inner width 1230
 + lean --version
 Lean (version 4.31.0, x86_64-apple-darwin24.6.0, commit 68218e876d2a38b1985b8590fff244a83c321783, Release)
-+ lean -DwarningAsError=true verification/lean/Capacity.lean
+++ mktemp -d
++ lean_work=/var/folders/7m/st0t39d522zgrj11fy8bxprr0000gq/T/tmp.LXUNDvQYZ1
++ trap 'rm -rf "$lean_work"' EXIT
++ LEAN_PATH=/var/folders/7m/st0t39d522zgrj11fy8bxprr0000gq/T/tmp.LXUNDvQYZ1
++ lean -DwarningAsError=true -o /var/folders/7m/st0t39d522zgrj11fy8bxprr0000gq/T/tmp.LXUNDvQYZ1/Capacity.olean verification/lean/Capacity.lean
 'Capacity.cutoff' depends on axioms: [propext, Quot.sound]
 'Capacity.leastFunds' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Capacity.edges' depends on axioms: [propext, Quot.sound]
@@ -56,5 +60,19 @@ Lean (version 4.31.0, x86_64-apple-darwin24.6.0, commit 68218e876d2a38b1985b8590
 'Journal.consolidated' depends on axioms: [propext, Quot.sound]
 'Journal.noCommonLimit' does not depend on any axioms
 'Journal.rollover' depends on axioms: [propext, Classical.choice, Quot.sound]
++ LEAN_PATH=/var/folders/7m/st0t39d522zgrj11fy8bxprr0000gq/T/tmp.LXUNDvQYZ1
++ lean -DwarningAsError=true verification/lean/RuleChange.lean
+'RuleChange.fewerVetoes' does not depend on any axioms
+'RuleChange.vetoMatters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RuleChange.notSufficient' depends on axioms: [propext, Quot.sound]
+'RuleChange.notNecessary' depends on axioms: [propext, Quot.sound]
+'RuleChange.capBinds' depends on axioms: [propext]
+'RuleChange.vetoWitness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RuleChange.canPay_iff_feasible' depends on axioms: [propext, Quot.sound]
+'RuleChange.cappedIssues' does not depend on any axioms
+'RuleChange.cappedBooks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RuleChange.cappedAdvanceBound' does not depend on any axioms
+'RuleChange.execute_iff_canPay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RuleChange.balancedVetoExecution' depends on axioms: [propext, Classical.choice, Quot.sound]
 + set +x
 Replay passed

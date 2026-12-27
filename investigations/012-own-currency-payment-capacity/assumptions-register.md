@@ -1,6 +1,6 @@
 # ASM-012 • premises, alternatives and tests
 
-Revision 1, 19 December 2026. Read with [translations](audits/translation-ledger.md) and [operating evidence](audits/institutional-audit.md). Each row is a premise within its specified model. None is promoted to an empirical regularity.
+Revision 2, 27 December 2026 (extends Revision 1, 19 December 2026, with `ASM-012-13`). Read with [translations](audits/translation-ledger.md) and [operating evidence](audits/institutional-audit.md). Each row is a premise within its specified model. None is promoted to an empirical regularity.
 
 | ID | Premise and kind | Role, removal or alternative | Observable test |
 |---|---|---|---|
@@ -16,5 +16,6 @@ Revision 1, 19 December 2026. Read with [translations](audits/translation-ledger
 | ASM-012-10 | Hidden independent decisions before deadline. Information | Existence need not imply guarantee. Observed commitment can restore it | Time-stamped bids and communications |
 | ASM-012-11 | Renewable support, no terminal cap and continuation invariant. Dynamic | Sufficient for stated example. An exhausted line breaks induction. Not a welfare criterion | Future mandates, refinancing terms and resource evidence remain open |
 | ASM-012-12 | Exogenous prices, conversion assets, borrowing cost. Illustrative | Conditional accounting comparisons only. Endogenizing requires behavior and market model | Actual redemption rights, FX book and price series, scope of 008–010 |
+| ASM-012-13 | Exogenous consent schedule `answer`, unanimity over finite `required`, single statutory ceiling `cap`, ceteris paribus invariance across veto sets, single advance-facility menu (Rev. 2). Institutional, mathematical and behavioral | Drives `RuleChange.fewerVetoes`, `vetoMatters`, `execute_iff_canPay`. Endogenous legislative bargaining, market reactions, qualified-majority rules, sequential additive lags, or non-advance channels (Art. 128(2) TFEU coin volume, 31 U.S.C. §5111) alter scope | Inspect statutory/treaty amendment procedures, vote rules, caps (U2, U12, U13, E1), legislative calendars and market responses |
 
 A forward legislative cure requires an actor authorized to propose, enact, implement and fund before execution. Relaxing this timing assumption adds no route at the original deadline.

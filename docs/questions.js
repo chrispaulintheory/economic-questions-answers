@@ -4,13 +4,13 @@
 window.ECONOMIC_QUESTIONS = [
   {
     slug: "sovereign-payment-capacity",
-    question: "Can a currency-issuing government be forced into nominal insolvency?",
-    answer: "Not necessarily. Losing private bond buyers alone cannot force payment failure when the Treasury has timely, unrestricted access to its own currency.",
-    verdict: "Conditional result",
+    question: "Why didn't America hit Mitt Romney's Greece-like wall?",
+    answer: "Because the United States is a currency issuer, not a currency user. Romney treated U.S. dollar debt like Greek euro debt, ignoring Fed open-market liquidity, primary dealer bidding, and unilateral Congressional rule control.",
+    verdict: "Currency issuer vs. user",
     topic: "Money & banking",
-    tags: ["Sovereign debt", "Treasury financing", "Monetary sovereignty"],
-    methods: ["Lean 4", "Historical data", "Interactive experiments"],
-    caseStudy: "Mitt Romney’s 2011 Greece-like crisis warning",
-    published: "2026-12-20"
+    tags: ["Sovereign debt", "Currency issuer", "Treasury financing", "Monetary sovereignty"],
+    methods: ["Single Lean 4 proof", "2011 US law & Treasury data", "ECB OMT evidence", "Interactive lab"],
+    caseStudy: "Mitt Romney’s 2011–2012 Greece-like wall warning",
+    published: "2026-12-27"
   }
 ];
