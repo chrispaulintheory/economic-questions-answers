@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Why Mitt Romney's 2011 Greece-like wall prediction failed: he treated the United States as a currency user instead of a currency issuer. Formalized in a single Lean 4 proof and tested against 2011 US law, Treasury data, and ECB OMT evidence.">
+<meta name="description" content="Mitt Romney's 2011 Greece-like wall warning failed because he treated the U.S. as a currency user instead of a currency issuer. Tested across 1,608 Treasury auctions, QE3's end, China's $221.9B drawdown, and a single Lean 4 proof.">
 <title>Why America didn't hit Romney's Greece-like wall | Economic Questions &amp; Answers</title>
 <style>
 :root{color-scheme:light;--ink:#182b3a;--muted:#51636c;--paper:#fbfaf7;--white:#fff;--line:#d9e0df;--navy:#112d40;--teal:#08796c;--teal-bg:#e7f4ef;--red:#a2392d;--red-bg:#fbece7;--gold:#d6ae66;--blue:#4d80a2;--slate:#8496a0;--shadow:0 12px 35px #182b3a0b}
@@ -11,6 +11,9 @@
 @media(max-width:850px){.navlinks{gap:12px}.wrap{padding-inline:22px}.lab-layout,.hist-grid{grid-template-columns:1fr}.lab-inner{padding:20px}.hero{padding-top:52px}.section{padding:52px 0}}
 @media(max-width:570px){.topbar{position:static}.nav{min-height:58px;flex-wrap:wrap;padding-block:12px;gap:4px}.navlinks{width:100%;justify-content:flex-start;gap:8px 14px;flex-wrap:wrap}.navlinks a{font-size:.8rem}.wrap{padding-inline:17px}.hero{padding-top:36px;padding-bottom:28px}h1{font-size:2.45rem}.quote{padding-left:15px;font-size:1.2rem}.attribution{padding-left:18px}.timeline{grid-template-columns:1fr;gap:12px}.timeline div{padding-left:12px}.section{padding:44px 0}.compare,.history-ledger,.proof-grid{grid-template-columns:1fr}.panel,.ledger{padding:18px}.lab-head{padding:16px;align-items:flex-start}.lab-inner{padding:16px}.metrics{grid-template-columns:1fr 1fr}.metric:last-child{grid-column:1/-1}.hero-actions>.btn{flex:1}.formula{padding:12px;font-size:1.1rem}.range-steps button{padding:9px 7px}.footerflex{display:block}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+.lab-layout>*,.proof-grid>*,.hist-grid>*,.history-ledger>*{min-width:0}
+h2,code:not(pre code),summary,.ledger,.metric,.sources{overflow-wrap:anywhere}
+@media(max-width:600px){#outcome .hist-row{grid-template-columns:minmax(0,1.6fr) 1fr 52px!important;gap:6px}.controls-inline .field{min-width:0;flex-basis:100%}}
 </style>
 </head>
 <body>
@@ -21,7 +24,7 @@
 <h1>Why America didn't hit Romney's Greece-like wall</h1>
 <blockquote class="quote">“I think we hit a Greece-like wall. I think before the end of his second term, if he were reelected, there's a very high risk that we would hit a financial crisis that Greece or Italy have faced.”</blockquote>
 <p class="attribution"><b>Mitt Romney</b> &nbsp;·&nbsp; Interview with Bill O'Reilly, Fox News, Dec. 19, 2011 (<a href="https://moslereconomics.com/2011/12/21/romney-us-could-face-financial-crisis-like-greece-italy-if-obama-is-reelected/">Dec. 20 report</a>, excerpted by Warren Mosler).</p>
-<p class="lead"><strong>Romney made that prediction because he did not know the difference between a currency issuer and a currency user.</strong> He treated United States federal debt as if it worked like Greece's debt—as if the U.S. could run out of dollars or suffer a failed Treasury auction once foreign lenders stopped lending. Obama won reelection, his second term ended with 10-year Treasury yields between 1.37% and 3.04%, and the Greece-like wall never came because the United States issues the dollar.</p>
+<p class="lead"><strong>Romney made that prediction because he did not know the difference between a currency issuer and a currency user.</strong> He treated United States federal debt as if it worked like Greece's debt—as if America could run out of dollars or suffer a failed Treasury auction when foreign lenders stepped back. The U.S. issues the dollars it owes; Greece cannot issue euros on its own. Across 1,608 Treasury auctions from 2011–2016—including all 584 after the Fed ended net QE3 purchases—zero failed, and the next ten-year auction cleared at a slightly lower yield.</p>
 <div class="hero-actions"><a class="btn" href="#experiment">Test the mechanism yourself</a><a class="btn secondary" href="#outcome">See the US &amp; Eurozone evidence</a><a class="btn secondary" href="#proof">Read the single Lean 4 proof</a></div>
 <div class="timeline">
 <div><time datetime="2011-11-04">Nov. 4, 2011 · AFP Speech</time><p>“If we stay on the present course, we will face tomorrow what Greece, Italy, and Spain face today. But there is no nation big enough to bail us out.”</p></div>
@@ -32,62 +35,63 @@
 
 <section class="section" id="difference"><div class="wrap">
 <div class="eyebrow">The core mistake</div><h2>A currency issuer does not face a currency user's wall.</h2>
-<p class="section-lead">Greece's debt crisis was a currency-user crisis: Greece owed euros it could not legally create and depended on an outside central bank and EU treaty partners. The United States issues the floating U.S. dollar. Under actual 2011 law—even without automatic direct Fed loans to the Treasury—the U.S. had two layers of protection Greece did not have.</p>
+<p class="section-lead">The U.S. controls the supply of dollar reserves and the domestic laws governing access to them. Greece shares the euro with other countries. Its parliament cannot order the Eurosystem to finance a Greek deficit.</p>
 <div class="compare">
 <article class="panel"><div class="country">United States</div><p class="small">Currency issuer · Floating U.S. dollar (USD)</p>
-<p class="fact-line"><span>1. Standing issuer machinery (2011 law)</span>Although direct Fed-to-Treasury purchases expired in 1981 (Federal Reserve Act §14(b)), the Fed held unlimited statutory authority to buy Treasuries in the open market (QE, Operation Twist), automatically rolled over SOMA holdings, set the policy rate at 0–0.25%, and provided liquidity to the <strong>21 primary dealers</strong> expected by the NY Fed to bid for at least their pro-rata share in every Treasury auction.</p>
-<p class="fact-line"><span>2. Unilateral rule sovereignty</span>Every restriction on U.S. dollar financing—both the debt ceiling (31 U.S.C. §3101) and §14(b)'s open-market restriction—is a domestic statute that Congress can amend on its own without foreign or treaty approval.</p>
-<p class="fact-line"><span>Result</span>Foreigners refusing to lend dollars cannot force a U.S. funding wall or failed auction. The U.S. never needs a foreign country to “bail us out” in dollars.</p>
+<p class="fact-line"><span>1. How dollars reach Treasury</span>The Fed creates reserves and can trade Treasuries in the open market. When buyers settle new issues, banks transfer reserves into Treasury’s account. The New York Fed expected each primary dealer to bid for at least its pro rata share at reasonable prices in every auction. Its October 31, 2011 list names 21 dealers.</p>
+<p class="fact-line"><span>2. Who can change the rules</span>U.S. lawmakers can change the debt limit or authorize direct advances through domestic legislation. No foreign government has a veto. The change must take effect in time to pay the bill.</p>
+<p class="fact-line"><span>Result</span>No particular foreign lender is indispensable to dollar issuance. The price buyers demand can still change.</p>
 </article>
 <article class="panel"><div class="country">Greece (and Eurozone)</div><p class="small">Currency user · Shared euro (EUR)</p>
-<p class="fact-line"><span>1. No sovereign central bank of its own</span>Greece gave up the drachma for the euro. Neither the Greek Treasury nor the Bank of Greece can unilaterally create spendable euros to backstop Greek bonds or banks.</p>
-<p class="fact-line"><span>2. External treaty veto (TFEU Art. 123)</span>EU Treaty Article 123 prohibits direct Eurosystem credit to governments. Greece cannot change that rule on its own; amending it requires unanimity across EU Member States.</p>
-<p class="fact-line"><span>Result</span>When private buyers fled in 2010–2012, Greece faced a real financing wall and external IMF/EU bailout conditionality—until the euro's actual currency issuer (the ECB) stepped in via OMT in summer 2012.</p>
+<p class="fact-line"><span>1. No unilateral power to issue euros</span>Greece gave up the drachma for the euro. Neither the Greek Treasury nor the Bank of Greece can unilaterally create spendable euros to backstop Greek bonds or banks.</p>
+<p class="fact-line"><span>2. External treaty veto (TFEU Art. 123)</span>EU Treaty Article 123 prohibits direct Eurosystem credit to governments. Greece cannot change that rule on its own.</p>
+<p class="fact-line"><span>Result</span>Greece needed conditional external assistance when it lost market access. The ECB’s later OMT announcement concerned conditional secondary-market purchases. It gave Greece no direct credit line.</p>
 </article>
 </div>
-<div class="callout"><p><strong>Why Romney's May 17, 2012 quote settles the diagnosis.</strong> Romney didn't just worry loosely about inflation or high deficits—he explicitly treated U.S. federal borrowing as dependent on foreign lenders (“The Chinese aren't loaning us anymore… once [the Fed stops buying], we're going to have a failed Treasury auction”) and called Fed buying “made up money.” That is textbook currency-user reasoning applied to a currency issuer.</p></div>
-<p class="footnote">Primary legal sources: <a href="https://www.federalreserve.gov/aboutthefed/section14.htm">Federal Reserve Act §14(b) (12 U.S.C. §355)</a>; <a href="https://www.newyorkfed.org/markets/primarydealers">NY Fed Primary Dealer Operating Policy</a>; <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:12008E123">TFEU Article 123</a>; <a href="https://www.motherjones.com/politics/2012/09/full-transcript-mitt-romney-secret-video/">May 17, 2012 Boca Raton verbatim transcript</a>.</p>
+<div class="callout"><p><strong>What would we see if the warning were right?</strong> Once the Fed stopped increasing its holdings, Treasury would struggle to sell its debt and yields would jump. The <a href="#outcome">auction results</a> let us check both predictions directly.</p></div>
+<p class="footnote">Sources include <a href="https://www.federalreserve.gov/aboutthefed/section14.htm">Federal Reserve Act §14(b) (12 U.S.C. §355)</a>; <a href="https://www.newyorkfed.org/markets/pridealers_policies_100111.html">NY Fed operating policy (Jan. 11, 2010, §I)</a>, <a href="https://www.newyorkfed.org/newsevents/news/markets/2011/an111031a.html">21-dealer list (Oct. 31, 2011)</a>; <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:12008E123">TFEU Article 123</a>; <a href="https://www.motherjones.com/politics/2012/09/full-transcript-mitt-romney-secret-video/">May 17, 2012 Boca Raton verbatim transcript</a>.</p>
 </div></section>
 
 <section class="section" id="experiment"><div class="wrap">
-<div class="eyebrow">Interactive double-entry lab</div><h2>Test the actual 2011 U.S. mechanism vs. Greece's wall.</h2>
-<p class="section-lead">This interactive ledger mirrors our single Lean 4 proof (<code>CurrencyIssuerVsUser.lean</code>). Start with 20 in Treasury cash and a 100 bill due. Test how the 2011 U.S. clears the bill <em>even with direct Fed lending banned</em>, what happens if every private buyer vanishes, and why Greece hits a wall unless the outside issuer steps in.</p>
+<div class="eyebrow">Interactive double-entry lab</div><h2>Test how each government can pay.</h2>
+<p class="section-lead">Start with 20 in Treasury cash and a bill of 100. The U.S. example assumes the central bank supplies enough reserves and buyers take any amount they can settle at par. Try the Greece preset, turn buyers back on, then move opening reserves from 79 to 80.</p>
 <div class="lab">
 <div class="lab-head"><div><h3>Balanced double-entry payment simulator</h3><p class="small">Every path preserves all four accounting equations across Treasury, Central Bank, Banks/Dealers, and Payee.</p></div><button class="btn secondary" id="reset-main">Reset to 2011 U.S.</button></div>
 <div class="lab-inner">
 <div class="preset-row" id="regime-presets" role="group" aria-label="Institutional presets">
-<button class="btn secondary" data-preset="us2011" aria-pressed="true">1 · 2011 U.S. Standing Law</button>
+<button class="btn secondary" data-preset="us2011" aria-pressed="true">1 · 2011 U.S. model</button>
 <button class="btn secondary" data-preset="usFallback" aria-pressed="false">2 · U.S. Fallback (No Buyers)</button>
 <button class="btn secondary" data-preset="greece" aria-pressed="false">3 · Greece Wall (Art. 123)</button>
-<button class="btn secondary" data-preset="omt" aria-pressed="false">4 · ECB / OMT Rescue</button>
+<button class="btn secondary" data-preset="omt" aria-pressed="false">4 · Hypothetical joint approval</button>
 <button class="btn secondary" data-preset="lateCongress" aria-pressed="false">5 · Self-Imposed Delay</button>
 </div>
 <div class="lab-layout">
 <div class="controls">
 <div class="field"><div class="field-top"><label for="cash">Opening Treasury cash (TGA)</label><output id="cash-val" for="cash">20</output></div><input class="range" id="cash" type="range" min="0" max="150" step="5" value="20"></div>
 <div class="field"><div class="field-top"><label for="bill">Payment due</label><output id="bill-val" for="bill">100</output></div><input class="range" id="bill" type="range" min="0" max="150" step="5" value="100"></div>
+<div class="field"><div class="field-top"><label for="r0">Opening bank reserves</label><output id="r0-val" for="r0">0</output></div><input class="range" id="r0" type="range" min="0" max="150" step="1" value="0"></div>
 <fieldset><legend>Monetary &amp; market channels</legend>
 <label class="choice"><input type="checkbox" id="canReserves" checked> Sovereign central bank creates reserves</label>
-<label class="choice"><input type="checkbox" id="dealersActive" checked> Primary dealers active (buy bonds)</label>
+<label class="choice"><input type="checkbox" id="dealersActive" checked> Willing buyers can settle at par</label>
 </fieldset>
-<fieldset><legend>Direct advance rule-change governance</legend>
+<fieldset><legend>Who must approve direct advances?</legend>
 <label class="choice"><input type="checkbox" id="homeConsent"> Domestic authority consents on time</label>
-<label class="choice"><input type="checkbox" id="externalVeto"> External treaty veto required (Art. 123)</label>
+<label class="choice"><input type="checkbox" id="externalVeto"> External approval required</label>
 <label class="choice"><input type="checkbox" id="externalConsent"> External authority consents on time</label>
 </fieldset>
 <div class="field"><div class="field-top"><label for="cap">Statutory direct-advance cap</label><output id="cap-val" for="cap">0</output></div><input class="range" id="cap" type="range" min="0" max="150" step="5" value="0"></div>
 </div>
 <div>
-<div class="verdict" id="main-verdict" aria-live="polite"><span class="status" id="main-status">Payment cleared</span><h3 id="verdict-title">2011 U.S. clears the bill without direct Fed loans.</h3><p id="verdict-text"></p></div>
+<div class="verdict" id="main-verdict" aria-live="polite"><span class="status" id="main-status">Payment cleared</span><h3 id="verdict-title">U.S. model clears the bill without direct Fed loans.</h3><p id="verdict-text"></p></div>
 <h3>Execution trace</h3>
 <ol class="steps-list" id="exec-steps"></ol>
 <div class="scroll-table"><table class="schedule"><thead><tr><th scope="col">Balance-sheet line</th><th scope="col">Opening</th><th scope="col">Closing</th></tr></thead><tbody id="book-rows"></tbody></table></div>
 <p class="bal-ok" id="bal-check">All 4 double-entry conservation equations hold.</p>
-<div class="formula" id="main-equation">CanExecute ↔ p ≤ b ∨ (Issuer ∧ Dealers) ∨ (Adopted ∧ p ≤ b + cap)<small id="main-eq-note"></small></div>
+<div class="formula" id="main-equation">Payment requires cash + sale proceeds + authorized advance ≥ bill<small id="main-eq-note"></small></div>
 </div>
 </div>
 </div></div>
-<p class="footnote">Notice two key facts proved in Lean: (1) Under 2011 U.S. law (Preset 1), <code>cap = 0</code> (direct Fed lending banned), yet Fed reserve creation + active primary dealers clear any finite bill; (2) Uncheck “Primary dealers active” while keeping <code>cap = 0</code>—bank reserves alone do <em>not</em> credit Treasury's account until either dealers transmit them or Congress authorizes direct access (Preset 2).</p>
+<p class="footnote">Opening reserves have matching bank borrowing outstanding beyond the deadline. Issuing reserves alone leaves Treasury cash unchanged. The direct advance presets assume a law has taken effect and the facility is ready to use. The external approval example is hypothetical.</p>
 </div></section>
 
 <section class="section" id="timing"><div class="wrap">
@@ -107,8 +111,8 @@
 </div></section>
 
 <section class="section" id="evidence"><div class="wrap">
-<div class="eyebrow">2011 Treasury data</div><h2>What happens only if you strip away the U.S.'s issuer machinery?</h2>
-<p class="section-lead">Across 241 actual U.S. Daily Treasury Statements in 2011 (Jan. 3 – Dec. 15), we test a pure hypothetical: remove cash debt-issue receipts while holding every other flow fixed and pretending the Fed and primary dealers do nothing. This measures raw cash turnover—and shows why the actual U.S. auction architecture mattered.</p>
+<div class="eyebrow">2011 Treasury data</div><h2>How much did Treasury rely on daily security sales?</h2>
+<p class="section-lead">For each of 241 reporting dates from January 3 through December 15, remove some or all cash issue receipts. Keep opening cash and every other flow fixed. This measures the amount that would need replacing by day’s end.</p>
 <div class="hist-grid">
 <div class="panel"><h3>Simulated negative closes if buyers vanish (241 dates)</h3><div class="hist-bars" id="hist-bars"></div><p class="small" style="margin:14px 0 0">Share of the day's cash issue receipts removed with zero replacement. At full removal, <strong>32</strong> dates also exceed an illustrative $50B cap.</p></div>
 <div class="panel hist-detail"><div class="small">Largest hypothetical day-end gap (100% removal)</div><div class="large-stat">$110.096B</div><p style="margin:10px 0">March 31, 2011</p><p class="small">Cash issue receipts ($221.299B) minus closing balance ($111.203B).</p><a href="https://fiscaldata.treasury.gov/static-data/published-reports/dts/DailyTreasuryStatement_20110331.pdf">View March 31, 2011 DTS</a></div>
@@ -118,17 +122,25 @@
 <div class="metrics"><div class="metric"><span>Negative closing balances</span><strong id="stress-count">56</strong><span>out of 241 dates</span></div><div class="metric"><span>Median positive gap</span><strong id="stress-median">$56.84B</strong><span>Positive-gap dates only</span></div><div class="metric"><span>Largest day-end gap</span><strong id="stress-max">$110.10B</strong><span>March 31, 2011</span></div></div><p class="small" id="stress-explain" aria-live="polite"></p>
 </div></div>
 <h3 style="margin-top:34px">Hypothetical vs. reality: December 13–15, 2011</h3>
-<p>Four days before Romney's O'Reilly interview, the Treasury held a reopened 10-year note auction (Dec. 13, settling Dec. 15). Compare the “no buyers” thought experiment against the actual auction sheet:</p>
+<p>Treasury auctioned a reopened ten-year note on December 13. It settled on December 15, four days before the O’Reilly interview.</p>
 <div class="history-ledger">
-<article class="ledger"><h3>Hypothetical: treat U.S. as a user with zero buyers</h3><p class="equation">$106.625B − $192.882B</p><div class="large-stat negative">−$86.257B</div><p class="small">If every debt-issue receipt vanished on Dec. 15 with no replacement, Treasury cash would fall $86.257B short (dropping the Dec. 13 note alone leaves ≈$85.628B positive).</p></article>
-<article class="ledger"><h3>Actual Dec. 13, 2011 auction (CUSIP 912828RR3)</h3><p class="equation">$74.207B bid for $21.000B offered</p><div class="large-stat positive">3.53× cover · 2.02%</div><p class="small"><strong>Primary dealers alone tendered $46.192B</strong> (2.2× the entire offering), and the Fed's SOMA automatically rolled over <strong>$768.6M</strong> noncompetitively—the currency-issuer machinery operating normally.</p></article>
+<article class="ledger"><h3>Remove all issue receipts without replacement</h3><p class="equation">$106.625B − $192.882B</p><div class="large-stat negative">−$86.257B</div><p class="small">If every debt-issue receipt vanished on Dec. 15 with no replacement, Treasury cash would fall $86.257B short (dropping the Dec. 13 note alone leaves ≈$85.628B positive).</p></article>
+<article class="ledger"><h3>Actual Dec. 13, 2011 auction (CUSIP 912828RR3)</h3><p class="equation">$74.207B bid for $21.000B offered</p><div class="large-stat positive">3.53× cover · 2.02%</div><p class="small"><strong>Primary dealers alone tendered $46.192B</strong> (2.2× the entire offering), and the Fed's SOMA received <strong>$768.6M</strong> as a separate noncompetitive rollover.</p></article>
 </div>
 <p class="footnote">Sources: <a href="https://fiscaldata.treasury.gov/static-data/published-reports/dts/DailyTreasuryStatement_20111215.pdf">Daily Treasury Statement, Dec. 15, 2011</a>; <a href="https://www.treasurydirect.gov/instit/annceresult/press/preanre/2012/R_20111213_3.pdf">Treasury Auction Results, Dec. 13, 2011</a>.</p>
 </div></section>
 
 <section class="section" id="outcome"><div class="wrap">
-<div class="eyebrow">The real-world proof</div><h2>The U.S. never hit a wall—and Europe's wall broke when its currency issuer stepped in.</h2>
-<p class="section-lead">Two clean empirical benchmarks confirm the issuer-vs.-user mechanism from opposite directions: U.S. borrowing costs stayed low throughout Obama's entire second term, while stressed Eurozone currency users saw yields plunge the moment the ECB committed its currency-issuing power via OMT—without buying a single euro of bonds under the program.</p>
+<div class="eyebrow">Two tests of the May 2012 warning</div><h2>Treasury kept selling debt after QE3 ended.</h2>
+<p class="section-lead">All 1,608 <a href="https://www.treasurydirect.gov/auctions/auction-query/">reported auctions</a> in 2011–16 filled their public offerings excluding Fed rollovers. Dealers collectively tendered more than the offering every time. Their lowest ratio of bids to the offering was 1.50× across 72 nominal ten-year sales and 2.25× across 1,068 bills.</p>
+<div class="panel" style="margin-bottom:24px"><h3>Did an auction fail when QE3 ended?</h3>
+<div class="scroll-table"><table class="schedule"><thead><tr><th>Ten-year auction</th><th>Stop yield</th><th>Bid to cover</th><th>Dealer bids / offer</th></tr></thead><tbody>
+<tr><td>July 13, 2011</td><td>2.918%</td><td>3.17</td><td>2.10×</td></tr>
+<tr><td>Aug. 10, after downgrade</td><td>2.140%</td><td>3.22</td><td>1.93×</td></tr>
+<tr><td>Oct. 8, 2014</td><td>2.381%</td><td>2.52</td><td>1.87×</td></tr>
+<tr><td>Nov. 12, after QE3</td><td>2.365%</td><td>2.52</td><td>1.76×</td></tr></tbody></table></div>
+<p>The <a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20141029a.htm">October 29 decision</a> ended net purchases and retained rollovers. All 26 subsequent ten-year auctions through 2016 filled. Their yields averaged 2.014% and reached 2.485% in December 2016. Even that rise came with full coverage.</p>
+<h3>What happened when foreign holdings fell?</h3><p><a href="https://ticdata.treasury.gov/Publish/mfhhis01.csv">Treasury’s monthly holdings estimates</a> show mainland China down $187.7 billion and Russia down $6.0 billion in 2016. All 266 auctions filled. A resale between investors changes who holds the bond and who holds the dollars. It leaves Treasury’s account untouched. Holdings alone cannot identify sales or bids.</p></div>
 
 <div class="panel" style="margin-bottom:24px"><h3>1 · Ten-year borrowing-rate benchmarks (U.S. 2013–2017 vs. Italy Nov. 2011)</h3>
 <div class="hist-row" style="grid-template-columns:165px 1fr 64px;margin:14px 0"><span>U.S. minimum (Jul 2016)</span><div class="hist-track"><div class="hist-fill" style="width:17.125%;background:#08796c"></div></div><b>1.37%</b></div>
@@ -136,34 +148,49 @@
 <div class="hist-row" style="grid-template-columns:165px 1fr 64px;margin:14px 0"><span>Italy · Nov 29, 2011 sale</span><div class="hist-track"><div class="hist-fill" style="width:94.5%;background:#a2392d"></div></div><b>7.56%</b></div>
 <p class="small" style="margin-bottom:0">U.S. 10-year Treasury par yields across all 1,000 trading days of Obama's second term (Jan. 20, 2013 – Jan. 19, 2017; closing at 2.47%). Italy's Nov. 29, 2011 10-year BTP auction cleared at 7.56% (with 3-year yields at 7.89%).</p></div>
 
-<div class="panel"><h3>2 · The Eurozone natural experiment: ECB OMT announcements (ECB Working Paper 1707, Table 1)</h3>
-<p class="small">Italy and Spain were currency users facing a Greece-like funding wall in 2012. Across the three OMT announcements—Mario Draghi's July 26 “whatever it takes” speech, the August 2 Governing Council mandate, and the September 6 technical launch—two-day sovereign yield changes show peripheral 2-year yields collapsing by ~200 basis points while <strong>€0 was ever spent under OMT</strong>.</p>
+<div class="panel"><h3>2 · The Eurozone comparison · ECB OMT announcements (ECB Working Paper 1707, Table 1)</h3>
+<p class="small">Across three two-day announcement windows, Italian and Spanish two-year yields fell about two percentage points. German and French yields moved little. The ECB described <a href="https://www.ecb.europa.eu/press/pr/date/2012/html/pr120906_1.en.html">OMT as conditional purchases in secondary markets</a>. These observations concern announcements, not loans to Greece.</p>
 <div class="scroll-table"><table class="schedule"><thead><tr><th scope="col">2-year sovereign bond<br>(basis points, 2-day windows)</th><th scope="col">Jul 26–27<br>Whatever it takes</th><th scope="col">Aug 2–3<br>Governing Council*</th><th scope="col">Sep 6–7<br>OMT launch</th><th scope="col">Total<br>(Classical)</th><th scope="col">Total<br>(Controlled)</th></tr></thead><tbody>
 <tr><td>Italy (2Y)</td><td>−107</td><td>−69</td><td>−24</td><td class="positive"><strong>−199***</strong></td><td class="positive"><strong>−175***</strong></td></tr>
 <tr><td>Spain (2Y)</td><td>−120</td><td>−87</td><td>−27</td><td class="positive"><strong>−234***</strong></td><td class="positive"><strong>−209***</strong></td></tr>
 <tr><td>Germany (2Y)</td><td>+1</td><td>+3</td><td>+5</td><td>+8</td><td>+7</td></tr>
 <tr><td>France (2Y)</td><td>−11</td><td>+3</td><td>+6</td><td>−4</td><td>−5</td></tr>
 </tbody></table></div>
-<p class="small" style="margin:12px 0 0">*Note on August 2, 2012: during the narrow intraday press-conference window, markets briefly sold off (+19.15 bp IT 2Y, +12.50 bp ES 2Y in EA-MPD) on disappointment that purchases weren't immediate; over the full 2-day window (Aug. 2–3), 2-year yields reversed sharply (−69 bp IT, −87 bp ES) once markets absorbed the ECB's short-end OMT mandate. “Controlled” regressions adjust for 151 concurrent macro news releases. *** p &lt; 0.01. Source: Altavilla, Giannone &amp; Lenza, <a href="https://www.ecb.europa.eu/pub/pdf/scpwps/ecbwp1707.pdf">ECB Working Paper 1707</a> (Aug. 2014), Table 1, p. 7.</p>
+<p class="small" style="margin:12px 0 0">* August 2–3 covers two days, including news after the press conference. Published totals can differ from the sum of rounded entries. Controlled estimates adjust for other news. *** p &lt; 0.01. Altavilla, Giannone &amp; Lenza, <a href="https://www.ecb.europa.eu/pub/pdf/scpwps/ecbwp1707.pdf">ECB Working Paper 1707</a>, Table 1, p. 8.</p>
 </div>
 </div></section>
 
 <section class="section proof" id="proof"><div class="wrap">
 <div class="eyebrow">Formal verification · One self-contained file</div><h2>The single Lean 4 proof: <code>CurrencyIssuerVsUser.lean</code></h2>
-<p class="section-lead">Instead of relying on a tautology or scattered toy games, one self-contained Lean 4.31.0 file (10 theorems, standard foundational axioms only, zero <code>sorry</code>) formally verifies the exact institutional contrast on balanced double-entry accounts.</p>
+<p class="section-lead">Lean checks which payments are possible under the specified rules. The code assumes willing buyers and uncapped bank credit when those switches are on. It does not derive dealer demand, prices or timely legislation.</p>
 <div class="proof-grid">
-<article class="panel"><h3>Exact payment condition (<code>canExecute_iff</code>)</h3><p>On balanced double-entry books (<code>books_balanced</code>), a bill <code>p</code> can be paid from opening cash <code>b</code> <strong>if and only if</strong>:</p><div class="formula">p ≤ b &nbsp;∨&nbsp; (Issuer ∧ Dealers) &nbsp;∨&nbsp; (Adopted ∧ p ≤ b + cap)</div><p class="small"><code>us_clears_under_2011_law</code> proves that even with direct Fed lending banned (<code>cap = 0</code>), the 2011 U.S. channel (Fed reserve creation + active primary dealers) clears <em>every</em> finite dollar bill <code>p</code>.</p></article>
-<article class="panel"><h3>Issuer fallback vs. user wall</h3><p><code>issuer_fallback_vs_user_wall</code> proves that even if every private buyer vanishes (<code>dealersActive = false</code>), unilateral U.S. domestic legislation still clears 100 from 20 on balanced books, whereas Greece (no unilateral reserve creation + external EU treaty veto) hits an impassable wall.</p><p class="small"><code>reserves_alone_insufficient</code>, <code>veto_flips_outcome</code>, and <code>institutional_boundaries</code> also prove the honest limits: reserves alone don't credit TGA, a late legislature or binding statutory cap still fails, and timely external rescue (ECB/OMT) enables a user to pay.</p></article>
+<article class="panel"><h3>Exact payment condition (<code>canExecute_iff</code>)</h3><p>Starting with zero reserves, payment is possible exactly when one of these conditions holds.</p><div class="formula">p ≤ b &nbsp;∨&nbsp; (Issuer ∧ Dealers) &nbsp;∨&nbsp; (Adopted ∧ p ≤ b + cap)</div><p class="small">The U.S. example uses the middle route. With buyers absent, an effective domestic facility of 80 can close the gap between 20 and 100. Requiring outside consent can block that same facility.</p></article>
+<article class="panel"><h3>What if banks already hold reserves?</h3><p>With no new reserves or direct advance, <code>user_payment_iff</code> gives the exact payment boundary for an active market.</p><div class="formula">p ≤ b + r0</div><p class="small">Banks can use opening reserves r0 once before this single bill settles. With no buyers, only Treasury cash b is available. The mixed-financing simulation also allows a sale followed by a capped advance.</p></article>
 </div>
 <details><summary>Read the complete verified Lean 4 source (<code>CurrencyIssuerVsUser.lean</code>)</summary><pre><code>import Std
 set_option autoImplicit false
 
+/-!
+# Currency Issuer vs. Currency User — Single Self-Contained Lean 4 Formalization
+
+A one-bill model of a dollar issuer and a euro user. The U.S. can create dollar
+reserves and change domestic law without foreign approval. Greece cannot supply
+euros on its own authority or unilaterally change Article 123.
+
+The model assumes any size of liquidity credit when enabled, and willing buyers
+at par up to available reserves when active. These are permissions, not predictions
+about auctions. Only adoption is timed. Congress denotes completed domestic action.
+The original Path starts at zero reserves. FundedPath varies opening reserves.
+-/
+
 namespace CurrencyIssuerVsUser
 
+/-- Double-entry balance-sheet coordinates for Treasury, central bank, banking/dealer
+sector, and payee before and through settlement of a fixed domestic-currency bill `p`. -/
 structure Book where
   tga : Nat        -- Treasury General Account (spendable cash at central bank)
   reserves : Nat   -- Commercial bank / primary dealer reserve balances at central bank
-  cbCredit : Nat   -- Central bank open-market holdings / liquidity credit to banks
+  cbCredit : Nat   -- Central bank credit owed by the banking sector
   privDebt : Nat   -- Treasury securities purchased by primary dealers / private market
   directAdv : Nat  -- Direct central-bank advance to Treasury
   payeeDep : Nat   -- Final bank deposit credited to the payee
@@ -171,16 +198,26 @@ structure Book where
 
 def initial (b : Nat) : Book := ⟨b, 0, 0, 0, 0, 0, true⟩
 
+/-- All four double-entry conservation equations:
+1. Treasury cash + settled payment = opening cash + private bond proceeds + direct advance
+2. Central bank assets + opening Treasury cash = Treasury cash + bank reserves
+3. Bank/dealer assets (reserves + Treasury bonds) = central bank credit + payee deposits
+4. Payee deposit + remaining open claim = bill `p` -/
 def Balanced (s : Book) (p b : Nat) : Prop :=
   s.tga + s.payeeDep = b + s.privDebt + s.directAdv ∧
   s.cbCredit + s.directAdv + b = s.tga + s.reserves ∧
   s.reserves + s.privDebt = s.cbCredit + s.payeeDep ∧
   s.payeeDep + (if s.openClaim then p else 0) = p
 
+/-- Unanimous timely adoption of a direct-advance authorization by every required authority
+within remaining deadline slack `slack`. `answer a = some t` means actor `a` consents at
+time `t`; `none` means actor `a` never consents. -/
 def Adopted {Actor : Type} (required : List Actor) (answer : Actor → Option Nat)
     (slack : Nat) : Prop :=
   ∀ a ∈ required, ∃ t, answer a = some t ∧ t ≤ slack
 
+/-- Institutional regime separating currency-issuance powers, dealer intermediation,
+and legal authority over direct central-bank advances. -/
 structure Regime (Actor : Type) where
   canCreateReserves : Bool
   dealersActive : Bool
@@ -189,20 +226,29 @@ structure Regime (Actor : Type) where
   slack : Nat
   cap : Nat
 
+/-- Executable double-entry payment transitions under regime `r`. -/
 inductive Step {Actor : Type} (r : Regime Actor) (p : Nat) : Book → Book → Prop where
+  /-- Central bank injects `n` units of reserves against bank borrowing.
+  Leaves Treasury's `tga` unchanged. -/
   | cbInject (s : Book) (n : Nat) (issuer : r.canCreateReserves = true) :
       Step r p s { s with reserves := s.reserves + n, cbCredit := s.cbCredit + n }
+  /-- Primary dealers / private investors purchase `n` units of Treasury securities using
+  existing bank reserves, crediting `tga` while the bill is open. -/
   | dealerBuy (s : Book) (n : Nat)
       (active : r.dealersActive = true)
       (pending : s.openClaim = true)
       (hasReserves : n ≤ s.reserves) :
       Step r p s { s with reserves := s.reserves - n, tga := s.tga + n, privDebt := s.privDebt + n }
+  /-- Direct central-bank advance of `n` units to Treasury, gated by timely legal adoption
+  and statutory cap `r.cap`. -/
   | directAdvance (s : Book) (n : Nat)
       (adopted : Adopted r.required r.answer r.slack)
       (capped : n ≤ r.cap)
       (fresh : s.directAdv = 0)
       (pending : s.openClaim = true) :
       Step r p s { s with tga := s.tga + n, directAdv := n }
+  /-- Treasury settles the full indivisible bill `p` from `tga`, transferring reserves to
+  the payee's bank and crediting the payee's deposit. -/
   | settle (s : Book)
       (pending : s.openClaim = true)
       (funds : p ≤ s.tga) :
@@ -220,52 +266,58 @@ def Paid (s : Book) (p : Nat) : Prop :=
 def CanExecute {Actor : Type} (r : Regime Actor) (b p : Nat) : Prop :=
   ∃ s, Path r p b s ∧ Paid s p
 
+/-- Every reachable state preserves all four double-entry accounting identities. -/
 theorem books_balanced {Actor : Type} {r : Regime Actor} {p b : Nat} {s : Book}
     (h : Path r p b s) : Balanced s p b := by
   induction h with
-  | start => simp [Balanced, initial]
-  | next _ st ih =>
+  | start =&gt; simp [Balanced, initial]
+  | next _ st ih =&gt;
     unfold Balanced at *
     cases st with
-    | cbInject _ _ => simp only; omega
-    | dealerBuy _ _ _ hasRes => simp only; omega
-    | directAdvance _ _ _ _ _ => simp only; omega
-    | settle pending funds =>
+    | cbInject _ _ =&gt; simp only; omega
+    | dealerBuy _ _ _ hasRes =&gt; simp only; omega
+    | directAdvance _ _ _ _ _ =&gt; simp only; omega
+    | settle pending funds =&gt;
       simp [pending] at ih ⊢
       omega
 
+/-- Any direct central-bank advance on a reachable path is either zero or backed by
+timely legal adoption and bounded by `r.cap`. -/
 theorem direct_advance_bound {Actor : Type} {r : Regime Actor} {p b : Nat} {s : Book}
     (h : Path r p b s) :
     s.directAdv = 0 ∨ (Adopted r.required r.answer r.slack ∧ s.directAdv ≤ r.cap) := by
   induction h with
-  | start => exact Or.inl rfl
-  | next _ st ih =>
+  | start =&gt; exact Or.inl rfl
+  | next _ st ih =&gt;
     cases st with
-    | cbInject => exact ih
-    | dealerBuy => exact ih
-    | directAdvance _ hAd hCap _ _ => exact Or.inr ⟨hAd, hCap⟩
-    | settle => exact ih
+    | cbInject =&gt; exact ih
+    | dealerBuy =&gt; exact ih
+    | directAdvance _ hAd hCap _ _ =&gt; exact Or.inr ⟨hAd, hCap⟩
+    | settle =&gt; exact ih
 
+/-- Without sovereign reserve creation, central-bank credit stays zero on every path. -/
 theorem no_cb_credit_without_issuer {Actor : Type} {r : Regime Actor} {p b : Nat} {s : Book}
     (hNo : r.canCreateReserves = false) (h : Path r p b s) : s.cbCredit = 0 := by
   induction h with
-  | start => rfl
-  | next _ st ih =>
+  | start =&gt; rfl
+  | next _ st ih =&gt;
     cases st with
-    | cbInject _ hi => simp [hNo] at hi
-    | dealerBuy => exact ih
-    | directAdvance => exact ih
-    | settle => exact ih
+    | cbInject _ hi =&gt; simp [hNo] at hi
+    | dealerBuy =&gt; exact ih
+    | directAdvance =&gt; exact ih
+    | settle =&gt; exact ih
 
+/-- Without both reserve creation and active dealers, no positive private bond proceeds
+can accumulate on a balanced path starting from zero initial bank reserves. -/
 theorem no_priv_debt_without_channel {Actor : Type} {r : Regime Actor} {p b : Nat} {s : Book}
     (hNo : ¬(r.canCreateReserves = true ∧ r.dealersActive = true))
     (h : Path r p b s) : s.privDebt = 0 := by
   induction h with
-  | start => rfl
-  | next path st ih =>
+  | start =&gt; rfl
+  | next path st ih =&gt;
     cases st with
-    | cbInject => exact ih
-    | dealerBuy n active pending hasRes =>
+    | cbInject =&gt; exact ih
+    | dealerBuy n active pending hasRes =&gt;
       have hNotIssuer : r.canCreateReserves = false := by
         cases hc : r.canCreateReserves
         · rfl
@@ -276,9 +328,14 @@ theorem no_priv_debt_without_channel {Actor : Type} {r : Regime Actor} {p b : Na
       simp [pending] at hBal
       have hn : n = 0 := by omega
       simp [ih, hn]
-    | directAdvance => exact ih
-    | settle => exact ih
+    | directAdvance =&gt; exact ih
+    | settle =&gt; exact ih
 
+/-- Exact necessary-and-sufficient characterization of balanced payment execution.
+A bill `p` can be paid from opening cash `b` if and only if:
+  (1) cash on hand suffices (`p ≤ b`), OR
+  (2) the issuer's central-bank liquidity + active dealer channel is open, OR
+  (3) direct central-bank advances are timely adopted with a cap covering the gap. -/
 theorem canExecute_iff {Actor : Type} (r : Regime Actor) (b p : Nat) :
     CanExecute r b p ↔
       p ≤ b ∨
@@ -316,20 +373,27 @@ theorem canExecute_iff {Actor : Type} (r : Regime Actor) (b p : Nat) :
       have s2 := Step.settle (r := r) (p := p) b1 rfl (by simp [b1]; omega)
       exact ⟨_, Path.next p1 s2, rfl, by simp [b1, initial]⟩
 
+/-- Bank reserves alone do not credit Treasury's account: if opening cash is short,
+private dealers are absent, and direct advances are unauthorized, even a sovereign
+currency issuer fails to pay under that standing rule. -/
 theorem reserves_alone_insufficient {Actor : Type} (r : Regime Actor) (b p : Nat)
-    (hShort : b < p) (hNoDealers : r.dealersActive = false)
+    (hShort : b &lt; p) (hNoDealers : r.dealersActive = false)
     (hNoDirect : ¬(Adopted r.required r.answer r.slack ∧ p ≤ b + r.cap)) :
     ¬CanExecute r b p := by
   rw [canExecute_iff]
   simp [hNoDealers, hNoDirect]
   omega
 
+/-- Exact external-veto characterization when private buyers have fled (`dealersActive = false`):
+removing an outside veto (`outsider :: inside` → `inside`) flips payment from impossible to
+possible if and only if cash is short, the facility cap covers the gap, domestic authorities
+consent in time, and the outsider does not. -/
 theorem veto_flips_outcome {Actor : Type}
     (canRes : Bool) (inside : List Actor) (outsider : Actor)
     (answer : Actor → Option Nat) (slack cap b p : Nat) :
     (CanExecute ⟨canRes, false, inside, answer, slack, cap⟩ b p ∧
      ¬CanExecute ⟨canRes, false, outsider :: inside, answer, slack, cap⟩ b p) ↔
-    b < p ∧ p ≤ b + cap ∧ Adopted inside answer slack ∧
+    b &lt; p ∧ p ≤ b + cap ∧ Adopted inside answer slack ∧
       ¬∃ t, answer outsider = some t ∧ t ≤ slack := by
   have split : Adopted (outsider :: inside) answer slack ↔
       (∃ t, answer outsider = some t ∧ t ≤ slack) ∧ Adopted inside answer slack := by
@@ -338,15 +402,17 @@ theorem veto_flips_outcome {Actor : Type}
   simp only [Bool.false_eq_true, and_false, false_or, split]
   constructor
   · rintro ⟨yes, no⟩
-    have hShort : b < p := Nat.lt_of_not_le fun h => no (Or.inl h)
+    have hShort : b &lt; p := Nat.lt_of_not_le fun h =&gt; no (Or.inl h)
     rcases yes with hCash | ⟨hIn, hCap⟩
     · omega
-    · exact ⟨hShort, hCap, hIn, fun hOut => no (Or.inr ⟨⟨hOut, hIn⟩, hCap⟩)⟩
+    · exact ⟨hShort, hCap, hIn, fun hOut =&gt; no (Or.inr ⟨⟨hOut, hIn⟩, hCap⟩)⟩
   · rintro ⟨hShort, hCap, hIn, hNoOut⟩
     refine ⟨Or.inr ⟨hIn, hCap⟩, ?_⟩
     rintro (hCash | ⟨⟨hOut, _⟩, _⟩)
     · omega
     · exact hNoOut hOut
+
+/-! ### Concrete Institutional Witnesses (2011 U.S. vs. Greece) -/
 
 def domesticOnlyAnswer (a : String) : Option Nat :=
   if a = "congress" then some 1 else none
@@ -354,22 +420,40 @@ def domesticOnlyAnswer (a : String) : Option Nat :=
 def externalRefusalAnswer (a : String) : Option Nat :=
   if a = "home" then some 1 else none
 
+/-- **2011 U.S. Standing Regime (Federal Reserve Act §14(b)):**
+Direct Fed-to-Treasury purchases are banned (`cap = 0`), but the Fed can create dollar
+reserves (`canCreateReserves = true`) and primary dealers intermediate auctions
+(`dealersActive = true`). -/
 def us2011Standing : Regime String :=
-  ⟨true, true, ["congress"], fun _ => none, 0, 0⟩
+  ⟨true, true, ["congress"], fun _ =&gt; none, 0, 0⟩
 
+/-- **U.S. Fallback Regime (Every Private Buyer Vanishes):**
+`dealersActive = false`, but Congress holds unilateral domestic authority (`["congress"]`)
+with no external treaty veto. -/
 def usFallbackNoBuyers : Regime String :=
   ⟨true, false, ["congress"], domesticOnlyAnswer, 1, 100⟩
 
+/-- **Greece Currency-User Regime (TFEU Art. 123):**
+No unilateral reserve creation (`canCreateReserves = false`), private buyers fled
+(`dealersActive = false`), and direct central-bank financing requires external treaty
+consent (`"eu_treaty"`) which is refused. -/
 def greeceUserWall : Regime String :=
   ⟨false, false, ["eu_treaty", "home"], externalRefusalAnswer, 1, 100⟩
 
+/-- **Theorem 1 (Stylized U.S. channel):** Even with direct Fed-to-Treasury lending
+banned (`cap = 0`), the assumed liquidity and purchase channel clears *every* finite dollar
+bill `p` from *any* opening cash `b` on balanced double-entry books. -/
 theorem us_clears_under_2011_law (b p : Nat) :
     CanExecute us2011Standing b p ∧
     (∀ s, Path us2011Standing p b s → Balanced s p b) := by
-  refine ⟨?_, fun _ hs => books_balanced hs⟩
+  refine ⟨?_, fun _ hs =&gt; books_balanced hs⟩
   rw [canExecute_iff]
   exact Or.inr (Or.inl ⟨rfl, rfl⟩)
 
+/-- **Theorem 2 (U.S. Fallback vs. Greece Wall):** Even if every private bond buyer and
+primary dealer vanishes (`dealersActive = false`), the model assumes timely U.S. action and pays a 100-unit bill
+from 20 opening cash via unilateral domestic legislation on balanced books, whereas
+Greece hits an impassable funding wall when external consent is refused. -/
 theorem issuer_fallback_vs_user_wall :
     (∃ s, Path usFallbackNoBuyers 100 20 s ∧ Paid s 100 ∧ Balanced s 100 20 ∧
       s.tga = 0 ∧ s.directAdv = 80 ∧ s.reserves = 100 ∧ s.payeeDep = 100) ∧
@@ -386,29 +470,128 @@ theorem issuer_fallback_vs_user_wall :
   have pDone := Path.next (Path.next Path.start s1)
     (Step.settle (r := usFallbackNoBuyers) (p := 100) _ rfl (by simp [initial]))
   refine ⟨⟨_, pDone, ⟨rfl, by simp [initial]⟩, books_balanced pDone,
-    by simp [initial], rfl, by simp [initial], by simp [initial]⟩, ?_, fun _ hs => books_balanced hs⟩
+    by simp [initial], rfl, by simp [initial], by simp [initial]⟩, ?_, fun _ hs =&gt; books_balanced hs⟩
   rw [canExecute_iff]
   simp [greeceUserWall, Adopted, externalRefusalAnswer]
 
+/-- **Theorem 3 (Honest Self-Imposed Limits &amp; External Rescue):**
+1. A domestic legislature that acts too late (`t = 2 &gt; slack = 1`) still misses the bill.
+2. A binding statutory cap (`cap = 5`, cf. the 1942–1981 $5B §14(b) cap) still fails an 80 gap.
+3. Timely authorization of a hypothetical direct facility enables payment. The legacy
+   actor label "ecb_omt" is an opaque name. Actual OMT concerns secondary markets. -/
 theorem institutional_boundaries :
-    ¬CanExecute ⟨true, false, ["congress"], fun _ => some 2, 1, 100⟩ 20 100 ∧
-    ¬CanExecute ⟨true, false, ([] : List String), fun _ => none, 0, 5⟩ 20 100 ∧
-    CanExecute ⟨false, false, ["ecb_omt", "home"], fun _ => some 1, 1, 100⟩ 20 100 := by
+    ¬CanExecute ⟨true, false, ["congress"], fun _ =&gt; some 2, 1, 100⟩ 20 100 ∧
+    ¬CanExecute ⟨true, false, ([] : List String), fun _ =&gt; none, 0, 5⟩ 20 100 ∧
+    CanExecute ⟨false, false, ["ecb_omt", "home"], fun _ =&gt; some 1, 1, 100⟩ 20 100 := by
   refine ⟨?_, ?_, ?_⟩
   · rw [canExecute_iff]; simp [Adopted]
   · rw [canExecute_iff]; simp [Adopted]
   · rw [canExecute_iff]; right; right; simp [Adopted]
 
-end CurrencyIssuerVsUser</code></pre><p class="small">Verified with Lean 4.31.0 (<code>lean -DwarningAsError=true CurrencyIssuerVsUser.lean</code>): all 10 theorems pass using only standard foundational axioms (<code>propext</code>, <code>Classical.choice</code>, <code>Quot.sound</code>).</p></details>
-<details><summary>What the Lean proof covers—and what stays outside it</summary><ul><li><strong>Proved:</strong> Nominal own-currency payment capacity, double-entry balance-sheet conservation, how the 2011 U.S. channel clears payments without direct Fed lending, why unilateral rule control defeats a Greece-style external veto, and why late domestic action or low caps still bind.</li><li><strong>Separate economic questions (not proved by nominal capacity alone):</strong> Inflation, exchange-rate movements, real resource constraints, and whether Congress chooses to cause a self-imposed political debt-ceiling default.</li></ul></details>
+/-! ### Opening bank reserves
+
+The opening asset r0 has matching legacy central-bank credit outstanding past settlement.
+Only the opening book changes. A single indivisible bill prevents recycling the payment
+itself into earlier purchases. An active buyer can take any amount it can settle. -/
+def funded (b r0 : Nat) : Book :=
+  { initial b with reserves := r0, cbCredit := r0 }
+
+inductive FundedPath {Actor : Type} (r : Regime Actor) (p b r0 : Nat) : Book → Prop where
+  | start : FundedPath r p b r0 (funded b r0)
+  | next {s t : Book} : FundedPath r p b r0 s → Step r p s t → FundedPath r p b r0 t
+
+def FundedPayment {Actor : Type} (r : Regime Actor) (b p r0 : Nat) : Prop :=
+  ∃ s, FundedPath r p b r0 s ∧ Paid s p
+
+/-- Accounting, available private funds and the original cap all hold on the same path. -/
+theorem funded_invariants {Actor : Type} {r : Regime Actor} {p b r0 : Nat} {s : Book}
+    (h : FundedPath r p b r0 s) :
+    Balanced s p b ∧ (r.canCreateReserves = false → s.cbCredit = r0) ∧
+    (r.dealersActive = false → s.privDebt = 0) ∧
+    (r.canCreateReserves = false → s.privDebt ≤ r0) ∧
+    (s.directAdv = 0 ∨ (Adopted r.required r.answer r.slack ∧ s.directAdv ≤ r.cap)) := by
+  induction h with
+  | start =&gt; simp [Balanced, funded, initial, Nat.add_comm]
+  | next _ st ih =&gt;
+    obtain ⟨bal, credit, inactive, limit, adv⟩ := ih
+    unfold Balanced at *
+    cases st with
+    | cbInject n issuer =&gt;
+      exact ⟨by simp only; omega, by simp [issuer], inactive, by simp [issuer], adv⟩
+    | dealerBuy n active pending enough =&gt;
+      refine ⟨by simp only; omega, credit, by simp [active], ?_, adv⟩
+      intro no
+      have := credit no
+      simp [pending] at bal
+      simp only
+      omega
+    | directAdvance n yes bound fresh pending =&gt;
+      exact ⟨by simp only; omega, credit, inactive, limit, Or.inr ⟨yes, bound⟩⟩
+    | settle pending enough =&gt;
+      exact ⟨by simp [pending] at bal ⊢; omega, credit, inactive, limit, adv⟩
+
+/-- Without new reserves or usable advances, only an active buyer can mobilize r0. -/
+theorem user_payment_iff {Actor : Type} (r : Regime Actor) (b p r0 : Nat)
+    (no : r.canCreateReserves = false)
+    (blocked : ¬Adopted r.required r.answer r.slack ∨ r.cap = 0) :
+    FundedPayment r b p r0 ↔ p ≤ b ∨ (r.dealersActive = true ∧ p ≤ b + r0) := by
+  constructor
+  · rintro ⟨s, path, _, dep⟩
+    obtain ⟨⟨cash, _⟩, _, inactive, limit, adv⟩ := funded_invariants path
+    have zero : s.directAdv = 0 := by
+      rcases adv with z | ⟨yes, bound⟩
+      · exact z
+      · have := blocked.resolve_left (fun noAd =&gt; noAd yes)
+        omega
+    cases active : r.dealersActive with
+    | false =&gt; have := inactive active; left; omega
+    | true =&gt; have := limit no; exact Or.inr ⟨rfl, by omega⟩
+  · rintro (enough | ⟨active, enough⟩)
+    · exact ⟨_, .next .start (.settle _ rfl enough), rfl, by simp [funded, initial]⟩
+    · have buy := Step.dealerBuy (r := r) (p := p) (funded b r0) (p - b) active rfl
+        (by simp [funded]; omega)
+      refine ⟨_, .next (.next .start buy) (.settle _ rfl ?_), rfl, ?_⟩
+      · simp [funded, initial]; omega
+      · simp [funded, initial]
+
+theorem reserve_boundary :
+    let user := { greeceUserWall with dealersActive := true }
+    ¬FundedPayment user 20 100 79 ∧ FundedPayment user 20 100 80 ∧
+    ¬FundedPayment greeceUserWall 20 100 80 := by
+  have refused : ¬Adopted greeceUserWall.required greeceUserWall.answer greeceUserWall.slack := by
+    simp [greeceUserWall, Adopted, externalRefusalAnswer]
+  intro userReg
+  rw [user_payment_iff userReg 20 100 79 rfl (.inl refused),
+             user_payment_iff userReg 20 100 80 rfl (.inl refused),
+             user_payment_iff greeceUserWall 20 100 80 rfl (.inl refused)]
+  decide
+
+#print axioms funded_invariants
+#print axioms user_payment_iff
+#print axioms reserve_boundary
+
+#print axioms books_balanced
+#print axioms direct_advance_bound
+#print axioms no_cb_credit_without_issuer
+#print axioms no_priv_debt_without_channel
+#print axioms canExecute_iff
+#print axioms reserves_alone_insufficient
+#print axioms veto_flips_outcome
+#print axioms us_clears_under_2011_law
+#print axioms issuer_fallback_vs_user_wall
+#print axioms institutional_boundaries
+
+end CurrencyIssuerVsUser</code></pre><p class="small">Verified with Lean 4.31.0 (<code>lean -DwarningAsError=true CurrencyIssuerVsUser.lean</code>): all 13 theorems pass using only standard foundational axioms (<code>propext</code>, <code>Classical.choice</code>, <code>Quot.sound</code>).</p></details>
+
 <a class="btn" href="https://github.com/chrispaulintheory/economic-questions-answers/blob/main/CurrencyIssuerVsUser.lean">Read CurrencyIssuerVsUser.lean on GitHub</a>
 </div></section>
 
 <section class="section" id="conclusion"><div class="wrap reading">
 <div class="eyebrow">Conclusion</div><h2>America never hit a Greece-like wall because America issues the dollar.</h2>
-<p>Mitt Romney's 2011 warning failed for a simple reason: <strong>he treated the United States as a currency user instead of a currency issuer.</strong> His November 4, 2011 (“no nation big enough to bail us out”), December 19, 2011 (“Greece-like wall”), and May 17, 2012 (“The Chinese aren't loaning us anymore… we're going to have a failed Treasury auction”) statements all rest on equating U.S. dollar debt with Greek euro debt.</p>
-<p>In reality, the United States could not be forced into Greece's financing predicament. Under actual 2011 law, the Federal Reserve created dollars at will, bought Treasuries in the open market, rolled over SOMA, set the policy rate near zero, and supplied liquidity to 21 primary dealers expected to bid in every auction—backed by unilateral Congressional authority to amend any domestic rule without an external treaty veto. Greece had none of those until the ECB put the euro's currency-issuing capacity behind sovereign bond markets in 2012.</p>
-<p>Being a currency issuer does not eliminate inflation, real resource limits, or the political choice to block payments via a self-imposed debt ceiling. What it eliminates is the Greece-like involuntary financing wall Romney predicted.</p>
+<p>Mitt Romney's 2011 warning failed for a simple reason: <strong>he treated the United States as a currency user instead of a currency issuer.</strong> His November 4, 2011 (“no nation big enough to bail us out”), December 19, 2011 (“Greece-like wall”), and May 17, 2012 (“The Chinese aren't loaning us anymore… once [the Fed stops buying], we're going to have a failed Treasury auction”) remarks all treated U.S. dollar debt as if it worked like Greek euro debt.</p>
+<p>The empirical record refuted that mechanism directly: across 1,608 U.S. Treasury auctions from 2011–2016—including all 584 after the Fed ended net QE3 purchases and 383 during China's $221.9 billion holdings decline—zero offerings failed, and ten-year yields fell from 2.381% to 2.365% right across QE3's end.</p>
+<p>And even if every private buyer disappeared, the structural difference remains decisive: U.S. lawmakers can unilaterally change domestic law to supply dollars to Treasury, whereas Greek lawmakers cannot unilaterally authorize the Eurosystem to supply euros. Being a currency issuer does not eliminate inflation, real resource limits, or a self-imposed political debt-ceiling default—what it eliminates is the Greece-like involuntary financing wall Romney predicted.</p>
+
 
 <h3 style="margin-top:25px">Related discussion</h3>
 <p><a href="../../threads/currency-issuance/">Read the December 25–27, 2026 Twitter exchange on currency issuance and Treasury financing.</a> Chris Paul and @RealMacroEcon discuss which rules the U.S. and Greece can change on their own.</p>
@@ -417,12 +600,12 @@ end CurrencyIssuerVsUser</code></pre><p class="small">Verified with Lean 4.31.0 
 <h3 style="margin-top:25px">Primary sources</h3>
 <ol class="sources">
 <li><a href="https://moslereconomics.com/2011/12/21/romney-us-could-face-financial-crisis-like-greece-italy-if-obama-is-reelected/">Justin Sink, Dec. 20, 2011 — reporting Romney's Dec. 19 O'Reilly interview</a><small>Truncated reprint by Warren Mosler (original <em>The Hill</em> URL returns 404); interview date corroborated by Mediaite (Dec. 19, 2011).</small></li>
-<li><a href="https://www.motherjones.com/politics/2012/09/full-transcript-mitt-romney-secret-video/">Mitt Romney, May 17, 2012 — Boca Raton fundraiser verbatim transcript</a><small>Published by <em>Mother Jones</em> (Sept. 2012). Explicitly warns of a “failed Treasury auction” when the Fed stops buying U.S. debt and links U.S. borrowing to Greece, France, Italy, and Spain.</small></li>
+<li><a href="https://www.motherjones.com/politics/2012/09/full-transcript-mitt-romney-secret-video/">Mitt Romney, May 17, 2012 — Boca Raton fundraiser verbatim transcript</a><small>Published by <em>Mother Jones</em> (Sept. 2012). Romney recounts Whitehead’s warning, then discusses China and Russia.</small></li>
 <li><a href="https://www.presidency.ucsb.edu/documents/remarks-the-americans-for-prosperity-conference-washington-dc">Mitt Romney, Nov. 4, 2011 — Americans for Prosperity remarks</a><small>Links U.S. debt to Greece, Italy, and Spain (“there is no nation big enough to bail us out”).</small></li>
-<li><a href="https://www.federalreserve.gov/aboutthefed/section14.htm">Federal Reserve Act §14(b) (12 U.S.C. §355)</a>, <a href="https://www.newyorkfed.org/markets/primarydealers">NY Fed Primary Dealer Operating Policy</a>, and <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:12008E123">TFEU Article 123</a><small>Legal distinction between U.S. open-market/dealer architecture + unilateral domestic statutes vs. Eurozone treaty lock-in.</small></li>
-<li><a href="https://www.ecb.europa.eu/pub/pdf/scpwps/ecbwp1707.pdf">Altavilla, Giannone &amp; Lenza (2014), ECB Working Paper 1707</a><small>Table 1 (p. 7): 2-day OMT announcement effects (−199 bp IT 2Y, −234 bp ES 2Y Classical; −175 bp / −209 bp Controlled; €0 spent).</small></li>
+<li><a href="https://www.federalreserve.gov/aboutthefed/section14.htm">Federal Reserve Act §14(b) (12 U.S.C. §355)</a>, <a href="https://www.newyorkfed.org/markets/pridealers_policies_100111.html">NY Fed operating policy (Jan. 11, 2010, §I)</a>, <a href="https://www.newyorkfed.org/newsevents/news/markets/2011/an111031a.html">21-dealer list (Oct. 31, 2011)</a>, and <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:12008E123">TFEU Article 123</a><small>Legal distinction between U.S. open-market/dealer architecture + unilateral domestic statutes vs. Eurozone treaty lock-in.</small></li>
+<li><a href="https://www.ecb.europa.eu/pub/pdf/scpwps/ecbwp1707.pdf">Altavilla, Giannone &amp; Lenza (2014), ECB Working Paper 1707</a><small>Table 1 (p. 8): 2-day OMT announcement effects (−199 bp IT 2Y, −234 bp ES 2Y Classical; −175 bp / −209 bp Controlled).</small></li>
 <li><a href="https://fiscaldata.treasury.gov/datasets/daily-treasury-statement/">U.S. Daily Treasury Statements (2011)</a>, <a href="https://www.treasurydirect.gov/instit/annceresult/press/preanre/2012/R_20111213_3.pdf">Dec. 13, 2011 Note Auction (CUSIP 912828RR3)</a>, <a href="https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&amp;field_tdr_date_value=2013">Treasury Par Yield Curve (2013–2017)</a>, and <a href="https://www.irishtimes.com/business/markets/bonds/italian-yields-hit-euro-era-highs-in-7-5bn-auction-1.17898">Nov. 30, 2011 Italy 7.56% auction report</a>.</li>
-<li><a href="https://github.com/chrispaulintheory/economic-questions-answers/blob/main/CurrencyIssuerVsUser.lean">CurrencyIssuerVsUser.lean</a><small>Single self-contained Lean 4.31.0 formalization of all 10 balanced double-entry payment theorems.</small></li>
+<li>Read the complete current Lean source in the <a href="#proof">proof section</a>. The GitHub copy reflects the published version.</li>
 </ol>
 </div></section>
 </main>
@@ -430,42 +613,37 @@ end CurrencyIssuerVsUser</code></pre><p class="small">Verified with Lean 4.31.0 
 <noscript><div class="wrap callout">JavaScript is disabled. All text, evidence, and the complete Lean 4 proof remain readable above; interactive simulators require JavaScript.</div></noscript>
 <script>
 // Pure model functions mirroring CurrencyIssuerVsUser.lean and Liquidity.lean.
-function simulateRegime({cash, bill, canReserves, dealersActive, homeConsent, externalVeto, externalConsent, cap}) {
+function simulateRegime({cash, bill, r0 = 0, canReserves, dealersActive, homeConsent, externalVeto, externalConsent, cap}) {
   const gap = Math.max(0, bill - cash);
   const adopted = homeConsent && (!externalVeto || externalConsent);
-  const book = { tga: cash, reserves: 0, cbCredit: 0, privDebt: 0, directAdv: 0, payeeDep: 0, openClaim: true };
+  const book = { tga: cash, reserves: r0, cbCredit: r0, privDebt: 0, directAdv: 0, payeeDep: 0, openClaim: true };
   const steps = [];
+  const sale = dealersActive ? Math.min(gap, canReserves ? gap : r0) : 0;
+  const advance = gap - sale;
   let route = 'blocked';
-  if (bill <= cash) {
-    route = 'cash';
-    steps.push('Opening Treasury cash (' + cash + ') covers the bill (' + bill + ') directly.');
-    book.tga -= bill; book.reserves += bill; book.payeeDep += bill; book.openClaim = false;
-    steps.push('Treasury settles ' + bill + ' from TGA; bank reserves and payee deposit increase by ' + bill + '.');
-  } else if (canReserves && dealersActive) {
-    route = 'dealer2011';
-    book.reserves += gap; book.cbCredit += gap;
-    steps.push('Central bank injects ' + gap + ' in reserves via open-market/liquidity operations (TGA stays at ' + cash + ').');
-    book.reserves -= gap; book.tga += gap; book.privDebt += gap;
-    steps.push('Primary dealers buy ' + gap + ' in Treasury securities using reserves; TGA rises to ' + book.tga + '.');
-    book.tga -= bill; book.reserves += bill; book.payeeDep += bill; book.openClaim = false;
-    steps.push('Treasury settles ' + bill + ' from TGA; payee receives usable deposit of ' + bill + ' (direct Fed advance = 0).');
-  } else if (adopted && bill <= cash + cap) {
-    route = externalVeto ? 'externalRescue' : 'domesticFallback';
-    book.tga += gap; book.directAdv += gap;
-    steps.push((externalVeto ? 'External & domestic authorities adopt' : 'Domestic legislature unilaterally adopts') + ' direct advance of ' + gap + ' (within cap ' + cap + '); TGA rises to ' + book.tga + '.');
-    book.tga -= bill; book.reserves += bill; book.payeeDep += bill; book.openClaim = false;
-    steps.push('Treasury settles ' + bill + ' from TGA; payee receives usable deposit of ' + bill + '.');
-  } else {
-    if (canReserves && !dealersActive) {
-      steps.push('Central bank can create bank reserves, but without active dealers or authorized direct access, TGA stays stuck at ' + cash + ' (< ' + bill + ').');
-    } else {
-      steps.push('No sovereign reserve-creation channel; private buyers absent.');
+  if (!advance || (adopted && advance <= cap)) {
+    route = !gap ? 'cash' : !advance ? 'dealer2011' : externalVeto ? 'externalRescue' : 'domesticFallback';
+    const credit = Math.max(0, sale - r0);
+    if (credit) {
+      book.reserves += credit; book.cbCredit += credit;
+      steps.push('The central bank lends ' + credit + ' to banks. Treasury cash stays at ' + cash + '.');
     }
-    if (!homeConsent) steps.push('Domestic authority has not consented before the deadline.');
-    else if (externalVeto && !externalConsent) steps.push('External treaty veto (Art. 123) blocks direct central-bank financing.');
-    else if (bill > cash + cap) steps.push('Statutory cap (' + cap + ') is smaller than the funding gap (' + gap + ').');
-    steps.push('Bill of ' + bill + ' remains unpaid (openClaim = true).');
+    if (sale) {
+      book.reserves -= sale; book.privDebt += sale; book.tga += sale;
+      steps.push('Buyers settle ' + sale + ' of new securities. Treasury cash rises to ' + book.tga + '.');
+    }
+    if (advance) {
+      book.directAdv = advance; book.tga += advance;
+      steps.push('The authorized facility supplies the remaining ' + advance + ' within its cap of ' + cap + '.');
+    }
+    book.tga -= bill; book.reserves += bill; book.payeeDep += bill; book.openClaim = false;
+    steps.push('Treasury pays ' + bill + ' and the payee’s bank credits the deposit.');
+  } else {
+    steps.push(dealersActive ? 'Available reserves support a sale of at most ' + sale + '.' : 'No buyers transfer reserves to Treasury.');
+    steps.push(!homeConsent ? 'Domestic approval is missing or late.' : !adopted ? 'Required outside approval is missing.' : 'The cap of ' + cap + ' falls short of the remaining ' + advance + '.');
+    steps.push('No full settlement is possible. The ledger shows the unchanged opening position.');
   }
+
   const balanced =
     (book.tga + book.payeeDep === cash + book.privDebt + book.directAdv) &&
     (book.cbCredit + book.directAdv + cash === book.tga + book.reserves) &&
@@ -510,6 +688,7 @@ const pretty = n => n < 0 ? '−'+Math.abs(n) : String(n);
 function readState() {
   return {
     cash: +$('cash').value,
+    r0: +$('r0').value,
     bill: +$('bill').value,
     canReserves: $('canReserves').checked,
     dealersActive: $('dealersActive').checked,
@@ -521,7 +700,7 @@ function readState() {
 }
 function applyPreset(key) {
   const p = PRESETS[key];
-  $('cash').value = p.cash; $('bill').value = p.bill; $('cap').value = p.cap;
+  $('cash').value = p.cash; $('bill').value = p.bill; $('cap').value = p.cap; $('r0').value = 0;
   $('canReserves').checked = p.canReserves; $('dealersActive').checked = p.dealersActive;
   $('homeConsent').checked = p.homeConsent; $('externalVeto').checked = p.externalVeto;
   $('externalConsent').checked = p.externalConsent;
@@ -530,7 +709,7 @@ function applyPreset(key) {
 }
 function renderMain() {
   const s = readState();
-  write('cash-val', s.cash); write('bill-val', s.bill); write('cap-val', s.cap);
+  write('cash-val', s.cash); write('bill-val', s.bill); write('cap-val', s.cap); write('r0-val', s.r0);
   $('externalConsent').disabled = !s.externalVeto;
   const r = simulateRegime(s);
   const verdict = $('main-verdict'), status = $('main-status');
@@ -539,19 +718,19 @@ function renderMain() {
   status.textContent = r.paid ? 'Payment cleared' : 'Payment blocked — financing wall';
   const titles = {
     cash: 'Opening cash pays the bill directly.',
-    dealer2011: 'Currency-issuer channel clears the bill (even with direct Fed loans banned).',
-    domesticFallback: 'Unilateral domestic rule change clears the bill with zero private buyers.',
-    externalRescue: 'Timely external consent (e.g., ECB/OMT) enables the currency user to pay.',
-    blocked: s.externalVeto && !s.externalConsent && s.homeConsent
-      ? 'Currency user hits an external treaty wall (Greece / Art. 123).'
-      : 'Payment blocked under current rules.'
+    dealer2011: 'Buyers fund the gap without a direct advance.',
+    domesticFallback: 'Domestic authorization covers the remaining gap.',
+    externalRescue: 'Joint authorization covers the remaining gap.',
+    blocked: 'Payment blocked under current rules.'
+
+
   };
   const notes = {
     cash: 'No new borrowing or central-bank operation is required because opening cash covers the bill.',
-    dealer2011: 'Matches CurrencyIssuerVsUser.us_clears_under_2011_law: Fed open-market reserves + primary dealers clear any finite dollar bill even at cap = 0.',
-    domesticFallback: 'Matches CurrencyIssuerVsUser.issuer_fallback_vs_user_wall: without an external treaty veto, Congress can authorize timely funding even if every private buyer leaves.',
-    externalRescue: 'Matches CurrencyIssuerVsUser.institutional_boundaries: a currency user can pay if the outside currency issuer consents on time.',
-    blocked: 'Matches CurrencyIssuerVsUser.canExecute_iff: neither cash, nor the issuer+dealer channel, nor timely adopted direct access covers the gap.'
+    dealer2011: 'Buyers can use existing reserves and any new credit enabled here.',
+    domesticFallback: 'The domestic rule change takes effect before the deadline.',
+    externalRescue: 'The hypothetical facility requires both approvals before the deadline.',
+    blocked: 'The available channels together fall short of the bill.'
   };
   write('verdict-title', titles[r.route]);
   write('verdict-text', notes[r.route]);
@@ -560,8 +739,8 @@ function renderMain() {
   r.steps.forEach(text => { const li = document.createElement('li'); li.textContent = text; ol.append(li); });
   const rows = [
     ['Treasury cash (TGA)', s.cash, r.book.tga],
-    ['Bank / dealer reserves', 0, r.book.reserves],
-    ['Central bank open-market credit', 0, r.book.cbCredit],
+    ['Bank / dealer reserves', s.r0, r.book.reserves],
+    ['Central bank credit to banks', s.r0, r.book.cbCredit],
     ['Private Treasury securities', 0, r.book.privDebt],
     ['Direct central-bank advance', 0, r.book.directAdv],
     ['Payee usable deposit', 0, r.book.payeeDep],
@@ -577,7 +756,7 @@ function renderMain() {
     tr.append(td0, td1, td2); tbody.append(tr);
   });
   write('bal-check', r.balanced ? 'All 4 double-entry conservation equations hold (Balanced = true).' : 'Balance check error.');
-  write('main-eq-note', 'Result: ' + (r.paid ? 'CanExecute = True' : 'CanExecute = False') + ' (cash ' + (s.bill <= s.cash) + ', issuer+dealers ' + (s.canReserves && s.dealersActive) + ', timely direct ' + (r.adopted && s.bill <= s.cash + s.cap) + ').');
+  write('main-eq-note', 'Opening cash ' + s.cash + ' · gap ' + r.gap + ' · ' + (r.paid ? 'paid' : 'blocked'));
 }
 
 function renderTiming(){
@@ -593,7 +772,7 @@ function renderTiming(){
   const messages = {
     both:['Both schedules are feasible.','The selected limit covers both full-horizon credit requirements.'],
     decisive:['Issuing the bond makes this schedule feasible.','The credit limit covers every deadline with the sale, but not without it.'],
-    harmful:['The bond creates a funding problem.','Without the sale the limit covers all payments; committing to the sale introduces a larger gap at maturity (85 vs. 80).'],
+    harmful:['The bond creates a funding problem.','Without the sale the limit covers all payments; committing to the sale introduces a larger gap at maturity (' + s.need + ' vs. ' + n.need + ').'],
     neither:['Neither full schedule is feasible.','The credit limit falls short of both minimum requirements.']
   };
   $('timing-verdict').className='verdict '+(outcome==='decisive'?'warn':outcome==='harmful'||outcome==='neither'?'fail':'');
@@ -611,12 +790,12 @@ function selectStress(i){
   const d=stressData[i];
   $('stress-buttons').querySelectorAll('button').forEach((button,j)=>button.setAttribute('aria-pressed',String(i===j)));
   write('stress-count',d.count); write('stress-median',d.median===null?'N/A':'$'+d.median.toFixed(2)+'B'); write('stress-max','$'+d.max.toFixed(2)+'B');
-  write('stress-explain',d.share+'% removal produces negative simulated closing balances on '+d.count+' of 241 dates—illustrating raw cash turnover if the U.S. were treated like a currency user with zero replacement.');
+  write('stress-explain',d.share+'% removal produces negative simulated closing balances on '+d.count+' of 241 dates with no replacement.');
 }
 
 function init(){
   document.querySelectorAll('#regime-presets button').forEach(b => b.addEventListener('click', () => applyPreset(b.dataset.preset)));
-  for(const id of ['cash','bill','cap']) $(id).addEventListener('input', () => { document.querySelectorAll('#regime-presets button').forEach(b=>b.setAttribute('aria-pressed','false')); renderMain(); });
+  for(const id of ['cash','bill','r0','cap']) $(id).addEventListener('input', () => { document.querySelectorAll('#regime-presets button').forEach(b=>b.setAttribute('aria-pressed','false')); renderMain(); });
   for(const id of ['canReserves','dealersActive','homeConsent','externalVeto','externalConsent']) $(id).addEventListener('change', () => { document.querySelectorAll('#regime-presets button').forEach(b=>b.setAttribute('aria-pressed','false')); renderMain(); });
   $('reset-main').addEventListener('click', () => applyPreset('us2011'));
   for(const id of ['tax','timing-cap']) $(id).addEventListener('input', renderTiming);

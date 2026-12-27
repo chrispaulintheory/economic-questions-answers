@@ -11,3 +11,6 @@
 b7665d1ce46d6ed6d08fbda34aae1831de38e274e3c7caed81904042aac9b5bc 2015.csv https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2015/all?type=daily_treasury_yield_curve&field_tdr_date_value=2015&page&_format=csv
 b4d0a8d86e2734bc64d84d9a9824434d841737621582daeac58f13c7129f325c 2016.csv https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2016/all?type=daily_treasury_yield_curve&field_tdr_date_value=2016&page&_format=csv
 56074da7c32103a28cf4ba2bdf5eaa12f98fd49852047aef1a6eb16e64bd6e83 2017.csv https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2017/all?type=daily_treasury_yield_curve&field_tdr_date_value=2017&page&_format=csv
+0d666d98cc2cfd9f83c7fc807339411bfbe81cefb4ee98b710910fe71a1748a7 td.json https://www.treasurydirect.gov/TA_WS/securities/search?startdate=2011-01-01&enddate=2016-12-31&format=json
+4b476eb38456fcaf132001bd58440b06063e6939114c5ce7156ca606b801ef1d fd.json https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/od/auctions_query?filter=auction_date:gte:2011-01-01,auction_date:lte:2016-12-31&page%5Bsize%5D=5000
+d0f4693d7b346f9993fae472c440f93c9fd3cebafcf31c15d1c8a8fc96950e56 mfhhis01.csv https://ticdata.treasury.gov/Publish/mfhhis01.csv

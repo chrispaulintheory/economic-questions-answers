@@ -5,7 +5,7 @@ window.ECONOMIC_QUESTIONS = [
   {
     slug: "sovereign-payment-capacity",
     question: "Why didn't America hit Mitt Romney's Greece-like wall?",
-    answer: "Because the United States is a currency issuer, not a currency user. Romney treated U.S. dollar debt like Greek euro debt, ignoring Fed open-market liquidity, primary dealer bidding, and unilateral Congressional rule control.",
+    answer: "Because the United States is a currency issuer, not a currency user. Romney treated U.S. dollar debt like Greek euro debt—yet across 1,608 Treasury auctions (including all 584 after QE3 ended), zero offerings failed.",
     verdict: "Currency issuer vs. user",
     topic: "Money & banking",
     tags: ["Sovereign debt", "Currency issuer", "Treasury financing", "Monetary sovereignty"],

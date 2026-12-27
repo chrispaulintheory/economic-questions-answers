@@ -4,24 +4,14 @@ set_option autoImplicit false
 /-!
 # Currency Issuer vs. Currency User — Single Self-Contained Lean 4 Formalization
 
-Models sovereign payment execution on balanced double-entry accounts (`Book`) across
-both real-world channels of a currency issuer and the constraints of a currency user:
+A one-bill model of a dollar issuer and a euro user. The U.S. can create dollar
+reserves and change domestic law without foreign approval. Greece cannot supply
+euros on its own authority or unilaterally change Article 123.
 
-1. **Actual 2011 U.S. channel (`canCreateReserves = true`, `dealersActive = true`, `cap = 0`):**
-   Even when direct central-bank advances to Treasury are legally prohibited (as under
-   Federal Reserve Act §14(b) after 1981), central-bank reserve creation plus primary-dealer
-   Treasury purchases clear any finite own-currency bill on balanced double-entry books.
-2. **Unilateral rule-change fallback (`dealersActive = false`, domestic-only consent):**
-   Even if every private bond buyer and primary dealer vanished, a currency issuer with
-   unilateral domestic legislative authority can enact a timely facility without an external veto.
-3. **Currency-user wall (`canCreateReserves = false`, external treaty veto):**
-   A currency user (e.g., Greece under EU TFEU Art. 123) cannot unilaterally create reserves
-   or amend treaty prohibitions; when private buyers withdraw and external consent is refused,
-   no balanced execution path exists.
-4. **Honest institutional boundaries:**
-   Central-bank reserves alone do not credit Treasury's account without either dealer
-   transmission or fiscal access; a late domestic legislature or binding statutory cap still
-   fails; and timely external consent (e.g., ECB/OMT support) can rescue a currency user.
+The model assumes any size of liquidity credit when enabled, and willing buyers
+at par up to available reserves when active. These are permissions, not predictions
+about auctions. Only adoption is timed. Congress denotes completed domestic action.
+The original Path starts at zero reserves. FundedPath varies opening reserves.
 -/
 
 namespace CurrencyIssuerVsUser
@@ -31,7 +21,7 @@ sector, and payee before and through settlement of a fixed domestic-currency bil
 structure Book where
   tga : Nat        -- Treasury General Account (spendable cash at central bank)
   reserves : Nat   -- Commercial bank / primary dealer reserve balances at central bank
-  cbCredit : Nat   -- Central bank open-market holdings / liquidity credit to banks
+  cbCredit : Nat   -- Central bank credit owed by the banking sector
   privDebt : Nat   -- Treasury securities purchased by primary dealers / private market
   directAdv : Nat  -- Direct central-bank advance to Treasury
   payeeDep : Nat   -- Final bank deposit credited to the payee
@@ -69,7 +59,7 @@ structure Regime (Actor : Type) where
 
 /-- Executable double-entry payment transitions under regime `r`. -/
 inductive Step {Actor : Type} (r : Regime Actor) (p : Nat) : Book → Book → Prop where
-  /-- Central bank injects `n` units of reserves against open-market/liquidity credit.
+  /-- Central bank injects `n` units of reserves against bank borrowing.
   Leaves Treasury's `tga` unchanged. -/
   | cbInject (s : Book) (n : Nat) (issuer : r.canCreateReserves = true) :
       Step r p s { s with reserves := s.reserves + n, cbCredit := s.cbCredit + n }
@@ -253,7 +243,7 @@ theorem veto_flips_outcome {Actor : Type}
     · omega
     · exact hNoOut hOut
 
-/-! ### Concrete Institutional Witnesses (2011 U.S. vs. Greece & OMT) -/
+/-! ### Concrete Institutional Witnesses (2011 U.S. vs. Greece) -/
 
 def domesticOnlyAnswer (a : String) : Option Nat :=
   if a = "congress" then some 1 else none
@@ -281,8 +271,8 @@ consent (`"eu_treaty"`) which is refused. -/
 def greeceUserWall : Regime String :=
   ⟨false, false, ["eu_treaty", "home"], externalRefusalAnswer, 1, 100⟩
 
-/-- **Theorem 1 (Actual 2011 U.S. Channel):** Even with direct Fed-to-Treasury lending
-banned (`cap = 0`), the 2011 U.S. currency-issuer channel clears *every* finite dollar
+/-- **Theorem 1 (Stylized U.S. channel):** Even with direct Fed-to-Treasury lending
+banned (`cap = 0`), the assumed liquidity and purchase channel clears *every* finite dollar
 bill `p` from *any* opening cash `b` on balanced double-entry books. -/
 theorem us_clears_under_2011_law (b p : Nat) :
     CanExecute us2011Standing b p ∧
@@ -292,7 +282,7 @@ theorem us_clears_under_2011_law (b p : Nat) :
   exact Or.inr (Or.inl ⟨rfl, rfl⟩)
 
 /-- **Theorem 2 (U.S. Fallback vs. Greece Wall):** Even if every private bond buyer and
-primary dealer vanishes (`dealersActive = false`), the U.S. still pays a 100-unit bill
+primary dealer vanishes (`dealersActive = false`), the model assumes timely U.S. action and pays a 100-unit bill
 from 20 opening cash via unilateral domestic legislation on balanced books, whereas
 Greece hits an impassable funding wall when external consent is refused. -/
 theorem issuer_fallback_vs_user_wall :
@@ -318,7 +308,8 @@ theorem issuer_fallback_vs_user_wall :
 /-- **Theorem 3 (Honest Self-Imposed Limits & External Rescue):**
 1. A domestic legislature that acts too late (`t = 2 > slack = 1`) still misses the bill.
 2. A binding statutory cap (`cap = 5`, cf. the 1942–1981 $5B §14(b) cap) still fails an 80 gap.
-3. Timely external consent (e.g., ECB/OMT backing) *can* enable a currency user to pay. -/
+3. Timely authorization of a hypothetical direct facility enables payment. The legacy
+   actor label "ecb_omt" is an opaque name. Actual OMT concerns secondary markets. -/
 theorem institutional_boundaries :
     ¬CanExecute ⟨true, false, ["congress"], fun _ => some 2, 1, 100⟩ 20 100 ∧
     ¬CanExecute ⟨true, false, ([] : List String), fun _ => none, 0, 5⟩ 20 100 ∧
@@ -327,6 +318,88 @@ theorem institutional_boundaries :
   · rw [canExecute_iff]; simp [Adopted]
   · rw [canExecute_iff]; simp [Adopted]
   · rw [canExecute_iff]; right; right; simp [Adopted]
+
+/-! ### Opening bank reserves
+
+The opening asset r0 has matching legacy central-bank credit outstanding past settlement.
+Only the opening book changes. A single indivisible bill prevents recycling the payment
+itself into earlier purchases. An active buyer can take any amount it can settle. -/
+def funded (b r0 : Nat) : Book :=
+  { initial b with reserves := r0, cbCredit := r0 }
+
+inductive FundedPath {Actor : Type} (r : Regime Actor) (p b r0 : Nat) : Book → Prop where
+  | start : FundedPath r p b r0 (funded b r0)
+  | next {s t : Book} : FundedPath r p b r0 s → Step r p s t → FundedPath r p b r0 t
+
+def FundedPayment {Actor : Type} (r : Regime Actor) (b p r0 : Nat) : Prop :=
+  ∃ s, FundedPath r p b r0 s ∧ Paid s p
+
+/-- Accounting, available private funds and the original cap all hold on the same path. -/
+theorem funded_invariants {Actor : Type} {r : Regime Actor} {p b r0 : Nat} {s : Book}
+    (h : FundedPath r p b r0 s) :
+    Balanced s p b ∧ (r.canCreateReserves = false → s.cbCredit = r0) ∧
+    (r.dealersActive = false → s.privDebt = 0) ∧
+    (r.canCreateReserves = false → s.privDebt ≤ r0) ∧
+    (s.directAdv = 0 ∨ (Adopted r.required r.answer r.slack ∧ s.directAdv ≤ r.cap)) := by
+  induction h with
+  | start => simp [Balanced, funded, initial, Nat.add_comm]
+  | next _ st ih =>
+    obtain ⟨bal, credit, inactive, limit, adv⟩ := ih
+    unfold Balanced at *
+    cases st with
+    | cbInject n issuer =>
+      exact ⟨by simp only; omega, by simp [issuer], inactive, by simp [issuer], adv⟩
+    | dealerBuy n active pending enough =>
+      refine ⟨by simp only; omega, credit, by simp [active], ?_, adv⟩
+      intro no
+      have := credit no
+      simp [pending] at bal
+      simp only
+      omega
+    | directAdvance n yes bound fresh pending =>
+      exact ⟨by simp only; omega, credit, inactive, limit, Or.inr ⟨yes, bound⟩⟩
+    | settle pending enough =>
+      exact ⟨by simp [pending] at bal ⊢; omega, credit, inactive, limit, adv⟩
+
+/-- Without new reserves or usable advances, only an active buyer can mobilize r0. -/
+theorem user_payment_iff {Actor : Type} (r : Regime Actor) (b p r0 : Nat)
+    (no : r.canCreateReserves = false)
+    (blocked : ¬Adopted r.required r.answer r.slack ∨ r.cap = 0) :
+    FundedPayment r b p r0 ↔ p ≤ b ∨ (r.dealersActive = true ∧ p ≤ b + r0) := by
+  constructor
+  · rintro ⟨s, path, _, dep⟩
+    obtain ⟨⟨cash, _⟩, _, inactive, limit, adv⟩ := funded_invariants path
+    have zero : s.directAdv = 0 := by
+      rcases adv with z | ⟨yes, bound⟩
+      · exact z
+      · have := blocked.resolve_left (fun noAd => noAd yes)
+        omega
+    cases active : r.dealersActive with
+    | false => have := inactive active; left; omega
+    | true => have := limit no; exact Or.inr ⟨rfl, by omega⟩
+  · rintro (enough | ⟨active, enough⟩)
+    · exact ⟨_, .next .start (.settle _ rfl enough), rfl, by simp [funded, initial]⟩
+    · have buy := Step.dealerBuy (r := r) (p := p) (funded b r0) (p - b) active rfl
+        (by simp [funded]; omega)
+      refine ⟨_, .next (.next .start buy) (.settle _ rfl ?_), rfl, ?_⟩
+      · simp [funded, initial]; omega
+      · simp [funded, initial]
+
+theorem reserve_boundary :
+    let user := { greeceUserWall with dealersActive := true }
+    ¬FundedPayment user 20 100 79 ∧ FundedPayment user 20 100 80 ∧
+    ¬FundedPayment greeceUserWall 20 100 80 := by
+  have refused : ¬Adopted greeceUserWall.required greeceUserWall.answer greeceUserWall.slack := by
+    simp [greeceUserWall, Adopted, externalRefusalAnswer]
+  intro userReg
+  rw [user_payment_iff userReg 20 100 79 rfl (.inl refused),
+             user_payment_iff userReg 20 100 80 rfl (.inl refused),
+             user_payment_iff greeceUserWall 20 100 80 rfl (.inl refused)]
+  decide
+
+#print axioms funded_invariants
+#print axioms user_payment_iff
+#print axioms reserve_boundary
 
 #print axioms books_balanced
 #print axioms direct_advance_bound

@@ -12,6 +12,10 @@ The script treats Lean warnings as errors, checks for unfinished proofs and extr
 
 The reference run appears in `verification.log`. The Lean platform description can change across machines. Each of the two CSV comparisons should be true. The final line should read `All checks passed`. For the numerical portion alone, run `python3 -B check.py` with assertions enabled.
 
+[The two auction and holdings tests](Romney.md) run in the same replay. The final three fetch.log entries record the December 27, 2026 downloads. The two large JSON responses were cross-checked on retrieval. The archive retains the selected TreasuryDirect fields and the original Treasury TIC file. Files prefixed NYFed are local prints of the original HTML. The command for the separate issuer/user model is `lean -DwarningAsError=true CurrencyIssuerVsUser.lean` from the repository root or the extracted ZIP root. The model has 13 results. Its source also appears in the web page.
+
+For the website, from the repository root with Chrome and playwright-core (tested with 1.40.1) available, run `node papers/sovereign-payment-capacity-note/check-page.cjs`. It tests the live local file at 390 and 1280 pixels, including the reserve boundary and the embedded Lean text.
+
 ## Theorem guide
 
 The two Lean files are independent work for this project. No proof is imported from the Formal Economics project. The original file uses only Std. Its companion imports that file. We make no claim about the priority of the results.
